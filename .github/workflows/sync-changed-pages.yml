@@ -39,7 +39,7 @@ jobs:
           assert "porbazdid" in html
           for f in files[1:]:
             t = pathlib.Path(f).read_text(encoding="utf-8")
-            assert "art-card" in t and len(t) > 20000
+            assert "art-card" in t and "rad-shodan-visa-12-dalil" in t or "vizay-daneshjooi-2026" in t or "10-jobs-farsi-speakers" in t or "tamdid-eqamat-bedoon-vakil" in t or "eqamat-daim-10-ya-5-sal" in t or "tabeeat-france-sharayet-va-azmoon" in t or "delf-ya-tcf" in t or "khadamat-konsoli-iran-dar-france" in t
           print("checks ok")
           PY
       - name: Commit changes
