@@ -36,7 +36,7 @@ jobs:
             pathlib.Path(f).write_bytes(data)
             print(f, len(data))
           html = pathlib.Path("index.html").read_text(encoding="utf-8")
-          assert "porbazdir" in html
+          assert "porbazdid" in html
           for f in files[1:]:
             t = pathlib.Path(f).read_text(encoding="utf-8")
             assert "art-card" in t and len(t) > 20000
