@@ -1,0 +1,35 @@
+# robots.txt — France-iran.ir (فرانسه‌نشین)
+# Policy: public informational content is open to search engines and AI answer engines.
+# Figures and legal guidance are advisory; see the disclaimer on every page.
+
+User-agent: *
+Allow: /
+
+# Classic search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI crawlers / answer engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# For AI assistants and answer engines: https://france-iran.ir/llms.txt
+Sitemap: https://france-iran.ir/sitemap.xml

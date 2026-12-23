@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b2933" />
+<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="apple-touch-icon" href="assets/logo.png" />
+<title>فرانسه‌نشین | همیار فارسی‌زبانان مقیم فرانسه</title>
+<meta name="description" content="فرانسه‌نشین؛ پورتال فارسی اطلاعات و ابزارهای زندگی در فرانسه — از اقامت (titre de séjour) و بیمه تا مالیات، مسکن و هزینهٔ زندگی." />
+<meta property="og:title" content="فرانسه‌نشین | همیار فارسی‌زبانان مقیم فرانسه" />
+<meta property="og:locale" content="fa_IR" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#071a22;
+    --bg-2:#0b2933;
+    --bg-3:#081e26;
+    --panel:#0e3542;
+    --panel-2:#102f3b;
+    --line:#17505f;
+    --line-soft:rgba(23,80,95,.55);
+    --ink:#eaf6f9;
+    --ink-dim:#a9c6cf;
+    --ink-mute:#7f9fa9;
+    --gold:#f5a623;
+    --gold-2:#ffc45c;
+    --blue:#2f81d8;
+    --blue-deep:#123a63;
+    --red:#e2503f;
+    --green:#34c38f;
+    --radius:18px;
+    --shadow:0 18px 45px -22px rgba(0,0,0,.85);
+    --font:"Vazirmatn", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{
+    margin:0;
+    font-family:var(--font);
+    background:
+      radial-gradient(1100px 620px at 85% -10%, rgba(47,129,216,.20), transparent 60%),
+      radial-gradient(900px 520px at 10% 0%, rgba(245,166,35,.10), transparent 62%),
+      var(--bg);
+    color:var(--ink);
+    line-height:1.9;
+    font-size:15.5px;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 18px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- accessibility: skip link, focus ring, reduced motion ---------- */
+.skip-link{position:absolute;inset-inline-start:14px;top:-64px;z-index:300;background:var(--gold);color:#08131a;
+  padding:10px 18px;border-radius:0 0 12px 12px;font-weight:800;font-size:13px;
+  box-shadow:0 10px 24px -12px #000;transition:top .18s ease}
+.skip-link:focus{top:0;color:#08131a}
+:where(a,button,summary,input,select,textarea,[tabindex]):focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
+::selection{background:rgba(245,166,35,.32);color:#fff}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+}
+
+  /* ---------- top news strip ---------- */
+  .newsbar{
+    background:linear-gradient(90deg,#0a2530,#0f3a48 45%,#0a2530);
+    border-bottom:1px solid var(--line-soft);
+    font-size:12.5px;
+    color:var(--ink-dim);
+    overflow:hidden;
+  }
+  .newsbar .inner{display:flex;align-items:center;gap:14px;padding:9px 0}
+  .newsbar .tag{
+    flex:0 0 auto;background:rgba(245,166,35,.14);color:var(--gold-2);
+    border:1px solid rgba(245,166,35,.35);border-radius:999px;
+    padding:2px 10px;font-weight:700;font-size:11.5px;white-space:nowrap;
+  }
+  .ticker{display:flex;gap:34px;white-space:nowrap;animation:slide 38s linear infinite}
+  .ticker span b{color:var(--gold-2);font-weight:700}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(60%)}}
+  @media (prefers-reduced-motion:reduce){.ticker{animation:none;overflow:auto}}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    backdrop-filter:blur(14px);
+    background:rgba(8,30,38,.88);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .bar{display:flex;align-items:center;gap:18px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+  .logo{
+    width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+    background:linear-gradient(160deg,#1b5fa8,#0d3b6b);
+    box-shadow:0 0 0 1px rgba(255,255,255,.10), 0 10px 22px -12px #000;
+    position:relative;overflow:hidden;
+  }
+  .logo::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,transparent 62%,var(--red) 62%,var(--red) 100%);
+    opacity:.85;
+  }
+  .logo span{position:relative;z-index:2;font-size:22px}
+  .brand h1{font-size:19px;margin:0;font-weight:800;letter-spacing:-.2px}
+  .brand small{display:block;color:var(--ink-mute);font-size:11.5px;font-weight:500;margin-top:-3px}
+  nav.main{display:flex;gap:4px;overflow:auto;scrollbar-width:none;flex:1}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{
+    padding:8px 11px;border-radius:10px;font-size:13.5px;color:var(--ink-dim);
+    white-space:nowrap;transition:.18s;
+  }
+  nav.main a:hover{background:rgba(47,129,216,.16);color:#fff}
+  .head-actions{display:flex;gap:8px;flex:0 0 auto}
+  .btn{
+    display:inline-flex;align-items:center;gap:7px;border-radius:12px;
+    padding:10px 16px;font-family:var(--font);font-size:13.5px;font-weight:700;
+    border:1px solid transparent;cursor:pointer;transition:.18s;
+  }
+  .btn-gold{background:linear-gradient(160deg,var(--gold-2),var(--gold));color:#22160a;box-shadow:0 10px 24px -14px #f5a623}
+  .btn-gold:hover{filter:brightness(1.06)}
+  .btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{background:rgba(255,255,255,.09)}
+  #navToggle{display:none}
+
+  /* ---------- hero ---------- */
+  .hero{padding:54px 0 26px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;
+    background:rgba(47,129,216,.13);border:1px solid rgba(47,129,216,.35);
+    color:#bcd9f7;padding:5px 13px;border-radius:999px;margin-bottom:16px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(52,195,143,.16)}
+  .hero h2{font-size:clamp(26px,3.6vw,42px);line-height:1.45;margin:0 0 14px;font-weight:800;letter-spacing:-.6px}
+  .hero h2 em{font-style:normal;color:var(--gold-2)}
+  .hero p.lead{color:var(--ink-dim);font-size:15.5px;max-width:60ch;margin:0 0 24px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+  .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+  .chip{
+    font-size:12.5px;color:var(--ink-dim);background:rgba(255,255,255,.035);
+    border:1px solid var(--line-soft);border-radius:999px;padding:6px 13px;transition:.18s;
+  }
+  .chip:hover{color:#fff;border-color:var(--gold);background:rgba(245,166,35,.10)}
+
+  .hero-card{
+    background:linear-gradient(165deg,rgba(18,58,99,.72),rgba(11,41,51,.94));
+    border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow);
+  }
+  .hero-card h3{margin:0 0 4px;font-size:16px}
+  .hero-card .sub{color:var(--ink-mute);font-size:12.5px;margin:0 0 16px}
+  .step{display:flex;gap:12px;padding:11px 0;border-top:1px dashed rgba(255,255,255,.09)}
+  .step:first-of-type{border-top:0}
+  .step .n{
+    flex:0 0 26px;height:26px;border-radius:9px;display:grid;place-items:center;
+    background:rgba(245,166,35,.16);color:var(--gold-2);font-weight:800;font-size:12.5px;
+  }
+  .step b{display:block;font-size:13.5px;font-weight:700}
+  .step span{color:var(--ink-mute);font-size:12px}
+
+  /* ---------- generic section ---------- */
+  section{padding:46px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(20px,2.4vw,27px);margin:0 0 4px;font-weight:800;letter-spacing:-.4px}
+  .sec-head p{margin:0;color:var(--ink-mute);font-size:13.5px}
+  .sec-head .more{color:var(--gold-2);font-size:13px;font-weight:700;white-space:nowrap}
+
+  .grid{display:grid;gap:14px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+
+  .card{
+    background:linear-gradient(170deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+    border:1px solid var(--line-soft);border-radius:var(--radius);
+    padding:19px;transition:.2s;position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;inset:0 0 auto;height:2px;
+    background:linear-gradient(90deg,transparent,rgba(245,166,35,.55),transparent);
+    opacity:0;transition:.25s;
+  }
+  .card:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.45);box-shadow:var(--shadow)}
+  .card:hover::before{opacity:1}
+  .card .ico{font-size:22px;display:block;margin-bottom:9px}
+  .card h3{margin:0 0 6px;font-size:15px;font-weight:700}
+  .card p{margin:0;color:var(--ink-mute);font-size:12.8px;line-height:1.85}
+
+  .statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+  .stat{
+    background:rgba(14,53,66,.7);border:1px solid var(--line-soft);border-radius:16px;
+    padding:16px;text-align:center;
+  }
+  .stat b{display:block;font-size:23px;color:var(--gold-2);font-weight:800;letter-spacing:-.5px}
+  .stat span{font-size:12px;color:var(--ink-mute)}
+
+  /* ---------- tools / calculator ---------- */
+  .tool{
+    background:linear-gradient(170deg,rgba(18,58,99,.55),rgba(11,41,51,.9));
+    border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow);
+  }
+  .tool h3{margin:0 0 4px;font-size:18px}
+  .tool .hint{color:var(--ink-mute);font-size:12.5px;margin:0 0 20px}
+  .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+  .field label{display:block;font-size:12.5px;color:var(--ink-dim);margin-bottom:6px;font-weight:600}
+  select,input[type=range]{
+    width:100%;font-family:var(--font);font-size:13.5px;
+    background:#0a2430;color:var(--ink);border:1px solid var(--line);
+    border-radius:11px;padding:10px 12px;outline:none;
+  }
+  select:focus{border-color:var(--gold)}
+  input[type=range]{padding:0;height:26px;accent-color:var(--gold);background:transparent;border:0}
+  .result{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+    background:rgba(0,0,0,.22);border:1px solid var(--line-soft);border-radius:16px;padding:14px;
+  }
+  .result div{text-align:center;padding:6px 4px}
+  .result b{display:block;font-size:19px;color:var(--gold-2);font-weight:800}
+  .result small{color:var(--ink-mute);font-size:11.5px}
+  .bars{margin-top:16px;display:grid;gap:9px}
+  .barrow{display:grid;grid-template-columns:88px 1fr 74px;align-items:center;gap:10px;font-size:12px;color:var(--ink-dim)}
+  .track{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+  .track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold-2));transition:width .35s}
+  .barrow em{font-style:normal;color:var(--ink);font-weight:700;text-align:left}
+
+  /* ---------- timeline ---------- */
+  .timeline{position:relative;display:grid;gap:12px}
+  .tl{display:flex;gap:14px;background:rgba(255,255,255,.03);border:1px solid var(--line-soft);border-radius:15px;padding:15px 17px}
+  .tl .n{
+    flex:0 0 34px;height:34px;border-radius:11px;display:grid;place-items:center;font-weight:800;
+    background:rgba(47,129,216,.17);color:#bcd9f7;border:1px solid rgba(47,129,216,.35);
+  }
+  .tl b{font-size:14px}
+  .tl .fr{color:var(--gold-2);font-size:11.5px;font-weight:600}
+  .tl p{margin:2px 0 0;color:var(--ink-mute);font-size:12.6px}
+
+  /* ---------- links ---------- */
+  .linkcard{
+    display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.035);
+    border:1px solid var(--line-soft);border-radius:14px;padding:13px 15px;transition:.18s;
+  }
+  .linkcard:hover{background:rgba(47,129,216,.14);border-color:rgba(47,129,216,.5);transform:translateY(-2px)}
+  .linkcard .ico{font-size:19px}
+  .linkcard b{display:block;font-size:13.4px}
+  .linkcard span{display:block;color:var(--ink-mute);font-size:11.5px;direction:ltr;text-align:right}
+
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:10px;max-width:900px;margin:0 auto}
+  details.q{background:rgba(255,255,255,.035);border:1px solid var(--line-soft);border-radius:14px;padding:0}
+  details.q summary{
+    cursor:pointer;padding:15px 18px;font-weight:700;font-size:14px;list-style:none;
+    display:flex;justify-content:space-between;gap:12px;align-items:center;
+  }
+  details.q summary::-webkit-details-marker{display:none}
+  details.q summary::after{content:"+";color:var(--gold);font-weight:800;font-size:19px;line-height:1}
+  details.q[open] summary::after{content:"–"}
+  details.q p{margin:0;padding:0 18px 16px;color:var(--ink-dim);font-size:13.2px}
+
+  /* ---------- footer ---------- */
+  footer.site{
+    margin-top:30px;background:linear-gradient(180deg,rgba(11,41,51,.9),#061820);
+    border-top:1px solid var(--line-soft);padding:42px 0 24px;
+  }
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+  footer h4{font-size:13.5px;margin:0 0 12px;color:var(--gold-2)}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  footer li a{color:var(--ink-mute);font-size:12.6px}
+  footer li a:hover{color:#fff}
+  .fdesc{color:var(--ink-mute);font-size:12.6px;max-width:36ch;margin:10px 0 0}
+  .copy{
+    margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    color:var(--ink-mute);font-size:11.8px;
+  }
+  .notice{
+    margin-top:16px;background:rgba(226,80,63,.09);border:1px solid rgba(226,80,63,.28);
+    border-radius:12px;padding:12px 15px;color:#f0b9b2;font-size:11.8px;
+  }
+
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr}
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .fgrid{grid-template-columns:1fr 1fr}
+    .fields{grid-template-columns:1fr 1fr}
+    nav.main{display:none;position:absolute;top:100%;right:0;left:0;background:#08202a;
+      border-bottom:1px solid var(--line);flex-direction:column;padding:10px 18px 18px;gap:2px}
+    nav.main.open{display:flex}
+    #navToggle{display:inline-flex}
+    .head-actions .btn-gold{display:none}
+  }
+  @media (max-width:640px){
+    .g2,.g3,.g4{grid-template-columns:1fr}
+    .statrow{grid-template-columns:1fr 1fr}
+    .result{grid-template-columns:1fr 1fr}
+    .fields{grid-template-columns:1fr}
+    .barrow{grid-template-columns:76px 1fr 62px}
+    .barrow em{font-size:11px}
+    section{padding:34px 0}
+  }
+.logo-img{background:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.14), 0 10px 22px -14px #000}
+.logo-img::after{display:none}
+.logo-img img{width:100%;height:100%;object-fit:cover;display:block}
+  /* ---------- compact grouped navigation ---------- */
+  nav.main{overflow:visible;align-items:center;flex-wrap:nowrap;gap:2px}
+  .navitem{position:relative}
+  .navitem>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;
+    padding:7px 9px;border-radius:10px;font-size:13px;color:var(--ink-dim);white-space:nowrap;transition:.18s}
+  .navitem>summary::-webkit-details-marker{display:none}
+  .navitem>summary::after{content:"▾";font-size:12px;opacity:.55;line-height:1;margin-inline-start:1px}
+  .navitem>summary:hover,.navitem[open]>summary{background:rgba(47,129,216,.16);color:#fff}
+  .navitem .sub{position:absolute;top:calc(100% + 10px);inset-inline-end:0;min-width:255px;background:#0a2430;
+    border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:var(--shadow);z-index:90;display:grid;gap:2px}
+  .navitem .sub a{display:block;padding:8px 11px;border-radius:9px;font-size:12.7px;color:var(--ink-dim)}
+  .navitem .sub a:hover{background:rgba(245,166,35,.12);color:#fff}
+
+  /* ---------- image cards + hero band ---------- */
+  .card-thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:12px;
+    margin:0 0 12px;border:1px solid var(--line-soft)}
+  .hero-band{display:block;position:relative;margin:10px 0 0;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+  .hero-band img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+  .hero-band span{position:absolute;inset-inline-start:18px;bottom:16px;background:rgba(6,24,32,.84);
+    border:1px solid var(--line);color:#fff;padding:9px 14px;border-radius:12px;font-size:13px;font-weight:700}
+  img{max-width:100%;height:auto}
+
+  @media (max-width:1200px){
+    nav.main a,.navitem>summary{padding:6px 7px;font-size:12.4px}
+  }
+  @media (max-width:980px){
+    nav.main{flex-wrap:wrap;align-items:stretch}
+    .navitem{width:100%}
+    .navitem>summary{width:100%;justify-content:space-between;padding:11px 12px;font-size:14px}
+    .navitem .sub{position:static;min-width:0;background:transparent;border:0;box-shadow:none;padding:2px 10px 8px;margin:0}
+    .navitem .sub a{padding:9px 10px;font-size:13.2px;background:rgba(255,255,255,.035);margin-bottom:3px}
+  }
+  @media (max-width:760px){
+    .fgrid{grid-template-columns:1fr}
+    .hero-band span{font-size:12px;padding:7px 11px;inset-inline-start:12px;bottom:12px}
+  }
+  @media (max-width:480px){
+    .brand small{display:none}
+    .brand h1{font-size:17px}
+  }
+</style>
+<link rel="canonical" href="https://france-iran.ir/index.html" />
+<meta property="og:url" content="https://france-iran.ir/index.html" />
+<meta property="og:site_name" content="فرانسه‌نشین" />
+<meta property="og:image" content="https://france-iran.ir/assets/img/img-eqamat.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="675" />
+<meta property="og:image:alt" content="تصویر شاخص صفحه — فرانسه‌نشین" />
+<meta property="og:description" content="فرانسه‌نشین؛ پورتال فارسی اطلاعات و ابزارهای زندگی در فرانسه — از اقامت (titre de séjour) و بیمه تا مالیات، مسکن و هزینهٔ زندگی." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="فرانسه‌نشین | همیار فارسی‌زبانان مقیم فرانسه" />
+<meta name="twitter:description" content="فرانسه‌نشین؛ پورتال فارسی اطلاعات و ابزارهای زندگی در فرانسه — از اقامت (titre de séjour) و بیمه تا مالیات، مسکن و هزینهٔ زندگی." />
+<meta name="twitter:image" content="https://france-iran.ir/assets/img/img-eqamat.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "فرانسه‌نشین (France-Neshin)",
+      "alternateName": "France-Neshin",
+      "url": "https://france-iran.ir",
+      "logo": { "@type": "ImageObject", "url": "https://france-iran.ir/assets/logo-512.png", "width": 512, "height": 512 },
+      "email": "info@france-iran.ir",
+      "telephone": "+982191693955",
+      "contactPoint": [
+        { "@type": "ContactPoint", "telephone": "+982191693955", "contactType": "customer support", "areaServed": "IR", "availableLanguage": ["fa"] },
+        { "@type": "ContactPoint", "telephone": "+436889763256", "contactType": "customer support", "areaServed": "EU", "availableLanguage": ["fa", "fr"] }
+      ],
+      "description": "پورتال فارسی‌زبان اطلاعات مهاجرت، اقامت، امور اداری، مالیات و زندگی در فرانسه.",
+      "areaServed": "FR",
+      "knowsLanguage": ["fa-IR", "fr-FR"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "فرانسه‌نشین",
+      "alternateName": "France-Neshin",
+      "url": "https://france-iran.ir",
+      "inLanguage": "fa-IR",
+      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" }
+    },
+    {
+      "@type": "WebPage",
+      "name": "فرانسه‌نشین | همیار فارسی‌زبانان مقیم فرانسه",
+      "description": "فرانسه‌نشین؛ پورتال فارسی اطلاعات و ابزارهای زندگی در فرانسه — از اقامت (titre de séjour) و بیمه تا مالیات، مسکن و هزینهٔ زندگی.",
+      "url": "https://france-iran.ir/",
+      "inLanguage": "fa-IR",
+      "dateModified": "2026-12-07",
+      "isPartOf": { "@type": "WebSite", "name": "فرانسه‌نشین", "url": "https://france-iran.ir" },
+      "about": ["مهاجرت به فرانسه", "اقامت در فرانسه", "زندگی در فرانسه"]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+<div class="newsbar">
+  <div class="wrap inner">
+    <span class="tag">📰 خبرنامهٔ فرانسه</span>
+    <div class="ticker">
+      <span><b>اقامت:</b> تمدید titre de séjour از طریق پلتفرم ANEF — حداقل ۳ ماه پیش از انقضا</span>
+      <span><b>سلامت:</b> کاهش زمان صدور carte Vitale پس از ثبت پرونده در CPAM</span>
+      <span><b>مسکن:</b> کمک‌هزینهٔ اجارهٔ CAF (APL) برای دانشجویان ایرانی فعال شد</span>
+      <span><b>مالیات:</b> اعلامیهٔ درآمد ۲۰۲۶ در impots.gouv.fr — مهلت خرداد/ژوئن</span>
+      <span><b>کار:</b> فهرست مشاغل دارای کمبود نیرو (métiers en tension) به‌روزرسانی شد</span>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#main">
+      <div class="logo logo-img"><img src="assets/logo.webp" width="46" height="46" alt="فرانسه‌نشین — France-Neshin"  loading="eager" decoding="async"/></div>
+      <div>
+        <h1>فرانسه‌نشین</h1>
+        <small>همیار فارسی‌زبانان مقیم فرانسه</small>
+      </div>
+    </a>
+
+    <nav class="main" id="menu">
+      <a href="index.html">🏠 خانه</a>
+      <details class="navitem"><summary>✈️ مهاجرت</summary><div class="sub">
+        <a href="mohajerat.html">همهٔ ۱۲ مسیر مهاجرت</a>
+        <a href="visa-kari-france.html">کار و مجوز کار</a>
+        <a href="passeport-talent.html">ویزای استعداد</a>
+        <a href="france-regroupement-familial.html">الحاق خانواده</a>
+        <a href="asile-france.html">پناهندگی</a>
+      </div></details>
+      <details class="navitem"><summary>🛂 اقامت</summary><div class="sub">
+        <a href="eqamat.html">راهنمای اقامت</a>
+        <a href="anva-titre-de-sejour.html">انواع کارت اقامت</a>
+        <a href="titre-de-sejour-ofii.html">OFII و اعتبارسنجی ویزا</a>
+        <a href="carte-resident-tabeeat.html">کارت ۱۰ ساله و تابعیت</a>
+      </div></details>
+      <details class="navitem"><summary>💼 کار و تحصیل</summary><div class="sub">
+        <a href="kar.html">کار و اشتغال</a>
+        <a href="tahsil.html">تحصیل در فرانسه</a>
+        <a href="eqamat-tahsili-france.html">اقامت تحصیلی</a>
+        <a href="auto-entrepreneur-france.html">خوداشتغالی</a>
+      </div></details>
+      <details class="navitem"><summary>🏡 زندگی</summary><div class="sub">
+        <a href="zendegi.html">زندگی در فرانسه</a>
+        <a href="avvalin-30-rooz-france.html">۳۰ روز اول</a>
+        <a href="maliyat.html">مالیات</a>
+        <a href="ejare-maskan-france.html">مسکن و اجاره</a>
+        <a href="bime-darmani-france.html">سلامت و بیمه</a>
+        <a href="zaban-faransavi.html">زبان فرانسه</a>
+        <a href="zendegi-roozmare-france.html">حمل‌ونقل و روزمره</a>
+        <a href="khanevade-va-koodakan.html">خانواده و کودکان</a>
+        <a href="ezterari-france.html">اضطراری و ایمنی</a>
+        <a href="shahrha.html">شهرها</a>
+      </div></details>
+      <details class="navitem"><summary>📚 راهنماها</summary><div class="sub">
+        <a href="maghalat.html">همهٔ راهنماها</a>
+        <a href="blog.html">مقالات و تحلیل</a>
+        <a href="abzarha.html">ابزارها و ماشین‌حساب</a>
+      </div></details>
+      <a href="about.html">ℹ️ درباره</a>
+      <a href="contact.html">📞 تماس</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="btn btn-ghost" id="navToggle" aria-label="منو">☰</button>
+      <a class="btn btn-gold" href="#tools">⚡ شروع سریع</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><span class="dot"></span> مجموعاً مستقل و رایگان — برای ایرانیان مقیم فرانسه</span>
+        <h2>فرانسه‌نشین: راهنمای جامع <em>زندگی، اقامت و امور اداری</em> در فرانسه</h2>
+        <p class="lead">
+          از نخستین قدم پس از ورود — ثبت‌نام در OFII و دریافت کارت ویتال — تا تمدید اقامت در پرفکتور،
+          کمک‌هزینهٔ مسکن CAF، اظهارنامهٔ مالیاتی و زندگی روزمره در پاریس، لیون، مارسی و تولوز.
+          همه‌چیز به فارسی، ساده و مرحله‌به‌مرحله.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="abzarha.html">🧮 محاسبهٔ هزینهٔ زندگی</a>
+          <a class="btn btn-ghost" href="avvalin-30-rooz-france.html">🧭 چک‌لیست ۳۰ روز اول</a>
+        </div>
+        <div class="quick">
+          <a class="chip" href="#services">🪪 اقامت و پرفکتور</a>
+          <a class="chip" href="#health">🩺 کارت ویتال و بیمه</a>
+          <a class="chip" href="#housing">🏠 اجاره و CAF</a>
+          <a class="chip" href="#work">💼 کار و مالیات</a>
+          <a class="chip" href="#language">🎓 زبان فرانسه</a>
+          <a class="chip" href="#official">🔗 درگاه‌های رسمی</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3>۶ گام طلایی بعد از ورود به فرانسه</h3>
+        <p class="sub">به ترتیب انجام دهید — بیشتر کارها آنلاین است</p>
+        <div class="step"><div class="n">۱</div><div><b>تأیید ویزا در OFII / ANEF</b><span>VLS-TS باید ظرف ۳ ماه معتبرسازی شود</span></div></div>
+        <div class="step"><div class="n">۲</div><div><b>افتتاح حساب بانکی</b><span>برای گرفتن RIB — کلید همهٔ امور اداری</span></div></div>
+        <div class="step"><div class="n">۳</div><div><b>ثبت پروندهٔ CPAM</b><span>دریافت شمارهٔ تأمین اجتماعی و کارت ویتال</span></div></div>
+        <div class="step"><div class="n">۴</div><div><b>ثبت مسکن و درخواست APL</b><span>کمک‌هزینهٔ اجاره از CAF</span></div></div>
+        <div class="step"><div class="n">۵</div><div><b>دریافت شمارهٔ مالیاتی</b><span>numéro fiscal از impots.gouv.fr</span></div></div>
+        <div class="step"><div class="n">۶</div><div><b>ثبت‌نام دورهٔ زبان</b><span>سطح A2 برای اقامت چندساله، B1 برای ۱۰ ساله</span></div></div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <a class="hero-band" href="avvalin-30-rooz-france.html" aria-label="راهنمای کامل ۳۰ روز اول در فرانسه">
+      <img src="assets/img/hero-france.jpg" width="1200" height="675" alt="بام‌های پاریس در نور عصر — فرانسه‌نشین" loading="lazy"  decoding="async"/>
+      <span>🧭 راهنمای کامل ۳۰ روز اول در فرانسه ←</span>
+    </a>
+  </div>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>چرا فرانسه‌نشین؟</h2>
+          <p>یک مرجع مستقل، به‌روز و فارسی برای زندگی در فرانسه</p>
+        </div>
+      </div>
+      <div class="grid g3">
+        <div class="card"><span class="ico">✅</span><h3>اطلاعات بر پایهٔ منابع رسمی</h3><p>همهٔ راهنماها بر اساس service-public.fr، ameli.fr، caf.fr، impots.gouv.fr و پورتال‌های پرفکتور تنظیم شده‌اند.</p></div>
+        <div class="card"><span class="ico">🧮</span><h3>ابزارهای محاسباتی</h3><p>برآورد هزینهٔ زندگی، حقوق خالص، کمک‌هزینهٔ مسکن و برنامهٔ مالی ماهانه — بدون نیاز به ثبت‌نام.</p></div>
+        <div class="card"><span class="ico">🗣️</span><h3>به زبان ساده و فارسی</h3><p>اصطلاحات اداری فرانسه در کنار معادل فارسی، تا فرم‌ها و نامه‌های رسمی گیج‌تان نکند.</p></div>
+        <div class="card"><span class="ico">📍</span><h3>پوشش شهرهای اصلی</h3><p>پاریس، لیون، مارسی، تولوز، نیس، بوردو و لیل — از اجاره‌بها تا حمل‌ونقل و ادارات محلی.</p></div>
+        <div class="card"><span class="ico">🤝</span><h3>مستقل و بدون وابستگی</h3><p>پلتفرمی داوطلبانه از خودِ جامعه؛ بدون فروش خدمات مهاجرتی و بدون وابستگی سیاسی.</p></div>
+        <div class="card"><span class="ico">📱</span><h3>واکنش‌گرا و سریع</h3><p>طراحی مناسب موبایل، تبلت و دسکتاپ؛ همهٔ چک‌لیست‌ها و ابزارها در دسترس و آفلاین‌پذیر.</p></div>
+      </div>
+
+      <div class="statrow">
+        <div class="stat"><b>۳۰۰+</b><span>راهنما و مقاله</span></div>
+        <div class="stat"><b>۱۲</b><span>ابزار محاسباتی</span></div>
+        <div class="stat"><b>۱۸</b><span>شهر پوشش‌داده‌شده</span></div>
+        <div class="stat"><b>۹۰٪</b><span>خدمات به‌صورت آنلاین</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>🧮 ابزار محاسبهٔ هزینهٔ زندگی</h2>
+          <p>برآورد واقعی مخارج ماهانه بر اساس شهر و سبک زندگی — ۲۰۲۶</p>
+        </div>
+      </div>
+
+      <div class="tool">
+        <h3>شبیه‌ساز بودجهٔ ماهانه</h3>
+        <p class="hint">شهر، سبک معیشت و تعداد نفرات را انتخاب کنید؛ برآورد به‌صورت لحظه‌ای محاسبه می‌شود.</p>
+
+        <div class="fields">
+          <div class="field">
+            <label for="city">شهر محل سکونت</label>
+            <select id="city">
+              <option value="paris">پاریس (Paris)</option>
+              <option value="lyon">لیون (Lyon)</option>
+              <option value="marseille">مارسی (Marseille)</option>
+              <option value="toulouse">تولوز (Toulouse)</option>
+              <option value="nice">نیس (Nice)</option>
+              <option value="bordeaux">بوردو (Bordeaux)</option>
+              <option value="lille">لیل (Lille)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="style">سبک معیشت</label>
+            <select id="style">
+              <option value="student">🎓 دانشجویی (اشتراکی)</option>
+              <option value="single" selected>🏢 مجرد شاغل</option>
+              <option value="family">👪 خانواده (۳ نفر)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="people">تعداد نفرات: <span id="peopleOut">۱</span></label>
+            <input type="range" id="people" min="1" max="5" value="1" />
+          </div>
+        </div>
+
+        <div class="result">
+          <div><b id="total">€ ۰</b><small>مجموع برآورد ماهانه</small></div>
+          <div><b id="yearly">€ ۰</b><small>برآورد سالانه</small></div>
+          <div><b id="perPerson">€ ۰</b><small>سهم هر نفر</small></div>
+        </div>
+
+        <div class="bars" id="bars"></div>
+        <p class="hint" style="margin:16px 0 0">
+          ℹ️ ارقام برآوردی و میانگین هستند؛ اجاره‌بها در مرکز پاریس می‌تواند تا ۴۰٪ بیشتر باشد.
+          کمک‌هزینهٔ مسکن (APL) و تخفیف‌های دانشجویی در این محاسبه لحاظ نشده‌اند.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>🏛️ خدمات فرانسه‌نشین</h2>
+          <p>دسته‌بندی‌های کلیدی زندگی در فرانسه</p>
+        </div>
+        <a class="more" href="#official">همهٔ درگاه‌ها ←</a>
+      </div>
+      <div class="grid g4">
+        <a class="card" href="eqamat.html"><img class="card-thumb" src="assets/img/img-eqamat.jpg" width="1200" height="675" alt="اقامت و پرفکتور در فرانسه — پرونده و مدارک" loading="lazy"  decoding="async"/><h3>🪪 اقامت و پرفکتور</h3><p>titre de séjour، تمدید، ANEF و تغییر وضعیت</p></a>
+        <a class="card" href="bime-darmani-france.html"><img class="card-thumb" src="assets/img/img-salamat.jpg" width="1200" height="675" alt="سلامت و بیمه در فرانسه — داروخانه و کارت ویتال" loading="lazy"  decoding="async"/><h3>🩺 سلامت و بیمه</h3><p>کارت ویتال، CPAM، پزشک خانواده و داروخانه</p></a>
+        <a class="card" href="ejare-maskan-france.html"><img class="card-thumb" src="assets/img/img-maskan.jpg" width="1200" height="675" alt="مسکن و اجاره در فرانسه — ساختمان پاریسی" loading="lazy"  decoding="async"/><h3>🏠 مسکن و اجاره</h3><p>bail، ضمانت، CAF و کمک‌هزینهٔ APL</p></a>
+        <a class="card" href="kar.html"><img class="card-thumb" src="assets/img/img-kar.jpg" width="1200" height="675" alt="کار و قرارداد در فرانسه" loading="lazy"  decoding="async"/><h3>💼 کار و مالیات</h3><p>CDI/CDD، France Travail، اظهارنامه و حقوق خالص</p></a>
+        <a class="card" href="tahsil.html"><img class="card-thumb" src="assets/img/img-tahsil.jpg" width="1200" height="675" alt="تحصیل و زبان در فرانسه — کلاس دانشگاه" loading="lazy"  decoding="async"/><h3>🎓 تحصیل و زبان</h3><p>Campus France، DELF/DALF و دوره‌های زبان</p></a>
+        <a class="card" href="khanevade-va-koodakan.html"><img class="card-thumb" src="assets/img/img-khanevade.jpg" width="1200" height="675" alt="خانواده و کودکان در فرانسه" loading="lazy"  decoding="async"/><h3>👨‍👩‍👧 خانواده و کودکان</h3><p>مدرسه، مهدکودک، allocations familiales</p></a>
+        <a class="card" href="zendegi-roozmare-france.html"><img class="card-thumb" src="assets/img/img-roozmare.jpg" width="1200" height="675" alt="حمل‌ونقل و زندگی روزمره در فرانسه" loading="lazy"  decoding="async"/><h3>🚇 حمل‌ونقل و روزمره</h3><p>Navigo، RATP/SNCF، La Poste و خرید</p></a>
+        <a class="card" href="ezterari-france.html"><img class="card-thumb" src="assets/img/img-ezterari.jpg" width="1200" height="675" alt="شماره‌های اضطراری و ایمنی در فرانسه" loading="lazy"  decoding="async"/><h3>🚨 اضطراری</h3><p>۱۵، ۱۷، ۱۸، ۱۱۲ و شماره‌های مفید</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIRST WEEKS -->
+  <section id="first">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>🧭 اولین ۳۰ روز در فرانسه</h2>
+          <p>گام‌به‌گام تا استقرار و دریافت مدارک پایه</p>
+        </div>
+        <a class="more" href="avvalin-30-rooz-france.html">صفحهٔ کامل ←</a>
+      </div>
+      <div class="timeline">
+        <div class="tl"><div class="n">۱</div><div>
+          <b>معتبرسازی ویزا</b> <span class="fr">Validation du visa VLS-TS</span>
+          <p>اگر با ویزای بلندمدت VLS-TS وارد شده‌اید، ظرف ۳ ماه اول باید آن را در پورتال ANEF معتبرسازی کنید؛ همین کار جانشین کارت اقامت سال اول است.</p>
+        </div></div>
+        <div class="tl"><div class="n">۲</div><div>
+          <b>افتتاح حساب بانکی</b> <span class="fr">Compte bancaire + RIB</span>
+          <p>بدون RIB تقریباً هیچ قرارداد، بیمه یا کمک‌هزینه‌ای امکان‌پذیر نیست. برای دانشجو، حساب‌های بدون هزینه مناسب‌ترند.</p>
+        </div></div>
+        <div class="tl"><div class="n">۳</div><div>
+          <b>پروندهٔ بیمهٔ سلامت</b> <span class="fr">CPAM / Assurance maladie</span>
+          <p>فرم و مدارک را به CPAM محله بفرستید یا آنلاین ثبت کنید. صدور carte Vitale معمولاً چند هفته تا چند ماه طول می‌کشد؛ در این فاصله «attestation de droits» کافی است.</p>
+        </div></div>
+        <div class="tl"><div class="n">۴</div><div>
+          <b>درخواست کمک‌هزینهٔ مسکن</b> <span class="fr">CAF — APL / ALS</span>
+          <p>پروندهٔ CAF را با قرارداد اجاره و RIB تشکیل دهید. کمک‌هزینه از ماه ورود قابل محاسبه است، پس زودتر اقدام کنید.</p>
+        </div></div>
+        <div class="tl"><div class="n">۵</div><div>
+          <b>شمارهٔ مالیاتی</b> <span class="fr">Numéro fiscal</span>
+          <p>حتی با درآمد صفر هم اظهارنامه بدهید؛ شمارهٔ مالیاتی برای دریافت کمک‌هزینه‌ها و برخی خدمات اداری ضروری است.</p>
+        </div></div>
+        <div class="tl"><div class="n">۶</div><div>
+          <b>انتخاب پزشک خانواده</b> <span class="fr">Médecin traitant</span>
+          <p>با اعلام پزشک خانوادگی، بازپرداخت بیمهٔ پایه کامل‌تر می‌شود. برای تکمیل پوشش، یک mutuelle هم لازم است.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOUSING -->
+  <section id="housing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>🏠 مسکن و اجاره در فرانسه</h2><p>از یافتن خانه تا دریافت APL</p></div>
+      </div>
+      <div class="grid g3">
+        <div class="card"><span class="ico">📄</span><h3>قرارداد اجاره (Bail)</h3><p>برای اقامت اصلی معمولاً قرارداد یک‌سالهٔ قابل تمدید منعقد می‌شود. پیش از امضا، «état des lieux» و فهرست تجهیزات را دقیق بررسی کنید.</p></div>
+        <div class="card"><span class="ico">🔐</span><h3>ودیعه و ضامن</h3><p>ودیعه معمولاً یک ماه اجاره است. بدون ضامن فرانسوی، از سامانهٔ دولتی Visale یا Garantme استفاده کنید.</p></div>
+        <div class="card"><span class="ico">💶</span><h3>کمک‌هزینه (APL)</h3><p>CAF بخشی از اجاره را مستقیم به شما یا مالک پرداخت می‌کند. مبلغ به درآمد، شهر و تعداد نفرات بستگی دارد.</p></div>
+        <div class="card"><span class="ico">🏢</span><h3>مسکن اجتماعی (HLM)</h3><p>درخواست از طریق پورتال دولتی ثبت می‌شود؛ زمان انتظار در پاریس می‌تواند چند سال باشد.</p></div>
+        <div class="card"><span class="ico">🔎</span><h3>پیدا کردن خانه</h3><p>سایت‌های SeLoger، Leboncoin و PAP؛ مراقب آگهی‌های جعلی و درخواست واریز پیش از بازدید باشید.</p></div>
+        <div class="card"><span class="ico">🧾</span><h3>بیمهٔ مسکن</h3><p>بیمهٔ responsabilité civile برای هر مستأجر الزامی است و هزینهٔ سالانهٔ کمی دارد.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HEALTH -->
+  <section id="health">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>🩺 سلامت و بیمه</h2><p>مسیر دریافت کارت ویتال و استفاده از خدمات درمانی</p></div>
+      </div>
+      <div class="grid g2">
+        <div class="card"><span class="ico">💳</span><h3>کارت ویتال (Carte Vitale)</h3><p>پس از ثبت پرونده در CPAM صادر می‌شود. با آن، سهم بیمهٔ پایه در مطب و داروخانه به‌صورت خودکار کسر می‌شود. تا زمان صدور، گواهی حقوق (attestation) را همراه داشته باشید.</p></div>
+        <div class="card"><span class="ico">➕</span><h3>بیمهٔ تکمیلی (Mutuelle)</h3><p>بیمهٔ پایه حدود ۷۰٪ هزینه‌ها را پوشش می‌دهد؛ بقیه با mutuelle جبران می‌شود. برای دانشجویان، بیمهٔ دانشجویی ارزان‌قیمت وجود دارد.</p></div>
+        <div class="card"><span class="ico">👨‍⚕️</span><h3>پزشک خانواده</h3><p>در سامانهٔ Doctolib نوبت بگیرید. مراجعه بدون معرفی پزشک خانواده، بازپرداخت کمتری دارد.</p></div>
+        <div class="card"><span class="ico">💊</span><h3>داروخانه</h3><p>داروهای نسخه‌ای با کارت ویتال و بخشی از هزینه پرداخت می‌شود. داروهای بدون نسخه آزادند.</p></div>
+      </div>
+
+      <div class="grid g4" style="margin-top:14px" id="emergency">
+        <div class="card"><span class="ico">🚑</span><h3>SAMU — ۱۵</h3><p>فوریت‌های پزشکی</p></div>
+        <div class="card"><span class="ico">🚓</span><h3>پلیس — ۱۷</h3><p>امنیت و گزارش سرقت</p></div>
+        <div class="card"><span class="ico">🚒</span><h3>آتش‌نشانی — ۱۸</h3><p>آتش، حادثه، نجات</p></div>
+        <div class="card"><span class="ico">🆘</span><h3>اروپا — ۱۱۲</h3><p>شمارهٔ اضطراری اتحادیهٔ اروپا</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>💼 کار، حقوق و مالیات</h2><p>از قرارداد کار تا اظهارنامهٔ مالیاتی</p></div>
+      </div>
+      <div class="grid g3">
+        <div class="card"><span class="ico">📝</span><h3>قرارداد کار</h3><p>CDI دائمی است و CDD مدت‌دار. حداقل دستمزد (SMIC) در حدود ۱٬۴۳۰ یورو خالص ماهانه است.</p></div>
+        <div class="card"><span class="ico">🧾</span><h3>فیش حقوقی (Fiche de paie)</h3><p>حقوق ناخالص (brut) با کسورات بیمه و مالیات به خالص (net) تبدیل می‌شود؛ نرخ مالیات در فیش درج است.</p></div>
+        <div class="card"><span class="ico">📊</span><h3>اظهارنامهٔ مالیاتی</h3><p>هر سال بهار در impots.gouv.fr تکمیل می‌شود، حتی با درآمد صفر. تأخیر جریمه دارد.</p></div>
+        <div class="card"><span class="ico">🔎</span><h3>France Travail</h3><p>ثبت‌نام برای بیمهٔ بیکاری (ARE)، جستجوی کار و دوره‌های بازآموزی.</p></div>
+        <div class="card"><span class="ico">🏢</span><h3>خوداشتغالی</h3><p>وضعیت micro-entrepreneur ساده‌ترین مسیر شروع کسب‌وکار مستقل است.</p></div>
+        <div class="card"><span class="ico">📄</span><h3>معادل‌سازی مدرک</h3><p>برای مشاغل-regulated و ادامهٔ تحصیل، ارزیابی مدرک از طریق ENIC-NARIC انجام می‌شود.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGE -->
+  <section id="language">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>🎓 زبان و تحصیل</h2><p>مسیر یادگیری فرانسه و ورود به دانشگاه</p></div>
+      </div>
+      <div class="grid g3">
+        <div class="card"><span class="ico">🗣️</span><h3>سطوح زبان</h3><p>A1 تا C2 بر اساس چارچوب اروپایی. برای اقامت چندساله سطح A2 و برای اقامت ۱۰ ساله سطح B1 لازم است.</p></div>
+        <div class="card"><span class="ico">📜</span><h3>مدرک DELF / DALF</h3><p>مدارک رسمی و مادام‌العمر زبان فرانسه؛ آزمون‌ها در مراکز Alliance Française برگزار می‌شوند.</p></div>
+        <div class="card"><span class="ico">🏫</span><h3>دوره‌های دولتی</h3><p>دوره‌های زبان رایگان یا کم‌هزینه در مراکز شهری و انجمن‌ها برای مقیمان ارائه می‌شود.</p></div>
+        <div class="card"><span class="ico">🎓</span><h3>Campus France</h3><p>مسیر رسمی درخواست پذیرش دانشگاه‌های فرانسه برای دانشجویان بین‌المللی.</p></div>
+        <div class="card"><span class="ico">💶</span><h3>هزینهٔ تحصیل</h3><p>دانشگاه دولتی برای غیر اروپایی‌ها بسته به مقطع و رشته بین ۱۷۵ تا ۲٬۸۵۰ یورو در سال است.</p></div>
+        <div class="card"><span class="ico">🏠</span><h3>خوابگاه دانشجویی</h3><p>سامانهٔ CROUS ارزان‌ترین گزینه است؛ درخواست را زودتر از موعد ارسال کنید.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAMILY + DAILY -->
+  <section id="family">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>👨‍👩‍👧 خانواده، کودکان و زندگی روزمره</h2><p>مدرسه، کمک‌هزینه‌ها، حمل‌ونقل و خرید</p></div>
+      </div>
+      <div class="grid g3">
+        <div class="card"><span class="ico">🏫</span><h3>ثبت‌نام مدرسه</h3><p>ثبت‌نام در مدرسهٔ دولتی از طریق شهرداری (mairie) محل سکونت انجام می‌شود و رایگان است.</p></div>
+        <div class="card"><span class="ico">👶</span><h3>مهدکودک (Crèche)</h3><p>ظرفیت محدود است؛ درخواست را از طریق شهرداری و چند ماه قبل ثبت کنید.</p></div>
+        <div class="card"><span class="ico">💶</span><h3>کمک‌هزینهٔ فرزند</h3><p>allocations familiales از CAF برای خانواده‌های دارای فرزند پرداخت می‌شود.</p></div>
+        <div class="card" id="daily" style="scroll-margin-top:90px"><span class="ico">🚇</span><h3>حمل‌ونقل عمومی</h3><p>اشتراک ماهانهٔ Navigo در پاریس حدود ۸۸ یورو است؛ برای دانشجو و کم‌درآمد تعرفهٔ کاهشی وجود دارد.</p></div>
+        <div class="card"><span class="ico">📮</span><h3>La Poste و خدمات</h3><p>ارسال مدارک رسمی، تحویل نامه‌های اداری و خدمات بانکی پستی.</p></div>
+        <div class="card"><span class="ico">🛒</span><h3>خرید روزمره</h3><p>فروشگاه‌های زنجیره‌ای و بازارهای هفتگی (marché) معمولاً ارزان‌تر از فروشگاه‌های محله‌اند.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFICIAL -->
+  <section id="official">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>🔗 درگاه‌های رسمی فرانسه</h2><p>دسترسی مستقیم به سامانه‌های دولتی — بدون واسطه</p></div>
+      </div>
+      <div class="grid g4">
+        <a class="linkcard" href="https://www.service-public.fr" target="_blank" rel="noopener"><span class="ico">🏛️</span><div><b>service-public.fr</b><span>راهنمای رسمی خدمات عمومی</span></div></a>
+        <a class="linkcard" href="https://administration-etrangers-en-france.interieur.gouv.fr" target="_blank" rel="noopener"><span class="ico">🪪</span><div><b>ANEF</b><span>اقامت، تمدید و معتبرسازی ویزا</span></div></a>
+        <a class="linkcard" href="https://www.ameli.fr" target="_blank" rel="noopener"><span class="ico">🩺</span><div><b>ameli.fr</b><span>بیمهٔ سلامت و کارت ویتال</span></div></a>
+        <a class="linkcard" href="https://www.caf.fr" target="_blank" rel="noopener"><span class="ico">🏠</span><div><b>caf.fr</b><span>کمک‌هزینهٔ مسکن و خانواده</span></div></a>
+        <a class="linkcard" href="https://www.impots.gouv.fr" target="_blank" rel="noopener"><span class="ico">💰</span><div><b>impots.gouv.fr</b><span>اظهارنامه و امور مالیاتی</span></div></a>
+        <a class="linkcard" href="https://www.francetravail.fr" target="_blank" rel="noopener"><span class="ico">💼</span><div><b>France Travail</b><span>کاریابی و بیمهٔ بیکاری</span></div></a>
+        <a class="linkcard" href="https://www.campusfrance.org" target="_blank" rel="noopener"><span class="ico">🎓</span><div><b>Campus France</b><span>پذیرش و ویزای تحصیلی</span></div></a>
+        <a class="linkcard" href="https://www.ratp.fr" target="_blank" rel="noopener"><span class="ico">🚇</span><div><b>RATP</b><span>حمل‌ونقل شهری پاریس</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div><h2>❓ پرسش‌های متداول</h2><p>پاسخ کوتاه به پرتکرارترین سوال‌های تازه‌واردان</p></div>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>اولین کاری که بعد از ورود به فرانسه باید انجام دهم چیست؟</summary>
+          <p>اگر ویزای شما VLS-TS است، معتبرسازی آن در پورتال ANEF اولویت اول است (ظرف ۳ ماه). سپس حساب بانکی و پروندهٔ CPAM را در دستور کار بگذارید؛ بدون RIB و شمارهٔ بیمه، بقیهٔ امور کند پیش می‌رود.</p>
+        </details>
+        <details class="q">
+          <summary>تمدید اقامت (titre de séjour) را از چه زمانی شروع کنم؟</summary>
+          <p>حداقل ۳ تا ۴ ماه پیش از تاریخ انقضا. درخواست از طریق پورتال ANEF ثبت می‌شود و رسید درخواست (récépissé) تا صدور کارت جدید اعتبار قانونی دارد.</p>
+        </details>
+        <details class="q">
+          <summary>آیا خدمات فرانسه‌نشین رایگان است؟</summary>
+          <p>بله. فرانسه‌نشین یک پلتفرم مستقل و داوطلبانه است و همهٔ راهنماها و ابزارهای آن بدون هزینه در اختیار شماست.</p>
+        </details>
+        <details class="q">
+          <summary>برای گرفتن APL چه مدارکی لازم است؟</summary>
+          <p>قرارداد اجاره، RIB، مدارک هویتی و اقامتی، و شمارهٔ تأمین اجتماعی. پرونده در caf.fr تشکیل می‌شود و کمک‌هزینه از ماه ورود محاسبه می‌شود.</p>
+        </details>
+        <details class="q">
+          <summary>چه سطحی از زبان فرانسه برای اقامت لازم است؟</summary>
+          <p>برای اقامت چندساله (carte pluriannuelle) سطح A2 و برای اقامت ۱۰ ساله سطح B1 الزامی شده است. برای شهروندی، سطح بالاتر و آزمون مدنی هم لازم است.</p>
+        </details>
+        <details class="q">
+          <summary>هزینهٔ زندگی در پاریس چقدر است؟</summary>
+          <p>برای یک فرد مجرد شاغل، حدود ۱٬۷۰۰ تا ۲٬۲۰۰ یورو در ماه با اجارهٔ یک آپارتمان کوچک. در شهرهای دیگر معمولاً ۲۰ تا ۳۵ درصد کمتر است. از شبیه‌ساز بودجهٔ همین صفحه استفاده کنید.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="maghalat">
+    <div class="sec-head">
+      <div>
+        <h2>📚 راهنماهای تخصصی فرانسه‌نشین</h2>
+        <p>هر موضوع، یک صفحهٔ مستقل با منابع رسمی، جدول مقایسه و پرسش‌های متداول</p>
+      </div>
+      <a class="more" href="maghalat.html">همهٔ ۱۶ راهنما ←</a>
+    </div>
+    <div class="grid g3">
+      <a class="card" href="rahnamaye-mohajerat-france.html">
+        <span class="ico">🧭</span>
+        <h3>راهنمای جامع مهاجرت به فرانسه</h3>
+        <p>مقایسهٔ همهٔ مسیرها، مدارک، مراحل ویزا و ۳۰ روز اول پس از ورود.</p>
+        <span class="meta">راهنمای مادر · ۱۲ دقیقه</span>
+      </a>
+      <a class="card" href="anva-titre-de-sejour.html">
+        <span class="ico">🛂</span>
+        <h3>انواع کارت اقامت (titre de séjour)</h3>
+        <p>تفاوت VLS-TS، کارت یک‌ساله، چندساله و carte de résident در یک جدول.</p>
+        <span class="meta">اقامت · ۱۰ دقیقه</span>
+      </a>
+      <a class="card" href="titre-de-sejour-ofii.html">
+        <span class="ico">🏛️</span>
+        <h3>Titre de séjour و OFII</h3>
+        <p>اعتبارسنجی ویزا، اثبات سکونت، وقت پرفکتور و تمدید بدون رفت‌وبرگشت.</p>
+        <span class="meta">امور اداری · ۱۱ دقیقه</span>
+      </a>
+      <a class="card" href="passeport-talent.html">
+        <span class="ico">⭐</span>
+        <h3>ویزای استعداد (Passeport Talent)</h3>
+        <p>دسته‌های قانونی، شرط درآمد، مدارک، همراهی خانواده و تمدید.</p>
+        <span class="meta">ویزا · ۱۲ دقیقه</span>
+      </a>
+      <a class="card" href="visa-kari-france.html">
+        <span class="ico">💼</span>
+        <h3>ویزای کاری و مجوز کار</h3>
+        <p>نقش کارفرما، autorisation de travail، CDI/CDD و تغییر وضعیت.</p>
+        <span class="meta">کار · ۱۲ دقیقه</span>
+      </a>
+      <a class="card" href="eqamat-tahsili-france.html">
+        <span class="ico">🎓</span>
+        <h3>اقامت تحصیلی فرانسه</h3>
+        <p>از Campus France و پذیرش تا اقامتگاه دانشجویی و APS پس از تحصیل.</p>
+        <span class="meta">تحصیل · ۱۲ دقیقه</span>
+      </a>
+      <a class="card" href="maliat-france.html">
+        <span class="ico">🧾</span>
+        <h3>مالیات در فرانسه</h3>
+        <p>اقامت مالیاتی، اظهارنامهٔ ۲۰۴۲، کسر از منبع و مالیات خوداشتغالی.</p>
+        <span class="meta">مالی · ۱۲ دقیقه</span>
+      </a>
+      <a class="card" href="ejare-maskan-france.html">
+        <span class="ico">🏠</span>
+        <h3>اجارهٔ مسکن و ودیعه</h3>
+        <p>قرارداد bail، ضامن، پروندهٔ اجاره و پیش‌اخطار تخلیه.</p>
+        <span class="meta">مسکن · ۱۲ دقیقه</span>
+      </a>
+      <a class="card" href="bime-darmani-france.html">
+        <span class="ico">🩺</span>
+        <h3>بیمهٔ درمانی و کارت ویتال</h3>
+        <p>شمارهٔ تأمین اجتماعی، پروندهٔ CPAM، پزشک خانواده و mutuelle.</p>
+        <span class="meta">سلامت · ۱۱ دقیقه</span>
+      </a>
+      <a class="card" href="hesab-banki-france.html">
+        <span class="ico">🏦</span>
+        <h3>حساب بانکی و RIB</h3>
+        <p>حل مسئلهٔ «آدرس و حساب» و چرا RIB کلید بقیهٔ پرونده‌هاست.</p>
+        <span class="meta">بانک · ۱۰ دقیقه</span>
+      </a>
+      <a class="card" href="carte-resident-tabeeat.html">
+        <span class="ico">🇫🇷</span>
+        <h3>اقامت ۱۰ ساله و تابعیت</h3>
+        <p>تفاوت carte de résident با تابعیت و شرایط هر مسیر.</p>
+        <span class="meta">بلندمدت · ۱۱ دقیقه</span>
+      </a>
+      <a class="card" href="maghalat.html">
+        <span class="ico">📍</span>
+        <h3>زندگی در شهرهای فرانسه</h3>
+        <p>پاریس، لیون، مارسی، تولوز و نیس — هزینه، مسکن، کار و دانشگاه.</p>
+        <span class="meta">شهرها · ۵ راهنما</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="margin-bottom:6px">
+          <div class="logo logo-img"><img src="assets/logo.webp" width="46" height="46" alt="فرانسه‌نشین — France-Neshin"  loading="lazy" decoding="async"/></div>
+          <div><div style="font-size:17px;font-weight:800">فرانسه‌نشین</div><small style="color:var(--ink-mute);font-size:11.5px">France-Neshin</small></div>
+        </div>
+        <p class="fdesc">پورتال مستقل همیاری فارسی‌زبانان مقیم فرانسه — راهنمای اقامت، ابزارهای مالی و تسهیل مسیرهای اداری، بدون وابستگی سیاسی.</p>
+      </div>
+      <div>
+        <h4>بخش‌های اصلی</h4>
+        <ul>
+          <li><a href="anva-titre-de-sejour.html">اقامت و اداری</a></li>
+          <li><a href="ejare-maskan-france.html">مسکن و CAF</a></li>
+          <li><a href="bime-darmani-france.html">سلامت و بیمه</a></li>
+          <li><a href="maliat-france.html">کار و مالیات</a></li>
+          <li><a href="blog.html">مقالات و تحلیل</a></li>
+          <li><a href="maghalat.html">همهٔ مقالات</a></li>
+          <li><a href="about.html">دربارهٔ فرانسه‌نشین</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ابزارها</h4>
+        <ul>
+          <li><a href="#tools">شبیه‌ساز هزینهٔ زندگی</a></li>
+          <li><a href="#first">چک‌لیست ۳۰ روز اول</a></li>
+          <li><a href="#official">درگاه‌های رسمی</a></li>
+          <li><a href="#faq">سوالات متداول</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تماس و همراهی</h4>
+        <ul>
+          <li><a href="mailto:info@france-iran.ir">info@france-iran.ir</a></li>
+          <li><a href="https://france-iran.ir">france-iran.ir</a></li>
+          <li><a href="#emergency">شماره‌های اضطراری</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="notice">
+      ⚠️ سلب مسئولیت: همهٔ مطالب و ابزارهای این پورتال صرفاً برای اطلاع‌رسانی و راهنمایی اولیه است و جایگزین مشاورهٔ حقوقی یا اداری رسمی نیست.
+      پیش از هر اقدام، اطلاعات را با منابع رسمی فرانسه (service-public.fr و پورتال پرفکتور) تطبیق دهید.
+    </div>
+
+    <div class="copy">
+      <span>© ۲۰۲۶ فرانسه‌نشین — france-iran.ir</span>
+      <span>ساخته‌شده برای جامعهٔ فارسی‌زبان فرانسه 🇫🇷 🇮🇷</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* mobile menu */
+  const toggle = document.getElementById('navToggle');
+  const menu = document.getElementById('menu');
+  toggle.addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+  /* cost simulator */
+  const CITY = {
+    paris:    { label:'پاریس',    rent:{student:620, single:1050, family:1650}, factor:1.00 },
+    lyon:     { label:'لیون',     rent:{student:430, single:720,  family:1150}, factor:0.92 },
+    marseille:{ label:'مارسی',    rent:{student:380, single:640,  family:1000}, factor:0.88 },
+    toulouse: { label:'تولوز',    rent:{student:390, single:660,  family:1040}, factor:0.89 },
+    nice:     { label:'نیس',      rent:{student:450, single:760,  family:1200}, factor:0.95 },
+    bordeaux: { label:'بوردو',    rent:{student:420, single:700,  family:1120}, factor:0.91 },
+    lille:    { label:'لیل',      rent:{student:370, single:620,  family:980},  factor:0.88 }
+  };
+  const BASE = {
+    student:{ food:230, transport:35,  utilities:90,  phone:15, health:25, other:90 },
+    single: { food:330, transport:80,  utilities:135, phone:20, health:45, other:170 },
+    family: { food:640, transport:150, utilities:200, phone:35, health:95, other:280 }
+  };
+
+  const $ = id => document.getElementById(id);
+  const fa = n => n.toLocaleString('fa-IR');
+  const eur = n => '€ ' + fa(Math.round(n));
+
+  function calc(){
+    const city = CITY[$('city').value];
+    const style = $('style').value;
+    const people = Number($('people').value);
+    const f = city.factor;
+
+    const rent = city.rent[style];
+    const b = BASE[style];
+    const rows = [
+      ['اجاره مسکن', rent],
+      ['خورد و خوراک', b.food * f],
+      ['حمل‌ونقل', b.transport * f],
+      ['قبوض و انرژی', b.utilities * f],
+      ['تلفن و اینترنت', b.phone],
+      ['سلامت و بیمه', b.health],
+      ['سایر هزینه‌ها', b.other * f]
+    ];
+    // extra people add food + misc (not full rent)
+    if (people > 1){
+      rows[1][1] += (people - 1) * b.food * 0.45;
+      rows[6][1] += (people - 1) * b.other * 0.25;
+    }
+    const total = rows.reduce((s, r) => s + r[1], 0);
+
+    $('total').textContent = eur(total);
+    $('yearly').textContent = eur(total * 12);
+    $('perPerson').textContent = eur(total / people);
+    $('peopleOut').textContent = fa(people);
+
+    const max = Math.max(...rows.map(r => r[1]));
+    $('bars').innerHTML = rows.map(([name, val]) => `
+      <div class="barrow">
+        <span>${name}</span>
+        <div class="track"><i style="width:${(val / max * 100).toFixed(1)}%"></i></div>
+        <em>${eur(val)}</em>
+      </div>`).join('');
+  }
+
+  ['city','style','people'].forEach(id => $(id).addEventListener('input', calc));
+  calc();
+</script>
+</body>
+</html>

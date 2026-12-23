@@ -1,0 +1,98 @@
+# فرانسه‌نشین — France-Neshin (france-iran.ir)
+
+> پورتال مستقل فارسی‌زبان برای زندگی، اقامت، کار، تحصیل، مالیات و امور اداری در فرانسه.
+> محتوا به فارسی (fa-IR) و بر پایهٔ منابع رسمی فرانسه (service-public.fr، ameli.fr، caf.fr، impots.gouv.fr، interieur.gouv.fr) نوشته شده است.
+> هر صفحه تاریخ انتشار و آخرین بازبینی دارد؛ اعداد و رویه‌ها تغییرپذیرند و باید با منبع رسمی تطبیق داده شوند.
+
+## دربارهٔ این سایت
+- زبان: فارسی (راست‌به‌چپ)، اصطلاحات فرانسه در پرانتز
+- دامنهٔ رسمی: https://france-iran.ir
+- طبیعت محتوا: اطلاع‌رسانی و راهنمایی اولیه؛ مشاورهٔ حقوقی نیست و پروندهٔ فردی تشکیل نمی‌دهد
+- تماس: ۰۲۱ ۹۱۶۹ ۳۹۵۵ (ایران) · +43 688 9763 256 (اروپا) · واتس‌آپ +98 919 734 0829
+
+## صفحات اصلی
+- [خانه](https://france-iran.ir/index.html): نقشهٔ کلی سایت، شبیه‌ساز هزینهٔ زندگی، خدمات و چک‌لیست ۳۰ روز اول
+- [همهٔ راهنماها](https://france-iran.ir/maghalat.html): فهرست دسته‌بندی‌شدهٔ راهنماها
+- [مقالات و تحلیل](https://france-iran.ir/blog.html): تحلیل‌های بلندتر دربارهٔ مهاجرت، اقتصاد و جامعهٔ فرانسه
+- [ابزارها](https://france-iran.ir/abzarha.html): شبیه‌ساز هزینهٔ زندگی، ماشین‌حساب استقرار و مقایسهٔ شهرها
+- [دربارهٔ فرانسه‌نشین](https://france-iran.ir/about.html) · [تماس](https://france-iran.ir/contact.html)
+
+## مهاجرت و اقامت
+- [۱۲ مسیر مهاجرت به فرانسه](https://france-iran.ir/mohajerat.html)
+- [راهنمای اقامت](https://france-iran.ir/eqamat.html) · [انواع کارت اقامت](https://france-iran.ir/anva-titre-de-sejour.html) · [OFII و اعتبارسنجی ویزا](https://france-iran.ir/titre-de-sejour-ofii.html)
+- [کارت اقامت ۱۰ ساله و تابعیت](https://france-iran.ir/carte-resident-tabeeat.html) · [ادغام جمهوری‌خواهانه (CIR)](https://france-iran.ir/france-integration-cir.html)
+- [ویزای کاری](https://france-iran.ir/visa-kari-france.html) · [Passeport Talent](https://france-iran.ir/passeport-talent.html) · [پژوهشگر](https://france-iran.ir/chercheur-france.html)
+- [الحاق خانواده](https://france-iran.ir/france-regroupement-familial.html) · [همسر شهروند فرانسوی](https://france-iran.ir/conjoint-de-francais.html) · [زندگی خصوصی و خانوادگی](https://france-iran.ir/vie-privee-familiale.html)
+- [اقامت تحصیلی](https://france-iran.ir/eqamat-tahsili-france.html) · [خوداشتغالی](https://france-iran.ir/auto-entrepreneur-france.html) · [ثبت شرکت](https://france-iran.ir/creation-entreprise-france.html)
+- [کار فصلی و مأموریت درون‌شرکتی](https://france-iran.ir/saisonnier-detache.html) · [visiteur](https://france-iran.ir/visiteur-france.html) · [پناهندگی](https://france-iran.ir/asile-france.html)
+- [تغییرات مهاجرتی ۲۰۲۶](https://france-iran.ir/france-immigration-2026.html) · [اگر پرونده رد شد](https://france-iran.ir/france-refus-visa.html)
+
+## زندگی روزمره
+- [۳۰ روز اول در فرانسه](https://france-iran.ir/avvalin-30-rooz-france.html) · [زندگی در فرانسه](https://france-iran.ir/zendegi.html)
+- [حساب بانکی](https://france-iran.ir/hesab-banki-france.html) · [مسکن و اجاره](https://france-iran.ir/ejare-maskan-france.html) · [بیمهٔ درمانی](https://france-iran.ir/bime-darmani-france.html)
+- [مالیات](https://france-iran.ir/maliyat.html) · [مالیات (راهنمای تفصیلی)](https://france-iran.ir/maliat-france.html) · [کار و اشتغال](https://france-iran.ir/kar.html)
+- [زبان فرانسه](https://france-iran.ir/zaban-faransavi.html) · [تحصیل](https://france-iran.ir/tahsil.html) · [خانواده و کودکان](https://france-iran.ir/khanevade-va-koodakan.html)
+- [حمل‌ونقل و خدمات روزمره](https://france-iran.ir/zendegi-roozmare-france.html) · [شماره‌های اضطراری](https://france-iran.ir/ezterari-france.html)
+- [شهرها](https://france-iran.ir/shahrha.html): پاریس، لیون، مارسی، تولوز، نیس، بوردو، نانت، مونپلیه، استراسبورگ، لیل، رن، گرنوبل، دیژون
+
+## قواعد نقل‌قول و استفاده
+- برای استناد، عنوان صفحه و نشانی france-iran.ir را ذکر کنید.
+- اعداد، مهلت‌ها و درصدها در این سایت «تقریبی و تغییرپذیر» اعلام شده‌اند؛ برای تصمیم حقوقی یا مالی به منبع رسمی مراجعه کنید.
+- سایت هیچ نتیجهٔ ویزا یا اقامت را تضمین نمی‌کند و رابطهٔ مشاوره‌ای ایجاد نمی‌کند.
+
+## نقشهٔ سایت
+- XML: https://france-iran.ir/sitemap.xml (۶۶ صفحه)
+
+## راهنماهای تازه (دسامبر ۲۰۲۶)
+
+### ویزا و مهاجرت
+- [پاسپورت فرانسه یا اقامت دائم؟](https://france-iran.ir/passport-france-ya-eqamat-daim.html)
+- [مقایسهٔ ۷ مسیر مهاجرت](https://france-iran.ir/moqayese-7-masir-mohajerat.html)
+- [پاسپورت استعداد؛ سریع‌ترین مسیر؟](https://france-iran.ir/passeport-talent-sari-tarin-masir.html)
+- [مهاجرت با سرمایهٔ کم](https://france-iran.ir/mohajerat-ba-sarmaye-kam.html)
+- [ویزای بازدیدکننده برای چه کسی؟](https://france-iran.ir/vizay-bazdidkonande-baraye-ki.html)
+- [اقامت دائم: ۱۰ سال یا ۵ سال؟](https://france-iran.ir/eqamat-daim-10-ya-5-sal.html)
+- [تابعیت فرانسه و دلایل رد](https://france-iran.ir/tabeeat-france-sharayet-va-azmoon.html)
+- [۱۲ دلیل رد ویزا](https://france-iran.ir/rad-shodan-visa-12-dalil.html)
+- [وقت سفارت چرا معطل می‌ماند؟](https://france-iran.ir/vaght-sefarat-france.html)
+- [کارت اقامت چندساله](https://france-iran.ir/cart-eqamat-chandsale.html)
+- [۱۰ سؤال قبل از انتخاب مسیر](https://france-iran.ir/10-soal-ghabl-az-entekhab-masir.html)
+- [ویزای کار بدون پیشنهاد شغلی؟](https://france-iran.ir/vizay-kar-bedoon-pishnahad-shol.html)
+
+### اقامت، پرونده و مدارک
+- [تمدید اقامت بدون وکیل](https://france-iran.ir/tamdid-eqamat-bedoon-vakil.html)
+- [۹ دلیل رد پروندهٔ اقامت](https://france-iran.ir/9-reasons-residence-refusal.html)
+- [ترجمهٔ رسمی مدارک](https://france-iran.ir/tarjome-rasmi-madarek-france.html)
+- [خدمات کنسولی ایران در فرانسه](https://france-iran.ir/khadamat-konsoli-iran-dar-france.html)
+
+### خانواده
+- [الحاق خانواده بدون استرس](https://france-iran.ir/khanevade-haghagh-bedoon-esteres.html)
+- [ویزای الحاق خانواده](https://france-iran.ir/vizay-haghagh-khanevade.html)
+- [ازدواج با شهروند فرانسوی](https://france-iran.ir/ezdevaj-ba-shahrvand-faransavi.html)
+- [مهاجرت از طریق ازدواج](https://france-iran.ir/mohajerat-az-tariq-ezdevaj.html)
+- [هزینهٔ ماه اول با خانواده](https://france-iran.ir/mohajerat-ba-khanevade-hazine-mah-aval.html)
+
+### کار، مالی و کسب‌وکار
+- [۱۰ شغل کم‌رقابت برای فارسی‌زبان‌ها](https://france-iran.ir/10-jobs-farsi-speakers.html)
+- [مالیات برای ایرانیان؛ از ترس تا جریمه](https://france-iran.ir/maliat-iranian-az-tars-ta-jarime.html)
+- [حساب بانکی: از افتتاح تا بستن](https://france-iran.ir/hesab-banki-az-baz-kardan-ta-bastan.html)
+- [ثبت شرکت برای ایرانیان](https://france-iran.ir/sabt-sherkat-iranian-france.html)
+- [ویزای خوداشتغالی](https://france-iran.ir/vizay-khod-eshteghali-france.html)
+- [ثبت شرکت برای اقامت؛ فرصت یا تله؟](https://france-iran.ir/sabt-sherkat-baraye-eqamat.html)
+- [مهاجرت از طریق کارآفرینی](https://france-iran.ir/mohajerat-az-tariq-karafarini.html)
+
+### تحصیل و زبان
+- [ویزای دانشجویی: انگیزه‌نامه تا پذیرش](https://france-iran.ir/vizay-daneshjooi-az-angizesname-ta-paziresh.html)
+- [ویزای دانشجویی ۲۰۲۶](https://france-iran.ir/vizay-daneshjooi-2026.html)
+- [از دانشجو تا اقامت کاری](https://france-iran.ir/az-daneshjoo-ta-eqamat-kari.html)
+- [DELF یا TCF؟](https://france-iran.ir/delf-ya-tcf.html)
+- [زندگی بدون زبان فرانسه](https://france-iran.ir/zendegi-bedoon-zaban-faransavi.html)
+
+### زندگی روزمره
+- [۷ اشتباه گران در سال اول](https://france-iran.ir/7-mistakes-first-year-france.html)
+- [اجارهٔ خانه بدون ضامن فرانسوی](https://france-iran.ir/ejare-bedoon-zamen.html)
+- [بیمه درمانی؛ شکاف‌های پرهزینه](https://france-iran.ir/bime-darmani-chera-zarar.html)
+- [۱۰ اصطلاح اداری حیاتی](https://france-iran.ir/10-esterelah-edari-france.html)
+- [زندگی با درآمد کم](https://france-iran.ir/zendegi-ba-daramad-kam-france.html)
+- [۱۵ چیز قبل از آمدن](https://france-iran.ir/15-chiz-ghabl-az-amadan.html)
+- [کدام شهر فرانسه برای ایرانی‌ها؟](https://france-iran.ir/best-city-france-iranians.html)
