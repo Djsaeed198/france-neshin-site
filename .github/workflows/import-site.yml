@@ -1,0 +1,39 @@
+name: Import site files
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, 'Import France-Neshin site')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download files list
+        run: curl -fsSL --retry 3 "https://france-neshin-zacix6.freebuff.site/github-files.txt" -o /tmp/list.txt
+
+      - name: Mirror files from live site
+        run: |
+          base="https://france-neshin-zacix6.freebuff.site"
+          fail=0
+          while IFS= read -r p; do
+            [ -z "$p" ] && continue
+            mkdir -p "$(dirname "$p")"
+            if ! curl -fsSL --retry 3 "$base/$p" -o "$p"; then echo "FAILED: $p"; fail=1; fi
+          done < /tmp/list.txt
+          exit $fail
+
+      - name: Commit
+        run: |
+          git config user.name "france-neshin-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Import France-Neshin site: 107 pages, 144 images, sitemap"
+          git push
