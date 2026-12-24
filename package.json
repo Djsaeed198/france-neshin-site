@@ -1,0 +1,9 @@
+{
+  "name": "site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static site",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
