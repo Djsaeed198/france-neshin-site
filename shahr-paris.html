@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>زندگی در پاریس ۲۰۲۶ | هزینه، اجاره، کار و دانشگاه</title>
 <meta name="description" content="راهنمای زندگی در پاریس برای فارسی‌زبانان: هزینهٔ ماهانه، اجارهٔ مسکن در هر منطقه، کار، دانشگاه‌ها، حمل‌ونقل (Navigo)، بیمهٔ درمانی، امنیت و زندگی خانوادگی." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="راهنمای زندگی در پاریس برای فارسی‌زبانان: هزینهٔ ماهانه، اجارهٔ مسکن در هر منطقه، کار، دانشگاه‌ها، حمل‌ونقل (Navigo)، بیمهٔ درمانی، امنیت و زندگی خانوادگی." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,24 +37,75 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/shahr-paris.html" },
-      "about": ["زندگی در پاریس", "اجاره مسکن پاریس", "هزینه زندگی پاریس"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/shahr-paris.html"
+      },
+      "about": [
+        "زندگی در پاریس",
+        "اجاره مسکن پاریس",
+        "هزینه زندگی پاریس"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "زندگی در پاریس", "item": "https://france-iran.ir/shahr-paris.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "زندگی در پاریس",
+          "item": "https://france-iran.ir/shahr-paris.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "هزینهٔ زندگی در پاریس برای یک دانشجو چقدر است؟", "acceptedAnswer": { "@type": "Answer", "text": "برای یک دانشجو در پاریس، هزینهٔ ماهانه معمولاً بخش بزرگی از بودجه را اجارهٔ اتاق یا استودیو می‌گیرد و به منطقه، مبله بودن و اشتراکی بودن مسکن بستگی دارد. برآورد دقیق را باید با نرخ روز مسکن و با شبیه‌ساز هزینهٔ زندگی سایت محاسبه کرد." } },
-        { "@type": "Question", "name": "آیا در پاریس سقف قانونی اجاره وجود دارد؟", "acceptedAnswer": { "@type": "Answer", "text": "بله. پاریس یکی از شهرهای مشمول سقفبندی اجاره (encadrement des loyers) است و اجارهٔ درخواستی نباید از اجارهٔ مرجع تعیین‌شده برای همان محله و نوع مسکن بیشتر باشد؛ نرخ مرجع را باید در سامانهٔ رسمی بررسی کرد." } }
+        {
+          "@type": "Question",
+          "name": "هزینهٔ زندگی در پاریس برای یک دانشجو چقدر است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برای یک دانشجو در پاریس، هزینهٔ ماهانه معمولاً بخش بزرگی از بودجه را اجارهٔ اتاق یا استودیو می‌گیرد و به منطقه، مبله بودن و اشتراکی بودن مسکن بستگی دارد. برآورد دقیق را باید با نرخ روز مسکن و با شبیه‌ساز هزینهٔ زندگی سایت محاسبه کرد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا در پاریس سقف قانونی اجاره وجود دارد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. پاریس یکی از شهرهای مشمول سقفبندی اجاره (encadrement des loyers) است و اجارهٔ درخواستی نباید از اجارهٔ مرجع تعیین‌شده برای همان محله و نوع مسکن بیشتر باشد؛ نرخ مرجع را باید در سامانهٔ رسمی بررسی کرد."
+          }
+        }
       ]
     }
   ]
@@ -314,7 +364,7 @@
       <ul class="sources">
         <li><a href="https://www.insee.fr" rel="nofollow noopener" target="_blank">INSEE</a><small>آمار رسمی جمعیت، اشتغال و مسکن</small></li>
         <li><a href="https://www.iledefrance-mobilites.fr" rel="nofollow noopener" target="_blank">Île-de-France Mobilités</a><small>نرخ رسمی بلیت و اشتراک حمل‌ونقل</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، مسکن، کمک‌هزینه‌ها</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، مسکن، کمک‌هزینه‌ها</small></li>
         <li><a href="https://www.paris.fr" rel="nofollow noopener" target="_blank">paris.fr</a><small>خدمات شهرداری پاریس، مدارس و مهدکودک</small></li>
         <li><a href="https://www.crous-paris.fr" rel="nofollow noopener" target="_blank">CROUS Paris</a><small>اسکان و خدمات دانشجویی</small></li>
         <li><a href="https://www.caf.fr" rel="nofollow noopener" target="_blank">CAF</a><small>کمک‌هزینهٔ مسکن و خانواده</small></li>
@@ -342,30 +392,72 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="shahr-lyon.html">
-            <span class="kicker">شهرها</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-lyon.webp" width="600" height="400" alt="زندگی در لیون — عکس: Aldg692VX (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />شهرها</span>
             <h3>زندگی در لیون</h3>
             <p>هزینه، مسکن، دانشگاه و حمل‌ونقل در دومین شهر بزرگ فرانسه.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="ejare-maskan-france.html">
-            <span class="kicker">مسکن</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ejare-maskan-france.webp" width="600" height="400" alt="اجارهٔ مسکن در فرانسه — عکس: Thierry Bézecourt (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مسکن</span>
             <h3>اجارهٔ مسکن در فرانسه</h3>
             <p>قرارداد، ودیعه، تضمین و حقوق مستأجر.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="zendegi-dar-france.html">
-            <span class="kicker">زندگی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-zendegi-dar-france.webp" width="600" height="400" alt="راهنمای استقرار در فرانسه — عکس: Rmrfstar (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />زندگی</span>
             <h3>راهنمای استقرار در فرانسه</h3>
             <p>بانک، بیمه، مدارس و امور شهرداری.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="shahr-marseille.html">
-            <span class="kicker">شهرها</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-marseille.webp" width="600" height="400" alt="زندگی در مارسی — عکس: Benh LIEU SONG (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />شهرها</span>
             <h3>زندگی در مارسی</h3>
             <p>شهری با هزینهٔ کمتر و آب‌وهوای مدیترانه‌ای.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
-        </div>
+          <a class="art-card" href="elhaq-khanevade-france-sharayet.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-elhaq-khanevade-france-sharayet.webp" width="600" height="400" alt="الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب — عکس: Kirua (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب</h3>
+            <p>اقامت ۱۸ ماه، درآمد کافی، متراژ مسکن و مراحل OFII.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+                  <a class="art-card" href="shahr-grenoble.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-grenoble.webp" width="600" height="400" alt="زندگی در گرنوبل؛ هزینه‌ها، مسکن، کار و دانشگاه" loading="lazy" decoding="async" />راهنما</span>
+            <h3>زندگی در گرنوبل؛ هزینه‌ها، مسکن، کار و دانشگاه</h3>
+            <p>راهنمای زندگی در گرنوبل برای فارسی‌زبانان: هزینهٔ ماهانه، اجاره در مرکز و حومه، کار در ریزالکترونیک و…</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="shahr-dijon.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-dijon.webp" width="600" height="400" alt="زندگی در دیژون؛ هزینه‌ها، مسکن، کار و دانشگاه" loading="lazy" decoding="async" />راهنما</span>
+            <h3>زندگی در دیژون؛ هزینه‌ها، مسکن، کار و دانشگاه</h3>
+            <p>راهنمای زندگی در دیژون برای فارسی‌زبانان: هزینهٔ کمتر، اجاره در مرکز تاریخی و حومه، کار در صنایع غذایی و…</p>
+            <span class="foot"><span>⏱️ 20 دقیقه</span></span>
+          </a>
+          <a class="art-card" href="best-city-france-iranians.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-best-city-france-iranians.webp" width="600" height="400" alt="از پاریس تا لیون: کدام شهر فرانسه برای زندگی ایرانی‌ها بهتر است؟" loading="lazy" decoding="async" />راهنما</span>
+            <h3>از پاریس تا لیون: کدام شهر فرانسه برای زندگی ایرانی‌ها بهتر است؟</h3>
+            <p>مقایسهٔ پاریس، لیون، تولوز، نیس، نانت و استراسبورگ برای زندگی ایرانی‌ها: هزینه، کار، دانشگاه، جامعه و…</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="ejare-bedoon-zamen.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ejare-bedoon-zamen.webp" width="600" height="400" alt="اجاره خانه در فرانسه بدون ضامن فرانسوی؛ واقعیت‌هایی که هیچ‌کس نمی‌گوید" loading="lazy" decoding="async" />راهنما</span>
+            <h3>اجاره خانه در فرانسه بدون ضامن فرانسوی؛ واقعیت‌هایی که هیچ‌کس نمی‌گوید</h3>
+            <p>اجارهٔ خانه در فرانسه بدون ضامن فرانسوی: گزینه‌های واقعی مثل Visale و ضمانت بانکی، پروندهٔ اجارهٔ…</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
+          </a>
+</div>
       </section>
 
     </article>

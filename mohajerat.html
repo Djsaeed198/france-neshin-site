@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>روش‌های مهاجرت به فرانسه | ۱۲ مسیر قانونی اقامت</title>
 <meta name="description" content="همهٔ مسیرهای قانونی مهاجرت به فرانسه در یک صفحه: کار، استعداد، تحصیل، پژوهش، خانواده، کارآفرینی، خوداشتغالی، بازنشستگی و پناهندگی — با مقایسه و لینک هر مسیر." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="همهٔ مسیرهای قانونی مهاجرت به فرانسه در یک صفحه: کار، استعداد، تحصیل، پژوهش، خانواده، کارآفرینی، خوداشتغالی، بازنشستگی و پناهندگی — با مقایسه و لینک هر مسیر." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="website" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -36,14 +35,29 @@
       "name": "روش‌های مهاجرت به فرانسه",
       "description": "دوازده مسیر قانونی اقامت در فرانسه با مقایسهٔ شرایط، حق کار و مسیر بلندمدت.",
       "inLanguage": "fa-IR",
-      "isPartOf": { "@type": "WebSite", "name": "فرانسه‌نشین", "url": "https://france-iran.ir" },
-      "dateModified": "2026-12-08"
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "فرانسه‌نشین",
+        "url": "https://france-iran.ir"
+      },
+      "dateModified": "2026-12-08",
+      "url": "https://france-iran.ir/mohajerat.html"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مهاجرت", "item": "https://france-iran.ir/mohajerat.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مهاجرت",
+          "item": "https://france-iran.ir/mohajerat.html"
+        }
       ]
     },
     {
@@ -52,18 +66,78 @@
       "numberOfItems": 12,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "کارمند (salarié)", "url": "https://france-iran.ir/visa-kari-france.html" },
-        { "@type": "ListItem", "position": 2, "name": "ویزای استعداد", "url": "https://france-iran.ir/passeport-talent.html" },
-        { "@type": "ListItem", "position": 3, "name": "پژوهشگر", "url": "https://france-iran.ir/chercheur-france.html" },
-        { "@type": "ListItem", "position": 4, "name": "کار فصلی و مأموریت", "url": "https://france-iran.ir/saisonnier-detache.html" },
-        { "@type": "ListItem", "position": 5, "name": "اقامت تحصیلی", "url": "https://france-iran.ir/eqamat-tahsili-france.html" },
-        { "@type": "ListItem", "position": 6, "name": "الحاق خانواده", "url": "https://france-iran.ir/france-regroupement-familial.html" },
-        { "@type": "ListItem", "position": 7, "name": "همسر شهروند فرانسوی", "url": "https://france-iran.ir/conjoint-de-francais.html" },
-        { "@type": "ListItem", "position": 8, "name": "پیوند خانوادگی", "url": "https://france-iran.ir/vie-privee-familiale.html" },
-        { "@type": "ListItem", "position": 9, "name": "کارآفرینی و سرمایه‌گذاری", "url": "https://france-iran.ir/creation-entreprise-france.html" },
-        { "@type": "ListItem", "position": 10, "name": "خوداشتغالی", "url": "https://france-iran.ir/auto-entrepreneur-france.html" },
-        { "@type": "ListItem", "position": 11, "name": "اقامت visiteur", "url": "https://france-iran.ir/visiteur-france.html" },
-        { "@type": "ListItem", "position": 12, "name": "پناهندگی", "url": "https://france-iran.ir/asile-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "کارمند (salarié)",
+          "url": "https://france-iran.ir/visa-kari-france.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ویزای استعداد",
+          "url": "https://france-iran.ir/passeport-talent.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "پژوهشگر",
+          "url": "https://france-iran.ir/chercheur-france.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "کار فصلی و مأموریت",
+          "url": "https://france-iran.ir/saisonnier-detache.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "اقامت تحصیلی",
+          "url": "https://france-iran.ir/eqamat-tahsili-france.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "الحاق خانواده",
+          "url": "https://france-iran.ir/france-regroupement-familial.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "همسر شهروند فرانسوی",
+          "url": "https://france-iran.ir/conjoint-de-francais.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "پیوند خانوادگی",
+          "url": "https://france-iran.ir/vie-privee-familiale.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "کارآفرینی و سرمایه‌گذاری",
+          "url": "https://france-iran.ir/creation-entreprise-france.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "خوداشتغالی",
+          "url": "https://france-iran.ir/auto-entrepreneur-france.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "اقامت visiteur",
+          "url": "https://france-iran.ir/visiteur-france.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "پناهندگی",
+          "url": "https://france-iran.ir/asile-france.html"
+        }
       ]
     }
   ]
@@ -398,29 +472,107 @@
     <h2>همچنین بخوانید</h2>
     <div class="grid">
       <a class="art-card" href="rahnamaye-mohajerat-france.html">
-        <span class="kicker">مهاجرت</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-rahnamaye-mohajerat-france.webp" width="600" height="400" alt="راهنمای جامع مهاجرت — عکس: Arthur Weidmann (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مهاجرت</span>
         <h3>راهنمای جامع مهاجرت</h3>
         <p>مسیرها، شرایط، مدارک و مراحل.</p>
         <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
       </a>
       <a class="art-card" href="france-immigration-2026.html">
-        <span class="kicker">قوانین</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-france-immigration-2026.webp" width="600" height="400" alt="قوانین مهاجرتی ۲۰۲۶ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />قوانین</span>
         <h3>قوانین مهاجرتی ۲۰۲۶</h3>
         <p>چه چیزی برای متقاضیان تغییر کرده است.</p>
         <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
       </a>
       <a class="art-card" href="france-refus-visa.html">
-        <span class="kicker">پرونده</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-france-refus-visa.webp" width="600" height="400" alt="رد شدن ویزا و اقامت — عکس: Polymagou (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />پرونده</span>
         <h3>رد شدن ویزا و اقامت</h3>
         <p>دلایل واقعی رد و راه اصلاح پرونده.</p>
         <span class="foot"><span>⏱️ ۱۳ دقیقه</span></span>
       </a>
       <a class="art-card" href="anva-titre-de-sejour.html">
-        <span class="kicker">اقامت</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-anva-titre-de-sejour.webp" width="600" height="400" alt="انواع کارت اقامت — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
         <h3>انواع کارت اقامت</h3>
         <p>تفاوت کارت‌ها و مدت اعتبارشان.</p>
         <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
       </a>
+          <a class="art-card" href="mohajerat-az-tariq-karafarini.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-mohajerat-az-tariq-karafarini.webp" width="600" height="400" alt="مهاجرت به فرانسه از راه کارآفرینی — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کارآفرینی</span>
+            <h3>مهاجرت به فرانسه از راه کارآفرینی</h3>
+            <p>چارچوب قانونی، طرح کسب‌وکار و اقامت.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="10-soal-ghabl-az-entekhab-masir.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-10-soal-ghabl-az-entekhab-masir.webp" width="600" height="400" alt="۱۰ سؤال قبل از انتخاب روش مهاجرت — عکس: Pierre-Selim Huard (CC BY 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />انتخاب مسیر</span>
+            <h3>۱۰ سؤال قبل از انتخاب روش مهاجرت</h3>
+            <p>پیش از انتخاب مسیر، این سؤال‌ها را از خودتان بپرسید.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="moqayese-7-masir-mohajerat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-moqayese-7-masir-mohajerat.webp" width="600" height="400" alt="مقایسهٔ ۷ مسیر مهاجرت به فرانسه — عکس: ZeusUpsistos (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مقایسه</span>
+            <h3>مقایسهٔ ۷ مسیر مهاجرت به فرانسه</h3>
+            <p>پیش‌نیاز، هزینه، زمان و ریسک هر مسیر.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="ezdevaj-ba-shahrvand-faransavi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ezdevaj-ba-shahrvand-faransavi.webp" width="600" height="400" alt="ازدواج با شهروند فرانسوی — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />ازدواج</span>
+            <h3>ازدواج با شهروند فرانسوی</h3>
+            <p>مراحل مدنی، مدارک ایرانی و ترجمهٔ رسمی.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="mohajerat-az-tariq-ezdevaj.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-mohajerat-az-tariq-ezdevaj.webp" width="600" height="400" alt="مهاجرت به فرانسه از طریق ازدواج — عکس: Javier B (CC BY 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />ازدواج</span>
+            <h3>مهاجرت به فرانسه از طریق ازدواج</h3>
+            <p>مدارک، مراحل و نکته‌های حساس پرونده.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="vaght-sefarat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vaght-sefarat-france.webp" width="600" height="400" alt="وقت سفارت فرانسه؛ چرا طول می‌کشد؟ — عکس: Polymagou (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کنسولگری</span>
+            <h3>وقت سفارت فرانسه؛ چرا طول می‌کشد؟</h3>
+            <p>ظرفیت کنسولگری، فصل‌ها و راهکارها.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="paziresh-estesnaei-eqamat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-paziresh-estesnaei-eqamat-france.webp" width="600" height="400" alt="پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟</h3>
+            <p>بخشنامهٔ ۲۰۲۵، معیار ۷ سال و اختیاری بودن تصمیم.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="azmoon-civique-2026-karte-eqamat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-azmoon-civique-2026-karte-eqamat.webp" width="600" height="400" alt="آزمون مدنی ۲۰۲۶: شرط تازه برای اقامت چندساله و کارت اقامت دائم — عکس: Pierre-Selim Huard (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />آزمون مدنی</span>
+            <h3>آزمون مدنی ۲۰۲۶: شرط تازه برای اقامت چندساله و کارت اقامت دائم</h3>
+            <p>از ژانویه ۲۰۲۶ اولین کارت چندساله و کارت اقامت دائم آزمون مدنی ۴۰ سؤالی می‌خواهد.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="azmoon-civique-tabeeat-france-chegune.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-azmoon-civique-tabeeat-france-chegune.webp" width="600" height="400" alt="آزمون مدنی برای تابعیت فرانسه چگونه برگزار می‌شود؟ — عکس: Moonik (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>آزمون مدنی برای تابعیت فرانسه چگونه برگزار می‌شود؟</h3>
+            <p>ساختار، مراکز، سطح سؤال‌ها و آماده‌سازی.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="moafiat-azmoon-civique-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-moafiat-azmoon-civique-france.webp" width="600" height="400" alt="چه کسانی از آزمون مدنی فرانسه معاف‌اند؟ — عکس: Arthur Weidmann (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />معافیت</span>
+            <h3>چه کسانی از آزمون مدنی فرانسه معاف‌اند؟</h3>
+            <p>سالمندان، پناهندگان، حمایت فرعی، توافق‌نامه‌ها و معافیت پزشکی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+
+
+
+
+
+
     </div>
   </section>
 

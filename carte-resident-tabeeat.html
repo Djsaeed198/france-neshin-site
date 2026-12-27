@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>اقامت بلندمدت فرانسه و تابعیت | شرایط کارت اقامت ۱۰ ساله</title>
 <meta name="description" content="تفاوت کارت اقامت ۱۰ ساله (carte de résident) و تابعیت فرانسه؛ شرایط دریافت، مدارک، زبان، تمدید، تابعیت ازدواج و نکتهٔ تابعیت دوگانه برای ایرانیان." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="تفاوت کارت اقامت ۱۰ ساله (carte de résident) و تابعیت فرانسه؛ شرایط دریافت، مدارک، زبان، تمدید، تابعیت ازدواج و نکتهٔ تابعیت دوگانه برای ایرانیان." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,24 +37,78 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/carte-resident-tabeeat.html" }
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/carte-resident-tabeeat.html"
+      },
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "اقامت بلندمدت و تابعیت", "item": "https://france-iran.ir/carte-resident-tabeeat.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "اقامت بلندمدت و تابعیت",
+          "item": "https://france-iran.ir/carte-resident-tabeeat.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا کارت اقامت ۱۰ ساله به معنی تابعیت فرانسه است؟", "acceptedAnswer": { "@type": "Answer", "text": "خیر. carte de résident یک سند اقامت ۱۰ ساله است و شما را شهروند فرانسه نمی‌کند؛ شهروندی نیازمند مسیر حقوقی جداگانه مانند naturalisation یا تابعیت ازدواج است." } },
-        { "@type": "Question", "name": "برای کارت اقامت ۱۰ ساله چه سطح زبانی لازم است؟", "acceptedAnswer": { "@type": "Answer", "text": "برای کارت اقامت بلندمدت معمولاً سطح B1 زبان فرانسه درخواست می‌شود. برای تابعیت، سطح مورد انتظار بالاتر است و از سال ۲۰۲۶ به B2 افزایش یافته است؛ نرخ دقیق را باید در service-public.fr بررسی کرد." } },
-        { "@type": "Question", "name": "آیا پس از تابعیت فرانسه، تابعیت ایرانی از بین می‌رود؟", "acceptedAnswer": { "@type": "Answer", "text": "قوانین ایران تابعیت دوگانه را به رسمیت نمی‌شناسد و شهروند ایرانی که تابعیت دیگری می‌گیرد از نظر ایران همچنان ایرانی محسوب می‌شود؛ پیامدهای کنسولی این وضعیت باید با مرجع رسمی بررسی شود." } }
+        {
+          "@type": "Question",
+          "name": "آیا کارت اقامت ۱۰ ساله به معنی تابعیت فرانسه است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر. carte de résident یک سند اقامت ۱۰ ساله است و شما را شهروند فرانسه نمی‌کند؛ شهروندی نیازمند مسیر حقوقی جداگانه مانند naturalisation یا تابعیت ازدواج است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "برای کارت اقامت ۱۰ ساله چه سطح زبانی لازم است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برای کارت اقامت بلندمدت معمولاً سطح B1 زبان فرانسه درخواست می‌شود. برای تابعیت، سطح مورد انتظار بالاتر است و از سال ۲۰۲۶ به B2 افزایش یافته است؛ نرخ دقیق را باید در service-public.fr بررسی کرد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا پس از تابعیت فرانسه، تابعیت ایرانی از بین می‌رود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "قوانین ایران تابعیت دوگانه را به رسمیت نمی‌شناسد و شهروند ایرانی که تابعیت دیگری می‌گیرد از نظر ایران همچنان ایرانی محسوب می‌شود؛ پیامدهای کنسولی این وضعیت باید با مرجع رسمی بررسی شود."
+          }
+        }
       ]
     }
   ]
@@ -229,7 +282,7 @@
       </div>
       <div class="callout warn">
         <b>هشدار دربارهٔ ارقام و مهلت‌ها</b>
-        <p>شرط دقیق مدت اقامت، سطح زبان و مدارک، بسته به مسیر شما (کاری، خانوادگی، پناهندگی، سرمایه‌گذاری) متفاوت است و ممکن است کاهش یا معافیت داشته باشد. عدد قطعی را از صفحهٔ رسمی همان مسیر در <a class="inline ltr" href="https://www.service-public.fr/particuliers/vosdroits/F2207" rel="nofollow noopener" target="_blank">service-public.fr</a> بگیرید و به خاطر سپرده‌های اینترنتی تکیه نکنید.</p>
+        <p>شرط دقیق مدت اقامت، سطح زبان و مدارک، بسته به مسیر شما (کاری، خانوادگی، پناهندگی، سرمایه‌گذاری) متفاوت است و ممکن است کاهش یا معافیت داشته باشد. عدد قطعی را از صفحهٔ رسمی همان مسیر در <a class="inline ltr" href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2208" rel="nofollow noopener" target="_blank">service-public.fr</a> بگیرید و به خاطر سپرده‌های اینترنتی تکیه نکنید.</p>
       </div>
 
       <h2 id="ue">کارت اقامت طولانی‌مدت اروپایی چه تفاوتی دارد؟</h2>
@@ -301,8 +354,8 @@
 
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
-        <li><a href="https://www.service-public.fr/particuliers/vosdroits/F2213" rel="nofollow noopener" target="_blank">service-public.fr — naturalisation</a><small>شرایط، مدارک و مراحل درخواست تابعیت</small></li>
-        <li><a href="https://www.service-public.fr/particuliers/vosdroits/F2207" rel="nofollow noopener" target="_blank">service-public.fr — carte de résident</a><small>شرایط و رویهٔ کارت اقامت ۱۰ ساله</small></li>
+        <li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2213" rel="nofollow noopener" target="_blank">service-public.fr — naturalisation</a><small>شرایط، مدارک و مراحل درخواست تابعیت</small></li>
+        <li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2208" rel="nofollow noopener" target="_blank">service-public.fr — carte de résident</a><small>شرایط و رویهٔ کارت اقامت ۱۰ ساله</small></li>
         <li><a href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070158/" rel="nofollow noopener" target="_blank">Légifrance — CESEDA</a><small>متن رسمی قانون ورود و اقامت</small></li>
         <li><a href="https://www.immigration.interieur.gouv.fr/devenir-francais/conditions-pour-demander-nationalite-francaise" rel="nofollow noopener" target="_blank">Ministère de l'Intérieur — devenir français</a><small>شرایط رسمی درخواست تابعیت</small></li>
         <li><a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="nofollow noopener" target="_blank">ANEF</a><small>پورتال اداری اتباع خارجی</small></li>
@@ -330,29 +383,79 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="anva-titre-de-sejour.html">
-            <span class="kicker">اقامت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-anva-titre-de-sejour.webp" width="600" height="400" alt="انواع کارت اقامت فرانسه — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
             <h3>انواع کارت اقامت فرانسه</h3>
             <p>titre de séjour، visa long séjour و carte de résident چه تفاوتی دارند؟</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="titre-de-sejour-ofii.html">
-            <span class="kicker">امور اداری</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-titre-de-sejour-ofii.webp" width="600" height="400" alt="titre de séjour و OFII — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />امور اداری</span>
             <h3>titre de séjour و OFII</h3>
             <p>اعتبارسنجی ویزا، وقت پرفکتور، رسید درخواست و تمدید.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="eqamat-daim-10-ya-5-sal.html">
-        <span class="kicker">اقامت بلندمدت</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-daim-10-ya-5-sal.webp" width="600" height="400" alt="اقامت دائم فرانسه: ۱۰ سال یا ۵ سال؟ — عکس: Moonik (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت بلندمدت</span>
         <h3>اقامت دائم فرانسه: ۱۰ سال یا ۵ سال؟</h3>
         <p>شرایط، زبان، مسیرهای کوتاه‌تر و اشتباه‌های رایج.</p>
         <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
       </a>
           <a class="art-card" href="tabeeat-france-sharayet-va-azmoon.html">
-        <span class="kicker">تابعیت</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-tabeeat-france-sharayet-va-azmoon.webp" width="600" height="400" alt="تابعیت فرانسه: شرایط و آزمون زبان — عکس: Moonik (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
         <h3>تابعیت فرانسه: شرایط و آزمون زبان</h3>
         <p>محاسبهٔ اقامت، مدارک و دلایل رد پرونده.</p>
         <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
       </a>
+          <a class="art-card" href="passport-france-ya-eqamat-daim.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-passport-france-ya-eqamat-daim.webp" width="600" height="400" alt="پاسپورت فرانسه یا اقامت دائم؟ — عکس: Super sapin (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>پاسپورت فرانسه یا اقامت دائم؟</h3>
+            <p>تفاوت واقعی در حقوق روزمره، سفر و کار.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="cart-eqamat-chandsale.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-cart-eqamat-chandsale.webp" width="600" height="400" alt="کارت اقامت چندساله؛ چه کسی مستقیم می‌گیرد؟ — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>کارت اقامت چندساله؛ چه کسی مستقیم می‌گیرد؟</h3>
+            <p>شرایط carte de séjour pluriannuelle و تفاوتش با کارت سالانه.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="tabeeat-france-2026-zaban-b2-azmoon-civique.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tabeeat-france-2026-zaban-b2-azmoon-civique.webp" width="600" height="400" alt="تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی — عکس: Super sapin (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی</h3>
+            <p>شرایط، مدارک، هزینهٔ ۲۵۵ یورو و زمان‌بندی تصمیم.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="sabeghe-keyfari-tabeeat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-sabeghe-keyfari-tabeeat-france.webp" width="600" height="400" alt="سابقه کیفری و اخلاق حسنه: موانع دریافت تابعیت — عکس: Behniar (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>سابقه کیفری و اخلاق حسنه: موانع دریافت تابعیت</h3>
+            <p>محکومیت‌های مانع، اقامت غیرقانونی و بازپروری سابقه.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tabeeat-france-az-tariq-ezdevaj-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tabeeat-france-az-tariq-ezdevaj-2026.webp" width="600" height="400" alt="ملیت فرانسه از طریق ازدواج: شرایط زبان و آزمون مدنی — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>ملیت فرانسه از طریق ازدواج: شرایط زبان و آزمون مدنی</h3>
+            <p>B2 لازم است، آزمون مدنی نه؛ مدت ازدواج و مراحل دادگاه.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="azmoon-civique-tabeeat-france-chegune.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-azmoon-civique-tabeeat-france-chegune.webp" width="600" height="400" alt="آزمون مدنی برای تابعیت فرانسه چگونه برگزار می‌شود؟ — عکس: Moonik (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>آزمون مدنی برای تابعیت فرانسه چگونه برگزار می‌شود؟</h3>
+            <p>ساختار، مراکز، سطح سؤال‌ها و آماده‌سازی.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="azmoon-civique-2026-karte-eqamat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-azmoon-civique-2026-karte-eqamat.webp" width="600" height="400" alt="آزمون مدنی ۲۰۲۶: شرط تازه برای اقامت چندساله و کارت اقامت دائم — عکس: Pierre-Selim Huard (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />آزمون مدنی</span>
+            <h3>آزمون مدنی ۲۰۲۶: شرط تازه برای اقامت چندساله و کارت اقامت دائم</h3>
+            <p>از ژانویه ۲۰۲۶ اولین کارت چندساله و کارت اقامت دائم آزمون مدنی ۴۰ سؤالی می‌خواهد.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="paziresh-estesnaei-eqamat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-paziresh-estesnaei-eqamat-france.webp" width="600" height="400" alt="پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟</h3>
+            <p>بخشنامهٔ ۲۰۲۵، معیار ۷ سال و اختیاری بودن تصمیم.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+
+
         </div>
       </section>
 
@@ -435,6 +538,5 @@
 </footer>
 
 <script src="assets/site.js"></script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"edd0c47c6a254954a191049eb4eb9b16","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

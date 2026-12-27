@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>ثبت شرکت در فرانسه برای ایرانیان: راهنمای عملی | فرانسه‌نشین</title>
 <meta name="description" content="انتخاب شکل حقوقی، مراحل ثبت در سامانهٔ واحد، مالیات‌ها و تعهدهای شرکت در فرانسه برای ایرانیان — و مرز میان ثبت کسب‌وکار و حق اقامت." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="انتخاب شکل حقوقی، مراحل ثبت در سامانهٔ واحد، مالیات‌ها و تعهدهای شرکت در فرانسه برای ایرانیان — و مرز میان ثبت کسب‌وکار و حق اقامت." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -47,7 +46,13 @@
       "publisher": {
         "@type": "Organization",
         "name": "فرانسه‌نشین (France-Neshin)",
-        "url": "https://france-iran.ir"
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -209,7 +214,7 @@
             <h1>ثبت شرکت در فرانسه برای ایرانیان: فرصت‌ها، مالیات‌ها و اشتباه‌های پرهزینه</h1>
 
       <figure class="hero-fig">
-        <img src="assets/img/a-sabt-sherkat-iranian-france.jpg" width="1200" height="675" alt="صاحب کسب‌وکار کوچک در حال امضای اسناد ثبت شرکت" loading="eager" decoding="async" />
+        <img src="assets/img/a-sabt-sherkat-iranian-france.webp" width="1200" height="675" alt="صاحب کسب‌وکار کوچک در حال امضای اسناد ثبت شرکت" loading="eager" decoding="async" />
         <figcaption>صاحب کسب‌وکار کوچک در حال امضای اسناد ثبت شرکت. — تصویر تزئینی (بازسازی با هوش مصنوعی) با واترمارک فرانسه‌نشین.</figcaption>
       </figure>
 
@@ -360,28 +365,46 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="creation-entreprise-france.html">
-            <span class="kicker">کسب‌وکار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-creation-entreprise-france.webp" width="600" height="400" alt="کارآفرینی و سرمایه‌گذاری — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کسب‌وکار</span>
             <h3>کارآفرینی و سرمایه‌گذاری</h3>
             <p>اقامت با کسب‌وکار و مراحل ثبت.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="auto-entrepreneur-france.html">
-            <span class="kicker">خوداشتغالی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-auto-entrepreneur-france.webp" width="600" height="400" alt="خوداشتغالی و حرفهٔ آزاد — عکس: Arnaud 25 (Public domain)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خوداشتغالی</span>
             <h3>خوداشتغالی و حرفهٔ آزاد</h3>
             <p>از micro-entreprise تا profession libérale.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="sabt-sherkat-baraye-eqamat.html">
-            <span class="kicker">کسب‌وکار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-sabt-sherkat-baraye-eqamat.webp" width="600" height="400" alt="ثبت شرکت برای اقامت — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کسب‌وکار</span>
             <h3>ثبت شرکت برای اقامت</h3>
             <p>فرصت است یا تله؟ مرزها را بشناسید.</p>
             <span class="foot"><span>⏱️ ۸ دقیقه</span></span>
           </a>
           <a class="art-card" href="iranian-business-france.html">
-            <span class="kicker">کسب‌وکار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-iranian-business-france.webp" width="600" height="400" alt="کسب‌وکار ایرانی در فرانسه — عکس: Lektz (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کسب‌وکار</span>
             <h3>کسب‌وکار ایرانی در فرانسه</h3>
             <p>ثبت، مجوز و واردات.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

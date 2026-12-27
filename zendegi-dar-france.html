@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>زندگی در فرانسه ۲۰۲۶ | استقرار، هزینه و خدمات روزمره</title>
 <meta name="description" content="زندگی در فرانسه برای تازه‌واردان: ترتیب اقدام‌های ماه اول، هزینه‌های واقعی، بانک، بیمه، حمل‌ونقل، مدرسه و پروندهٔ CAF." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="زندگی در فرانسه برای تازه‌واردان: ترتیب اقدام‌های ماه اول، هزینه‌های واقعی، بانک، بیمه، حمل‌ونقل، مدرسه و پروندهٔ CAF." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -33,32 +32,104 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "زندگی در فرانسه ۲۰۲۶ | راهنمای استقرار، هزینه‌ها و خدمات روزمره",
+      "headline": "زندگی در فرانسه (۲۰۲۶)؛ راهنمای استقرار، هزینه‌ها و خدمات روزمره",
       "description": "ترتیب اقدام‌های ماه اول، دسته‌های هزینهٔ زندگی، بانک، بیمه، حمل‌ونقل، موبایل، مدرسه، شهرداری و پروندهٔ CAF در فرانسه.",
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/zendegi-dar-france.html" },
-      "about": ["زندگی در فرانسه", "هزینه زندگی در فرانسه", "اقدام‌های پس از ورود به فرانسه"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/zendegi-dar-france.html"
+      },
+      "about": [
+        "زندگی در فرانسه",
+        "هزینه زندگی در فرانسه",
+        "اقدام‌های پس از ورود به فرانسه"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "زندگی در فرانسه", "item": "https://france-iran.ir/zendegi-dar-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "زندگی در فرانسه",
+          "item": "https://france-iran.ir/zendegi-dar-france.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "اولین کاری که پس از ورود به فرانسه باید انجام داد چیست؟", "acceptedAnswer": { "@type": "Answer", "text": "برای ویزاهای VLS-TS، اعتبارسنجی ویزا در پورتال ANEF اولویت اول است و مهلت مشخصی دارد. پس از آن، اثبات سکونت و افتتاح حساب بانکی، کلید باز شدن بقیهٔ پرونده‌ها یعنی بیمهٔ درمانی، CAF و کمک‌هزینه‌ها است." } },
-        { "@type": "Question", "name": "بدون شمارهٔ تأمین اجتماعی می‌توان حساب بانکی باز کرد؟", "acceptedAnswer": { "@type": "Answer", "text": "بله. برای افتتاح حساب معمولاً مدارک هویت، اقامت و اثبات سکونت کافی است و شمارهٔ تأمین اجتماعی شرط افتتاح حساب نیست؛ اما برای دریافت برخی کمک‌هزینه‌ها و پروندهٔ بیمه به آن نیاز پیدا می‌کنید." } },
-        { "@type": "Question", "name": "هزینهٔ ماهانهٔ زندگی در فرانسه چقدر است؟", "acceptedAnswer": { "@type": "Answer", "text": "عدد واحدی وجود ندارد؛ هزینه به شهر، نوع مسکن، تعداد اعضای خانواده و سبک زندگی بستگی دارد. به‌جای تکیه بر یک رقم کلی، بودجه را بر اساس اجاره، خورد و خوراک، حمل‌ونقل، قبوض، بیمه و هزینه‌های جانبی جداگانه برآورد کنید و از شبیه‌ساز هزینهٔ زندگی فرانسه‌نشین استفاده کنید." } },
-        { "@type": "Question", "name": "آیا به‌عنوان تازه‌وارد مشمول کمک‌هزینهٔ مسکن (APL) می‌شوم؟", "acceptedAnswer": { "@type": "Answer", "text": "شرایط APL به درآمد، ترکیب خانواده، نوع و موقعیت مسکن و وضعیت اقامت بستگی دارد و باید در caf.fr و شبیه‌ساز رسمی همان سازمان بررسی شود. داشتن قرارداد اجارهٔ معتبر و شمارهٔ تأمین اجتماعی معمولاً پیش‌نیاز تشکیل پرونده است." } },
-        { "@type": "Question", "name": "برای ثبت‌نام فرزند در مدرسهٔ دولتی چه چیزی لازم است؟", "acceptedAnswer": { "@type": "Answer", "text": "ثبت‌نام در مدرسهٔ دولتی از طریق شهرداری (mairie) محل سکونت انجام می‌شود و معمولاً مدارک هویت، اثبات سکونت و مدارک تحصیلی قبلی خواسته می‌شود. مدرسهٔ تعیین‌شده بر اساس محدودهٔ آدرس است، بنابراین پیش از اجارهٔ خانه، محدودهٔ مدارس را بررسی کنید." } }
+        {
+          "@type": "Question",
+          "name": "اولین کاری که پس از ورود به فرانسه باید انجام داد چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برای ویزاهای VLS-TS، اعتبارسنجی ویزا در پورتال ANEF اولویت اول است و مهلت مشخصی دارد. پس از آن، اثبات سکونت و افتتاح حساب بانکی، کلید باز شدن بقیهٔ پرونده‌ها یعنی بیمهٔ درمانی، CAF و کمک‌هزینه‌ها است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "بدون شمارهٔ تأمین اجتماعی می‌توان حساب بانکی باز کرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. برای افتتاح حساب معمولاً مدارک هویت، اقامت و اثبات سکونت کافی است و شمارهٔ تأمین اجتماعی شرط افتتاح حساب نیست؛ اما برای دریافت برخی کمک‌هزینه‌ها و پروندهٔ بیمه به آن نیاز پیدا می‌کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هزینهٔ ماهانهٔ زندگی در فرانسه چقدر است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "عدد واحدی وجود ندارد؛ هزینه به شهر، نوع مسکن، تعداد اعضای خانواده و سبک زندگی بستگی دارد. به‌جای تکیه بر یک رقم کلی، بودجه را بر اساس اجاره، خورد و خوراک، حمل‌ونقل، قبوض، بیمه و هزینه‌های جانبی جداگانه برآورد کنید و از شبیه‌ساز هزینهٔ زندگی فرانسه‌نشین استفاده کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا به‌عنوان تازه‌وارد مشمول کمک‌هزینهٔ مسکن (APL) می‌شوم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "شرایط APL به درآمد، ترکیب خانواده، نوع و موقعیت مسکن و وضعیت اقامت بستگی دارد و باید در caf.fr و شبیه‌ساز رسمی همان سازمان بررسی شود. داشتن قرارداد اجارهٔ معتبر و شمارهٔ تأمین اجتماعی معمولاً پیش‌نیاز تشکیل پرونده است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "برای ثبت‌نام فرزند در مدرسهٔ دولتی چه چیزی لازم است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ثبت‌نام در مدرسهٔ دولتی از طریق شهرداری (mairie) محل سکونت انجام می‌شود و معمولاً مدارک هویت، اثبات سکونت و مدارک تحصیلی قبلی خواسته می‌شود. مدرسهٔ تعیین‌شده بر اساس محدودهٔ آدرس است، بنابراین پیش از اجارهٔ خانه، محدودهٔ مدارس را بررسی کنید."
+          }
+        }
       ]
     }
   ]
@@ -304,7 +375,7 @@
 
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای رسمی رویه‌های اداری و مدارک موردنیاز</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای رسمی رویه‌های اداری و مدارک موردنیاز</small></li>
         <li><a href="https://www.caf.fr" rel="nofollow noopener" target="_blank">caf.fr</a><small>کمک‌هزینهٔ مسکن و کمک‌های خانوادگی؛ شبیه‌ساز رسمی شرایط</small></li>
         <li><a href="https://www.ameli.fr" rel="nofollow noopener" target="_blank">ameli.fr</a><small>بیمهٔ درمانی، پروندهٔ CPAM و کارت ویتال</small></li>
         <li><a href="https://www.impots.gouv.fr" rel="nofollow noopener" target="_blank">impots.gouv.fr</a><small>پرونده و اظهارنامهٔ مالیاتی</small></li>
@@ -334,28 +405,46 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="ejare-maskan-france.html">
-            <span class="kicker">مسکن</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ejare-maskan-france.webp" width="600" height="400" alt="اجاره مسکن در فرانسه؛ قرارداد، ودیعه و پرونده — عکس: Thierry Bézecourt (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مسکن</span>
             <h3>اجاره مسکن در فرانسه؛ قرارداد، ودیعه و پرونده</h3>
             <p>location vide و meublée، ضامن، état des lieux و کمک‌هزینهٔ CAF.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="hesab-banki-france.html">
-            <span class="kicker">امور مالی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-hesab-banki-france.webp" width="600" height="400" alt="افتتاح حساب بانکی در فرانسه — عکس: Florent Pécassou (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />امور مالی</span>
             <h3>افتتاح حساب بانکی در فرانسه</h3>
             <p>مدارک لازم، RIB، کارت بانکی و نکات انتقال پول.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
           <a class="art-card" href="maliat-france.html">
-            <span class="kicker">مالیات</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-maliat-france.webp" width="600" height="400" alt="مالیات در فرانسه؛ راهنمای تازه‌واردان — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مالیات</span>
             <h3>مالیات در فرانسه؛ راهنمای تازه‌واردان</h3>
             <p>اقامت مالیاتی، اظهارنامه و مالیات خوداشتغالی.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="rahnamaye-mohajerat-france.html">
-            <span class="kicker">مهاجرت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-rahnamaye-mohajerat-france.webp" width="600" height="400" alt="راهنمای جامع مهاجرت به فرانسه — عکس: Arthur Weidmann (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مهاجرت</span>
             <h3>راهنمای جامع مهاجرت به فرانسه</h3>
             <p>مسیرها، مدارک و ۳۰ روز اول پس از ورود.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="elhaq-khanevade-france-sharayet.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-elhaq-khanevade-france-sharayet.webp" width="600" height="400" alt="الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب — عکس: Kirua (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب</h3>
+            <p>اقامت ۱۸ ماه، درآمد کافی، متراژ مسکن و مراحل OFII.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tabeeat-france-2026-zaban-b2-azmoon-civique.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tabeeat-france-2026-zaban-b2-azmoon-civique.webp" width="600" height="400" alt="تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی — عکس: Super sapin (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی</h3>
+            <p>شرایط، مدارک، هزینهٔ ۲۵۵ یورو و زمان‌بندی تصمیم.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

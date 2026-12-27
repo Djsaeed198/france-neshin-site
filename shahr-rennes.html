@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>زندگی در رن ۲۰۲۶ | هزینه، اجاره، کار و دانشگاه</title>
 <meta name="description" content="راهنمای زندگی در رن برای فارسی‌زبانان: هزینهٔ ماهانه، اجاره در مرکز و حومه، کار در امنیت سایبری و بخش عمومی، دانشگاه‌ها، مترو STAR و زندگی خانوادگی." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="راهنمای زندگی در رن برای فارسی‌زبانان: هزینهٔ ماهانه، اجاره در مرکز و حومه، کار در امنیت سایبری و بخش عمومی، دانشگاه‌ها، مترو STAR و زندگی خانوادگی." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,25 +37,83 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/shahr-rennes.html" },
-      "about": ["زندگی در رن", "اجاره مسکن رن", "هزینه زندگی رن"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/shahr-rennes.html"
+      },
+      "about": [
+        "زندگی در رن",
+        "اجاره مسکن رن",
+        "هزینه زندگی رن"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "زندگی در رن", "item": "https://france-iran.ir/shahr-rennes.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "زندگی در رن",
+          "item": "https://france-iran.ir/shahr-rennes.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا رن برای زندگی گران است؟", "acceptedAnswer": { "@type": "Answer", "text": "رن از پاریس ارزان‌تر است و در مقایسه با لیون و بوردو هم معمولاً هزینهٔ کمتری دارد؛ اما چون یکی از شهرهای دانشجویی بزرگ فرانسه است، رقابت برای آپارتمان‌های کوچک در مرکز شدید است و حومه‌های متصل به مترو گزینهٔ اقتصادی‌تری هستند." } },
-        { "@type": "Question", "name": "بازار کار رن در چه حوزه‌هایی قوی است؟", "acceptedAnswer": { "@type": "Answer", "text": "رن به‌عنوان یکی از قطب‌های امنیت سایبری و مخابرات فرانسه شناخته می‌شود و شرکت‌ها و آزمایشگاه‌های بزرگی در آن فعال‌اند. در کنار آن، بخش عمومی و اداری (مرکز منطقه برتانی)، سلامت، صنایع غذایی و دانشگاه‌ها اشتغال‌زاست." } },
-        { "@type": "Question", "name": "آیا در رن بدون خودرو می‌توان زندگی کرد؟", "acceptedAnswer": { "@type": "Answer", "text": "بله. رن دو خط مترو، شبکهٔ اتوبوس و مسیرهای دوچرخهٔ خوبی دارد و مرکز شهر فشرده است. برای شهرک‌های دورتر حومه، ترکیب مترو و اتوبوس یا دوچرخه کافی است و خودرو بیشتر برای سفرهای خارج از شهر لازم می‌شود." } }
+        {
+          "@type": "Question",
+          "name": "آیا رن برای زندگی گران است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "رن از پاریس ارزان‌تر است و در مقایسه با لیون و بوردو هم معمولاً هزینهٔ کمتری دارد؛ اما چون یکی از شهرهای دانشجویی بزرگ فرانسه است، رقابت برای آپارتمان‌های کوچک در مرکز شدید است و حومه‌های متصل به مترو گزینهٔ اقتصادی‌تری هستند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "بازار کار رن در چه حوزه‌هایی قوی است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "رن به‌عنوان یکی از قطب‌های امنیت سایبری و مخابرات فرانسه شناخته می‌شود و شرکت‌ها و آزمایشگاه‌های بزرگی در آن فعال‌اند. در کنار آن، بخش عمومی و اداری (مرکز منطقه برتانی)، سلامت، صنایع غذایی و دانشگاه‌ها اشتغال‌زاست."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا در رن بدون خودرو می‌توان زندگی کرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. رن دو خط مترو، شبکهٔ اتوبوس و مسیرهای دوچرخهٔ خوبی دارد و مرکز شهر فشرده است. برای شهرک‌های دورتر حومه، ترکیب مترو و اتوبوس یا دوچرخه کافی است و خودرو بیشتر برای سفرهای خارج از شهر لازم می‌شود."
+          }
+        }
       ]
     }
   ]
@@ -289,7 +346,7 @@
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
         <li><a href="https://www.insee.fr" rel="nofollow noopener" target="_blank">INSEE</a><small>آمار جمعیت، مسکن و اشتغال</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، اجاره و کمک‌هزینه‌ها</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، اجاره و کمک‌هزینه‌ها</small></li>
         <li><a href="https://www.rennes.fr" rel="nofollow noopener" target="_blank">rennes.fr</a><small>شهرداری رن — خدمات شهری و مدارس</small></li>
         <li><a href="https://www.star.fr" rel="nofollow noopener" target="_blank">STAR</a><small>شبکهٔ حمل‌ونقل عمومی رن</small></li>
         <li><a href="https://www.univ-rennes.fr" rel="nofollow noopener" target="_blank">Université de Rennes</a><small>دانشگاه دولتی و شرایط پذیرش</small></li>
@@ -318,28 +375,46 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="shahr-nantes.html">
-            <span class="kicker">شهرها</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-nantes.webp" width="600" height="400" alt="زندگی در نانت — عکس: Eric Brosselin (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />شهرها</span>
             <h3>زندگی در نانت</h3>
             <p>غرب فرانسه، اقتصاد دیجیتال و شهری دوچرخه‌محور.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="shahr-grenoble.html">
-            <span class="kicker">شهرها</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-grenoble.webp" width="600" height="400" alt="زندگی در گرنوبل — عکس: Jean-Paul Corlin (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />شهرها</span>
             <h3>زندگی در گرنوبل</h3>
             <p>آلپ، پژوهش و فناوری با هزینهٔ کمتر از پاریس.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="ejare-maskan-france.html">
-            <span class="kicker">مسکن</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ejare-maskan-france.webp" width="600" height="400" alt="اجارهٔ مسکن در فرانسه — عکس: Thierry Bézecourt (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مسکن</span>
             <h3>اجارهٔ مسکن در فرانسه</h3>
             <p>قرارداد، ودیعه، ضامن و پروندهٔ اجاره.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="zendegi-dar-france.html">
-            <span class="kicker">زندگی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-zendegi-dar-france.webp" width="600" height="400" alt="راهنمای استقرار در فرانسه — عکس: Rmrfstar (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />زندگی</span>
             <h3>راهنمای استقرار در فرانسه</h3>
             <p>ترتیب اقدام‌های ماه اول پس از ورود.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="elhaq-khanevade-france-sharayet.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-elhaq-khanevade-france-sharayet.webp" width="600" height="400" alt="الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب — عکس: Kirua (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب</h3>
+            <p>اقامت ۱۸ ماه، درآمد کافی، متراژ مسکن و مراحل OFII.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

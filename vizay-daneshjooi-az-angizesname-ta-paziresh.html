@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>ویزای دانشجویی فرانسه: از انگیزه‌نامه تا پذیرش | فرانسه‌نشین</title>
 <meta name="description" content="مسیر واقعی ویزای دانشجویی فرانسه: انتخاب رشته، انگیزه‌نامهٔ قانع‌کننده، تمکن مالی، مراحل Études en France و ویزا، با چک‌لیست و خطاهای رایج." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="مسیر واقعی ویزای دانشجویی فرانسه: انتخاب رشته، انگیزه‌نامهٔ قانع‌کننده، تمکن مالی، مراحل Études en France و ویزا، با چک‌لیست و خطاهای رایج." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -47,7 +46,13 @@
       "publisher": {
         "@type": "Organization",
         "name": "فرانسه‌نشین (France-Neshin)",
-        "url": "https://france-iran.ir"
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -209,7 +214,7 @@
             <h1>ویزای دانشجویی فرانسه: از انگیزه‌نامه تا پذیرش، مسیر موفقیت</h1>
 
       <figure class="hero-fig">
-        <img src="assets/img/a-vizay-daneshjooi-az-angizesname-ta-paziresh.jpg" width="1200" height="675" alt="دانشجو با مدارک پذیرش در محوطهٔ دانشگاه" loading="eager" decoding="async" />
+        <img src="assets/img/a-vizay-daneshjooi-az-angizesname-ta-paziresh.webp" width="1200" height="675" alt="دانشجو با مدارک پذیرش در محوطهٔ دانشگاه" loading="eager" decoding="async" />
         <figcaption>دانشجو با مدارک پذیرش در محوطهٔ دانشگاه. — تصویر تزئینی (بازسازی با هوش مصنوعی) با واترمارک فرانسه‌نشین.</figcaption>
       </figure>
 
@@ -336,7 +341,7 @@
       <ul class="sources">
         <li><a class="inline ltr" href="https://www.campusfrance.org" rel="noopener" target="_blank">www.campusfrance.org</a><small>Campus France — رویهٔ Études en France و فهرست رشته‌ها</small></li>
         <li><a class="inline ltr" href="https://france-visas.gouv.fr" rel="noopener" target="_blank">france-visas.gouv.fr</a><small>پورتال رسمی ویزای فرانسه — مدارک مسیر دانشجویی</small></li>
-        <li><a class="inline ltr" href="https://www.service-public.fr" rel="noopener" target="_blank">www.service-public.fr</a><small>service-public.fr — رویه‌های اقامت و اعتبارسنجی ویزای دانشجویی</small></li>
+        <li><a class="inline ltr" href="https://www.service-public.gouv.fr" rel="noopener" target="_blank">www.service-public.fr</a><small>service-public.fr — رویه‌های اقامت و اعتبارسنجی ویزای دانشجویی</small></li>
         <li><a class="inline ltr" href="https://etudiant.gouv.fr" rel="noopener" target="_blank">etudiant.gouv.fr</a><small>etudiant.gouv.fr — خدمات و کمک‌هزینه‌های دانشجویی</small></li>
       </ul>
 
@@ -362,28 +367,46 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="eqamat-tahsili-france.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-tahsili-france.webp" width="600" height="400" alt="اقامت تحصیلی فرانسه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>اقامت تحصیلی فرانسه</h3>
             <p>از Campus France تا ویزای دانشجویی و APS.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-study-cost.html">
-            <span class="kicker">هزینه</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-study-cost.webp" width="600" height="400" alt="هزینهٔ تحصیل در فرانسه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />هزینه</span>
             <h3>هزینهٔ تحصیل در فرانسه</h3>
             <p>شهریه، زندگی و بورس‌ها.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
           <a class="art-card" href="vizay-daneshjooi-2026.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vizay-daneshjooi-2026.webp" width="600" height="400" alt="ویزای دانشجویی در ۲۰۲۶ — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>ویزای دانشجویی در ۲۰۲۶</h3>
             <p>هزینه‌ها، پذیرش و شانس واقعی.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-after-graduation.html">
-            <span class="kicker">پس از تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-after-graduation.webp" width="600" height="400" alt="پس از فارغ‌التحصیلی — عکس: TBD (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />پس از تحصیل</span>
             <h3>پس از فارغ‌التحصیلی</h3>
             <p>APS، کار و تغییر وضعیت.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="vizay-daneshjooi-vls-ts-tamdid.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vizay-daneshjooi-vls-ts-tamdid.webp" width="600" height="400" alt="ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید — عکس: Jmex (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید</h3>
+            <p>VLS-TS، اعتبارسنجی سه‌ماهه و تمدید در ANEF.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

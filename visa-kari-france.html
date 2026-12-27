@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>ویزای کاری فرانسه و مجوز کار ۲۰۲۶ | مسیرها، مدارک و مراحل</title>
 <meta name="description" content="راهنمای ویزای کاری فرانسه: مجوز کار (autorisation de travail)، نقش کارفرما، قرارداد CDI و CDD، مشاغل دارای کمبود نیرو، تغییر وضعیت و مدارک لازم." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="راهنمای ویزای کاری فرانسه: مجوز کار (autorisation de travail)، نقش کارفرما، قرارداد CDI و CDD، مشاغل دارای کمبود نیرو، تغییر وضعیت و مدارک لازم." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -34,31 +33,95 @@
     {
       "@type": "Article",
       "image": "https://france-iran.ir/assets/img/path-visa-kari.jpg",
-      "headline": "ویزای کاری فرانسه و مجوز کار؛ مسیرها، مدارک و مراحل",
+      "headline": "ویزای کاری فرانسه و مجوز کار (autorisation de travail)؛ مسیرها و مدارک",
       "description": "مجوز کار (autorisation de travail)، نقش کارفرما، CDI و CDD، مشاغل دارای کمبود نیرو، تغییر وضعیت و مدارک لازم برای کار در فرانسه.",
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/visa-kari-france.html" },
-      "about": ["ویزای کاری فرانسه", "autorisation de travail", "اشتغال در فرانسه"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/visa-kari-france.html"
+      },
+      "about": [
+        "ویزای کاری فرانسه",
+        "autorisation de travail",
+        "اشتغال در فرانسه"
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "ویزای کاری فرانسه", "item": "https://france-iran.ir/visa-kari-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ویزای کاری فرانسه",
+          "item": "https://france-iran.ir/visa-kari-france.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "برای کار در فرانسه فقط ویزا کافی است؟", "acceptedAnswer": { "@type": "Answer", "text": "نه. برای اشتغال به‌عنوان کارمند، علاوه بر ویزای بلندمدت، مجوز کار (autorisation de travail) لازم است که معمولاً کارفرمای فرانسوی درخواست آن را ثبت می‌کند. ویزا و مجوز کار دو چیز جداگانه‌اند و باید با هم هم‌خوان باشند." } },
-        { "@type": "Question", "name": "آیا با قرارداد CDD می‌توان ویزای کاری گرفت؟", "acceptedAnswer": { "@type": "Answer", "text": "بله، اما مدت قرارداد بر مدت کارت اقامت اثر می‌گذارد و شرایط آن با قرارداد دائم (CDI) یکسان نیست. جزئیات را باید در منبع رسمی همان مسیر و با توجه به شغل و مدت قرارداد بررسی کرد." } },
-        { "@type": "Question", "name": "مشاغل دارای کمبود نیرو (métiers en tension) چه امتیازی دارند؟", "acceptedAnswer": { "@type": "Answer", "text": "دولت فرانسه فهرستی از مشاغل با کمبود نیرو منتشر می‌کند و برای این مشاغل روند بررسی مجوز کار تسهیل می‌شود. این فهرست دوره‌ای به‌روزرسانی می‌شود و باید نسخهٔ جاری آن بررسی شود." } },
-        { "@type": "Question", "name": "آیا از داخل فرانسه می‌توان وضعیت تحصیلی را به کاری تغییر داد؟", "acceptedAnswer": { "@type": "Answer", "text": "در بسیاری از موارد بله، اما نیازمند درخواست رسمی تغییر وضعیت (changement de statut) از پرفکتور، پیشنهاد شغلی مرتبط و طی مراحل مجوز کار است. اقدام پیش از دریافت پاسخ، ریسک اقامتی دارد." } }
+        {
+          "@type": "Question",
+          "name": "برای کار در فرانسه فقط ویزا کافی است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه. برای اشتغال به‌عنوان کارمند، علاوه بر ویزای بلندمدت، مجوز کار (autorisation de travail) لازم است که معمولاً کارفرمای فرانسوی درخواست آن را ثبت می‌کند. ویزا و مجوز کار دو چیز جداگانه‌اند و باید با هم هم‌خوان باشند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا با قرارداد CDD می‌توان ویزای کاری گرفت؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله، اما مدت قرارداد بر مدت کارت اقامت اثر می‌گذارد و شرایط آن با قرارداد دائم (CDI) یکسان نیست. جزئیات را باید در منبع رسمی همان مسیر و با توجه به شغل و مدت قرارداد بررسی کرد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "مشاغل دارای کمبود نیرو (métiers en tension) چه امتیازی دارند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "دولت فرانسه فهرستی از مشاغل با کمبود نیرو منتشر می‌کند و برای این مشاغل روند بررسی مجوز کار تسهیل می‌شود. این فهرست دوره‌ای به‌روزرسانی می‌شود و باید نسخهٔ جاری آن بررسی شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا از داخل فرانسه می‌توان وضعیت تحصیلی را به کاری تغییر داد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "در بسیاری از موارد بله، اما نیازمند درخواست رسمی تغییر وضعیت (changement de statut) از پرفکتور، پیشنهاد شغلی مرتبط و طی مراحل مجوز کار است. اقدام پیش از دریافت پاسخ، ریسک اقامتی دارد."
+          }
+        }
       ]
     }
   ]
@@ -151,7 +214,7 @@
       <h1>ویزای کاری فرانسه و مجوز کار (autorisation de travail)؛ مسیرها و مدارک</h1>
 
       <figure class="hero-fig">
-        <img src="assets/img/path-visa-kari.jpg" width="1200" height="675" alt="بررسی قرارداد کاری در دفتری مدرن در پاریس" loading="eager" decoding="async" />
+        <img src="assets/img/path-visa-kari.webp" width="1200" height="675" alt="بررسی قرارداد کاری در دفتری مدرن در پاریس" loading="eager" decoding="async" />
         <figcaption>پروندهٔ ویزای کاری با یک پیشنهاد شغلی واقعی و مجوز کار (autorisation de travail) از سوی کارفرما شروع می‌شود. — تصویر تزئینی با واترمارک فرانسه‌نشین.</figcaption>
       </figure>
 
@@ -308,7 +371,7 @@
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
         <li><a href="https://france-visas.gouv.fr" rel="nofollow noopener" target="_blank">france-visas.gouv.fr</a><small>پورتال رسمی ویزا و فهرست مدارک مسیر کاری</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های رسمی اشتغال اتباع خارجی و تغییر وضعیت</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های رسمی اشتغال اتباع خارجی و تغییر وضعیت</small></li>
         <li><a href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070158/" rel="nofollow noopener" target="_blank">Légifrance — CESEDA</a><small>متن قانونی اقامت و اشتغال</small></li>
         <li><a href="https://www.immigration.interieur.gouv.fr" rel="nofollow noopener" target="_blank">Ministère de l'Intérieur — Immigration</a><small>اطلاعیه‌های رسمی مهاجرت کاری</small></li>
         <li><a href="https://travail-emploi.gouv.fr" rel="nofollow noopener" target="_blank">travail-emploi.gouv.fr</a><small>وزارت کار — مجوز کار و فهرست مشاغل دارای کمبود نیرو</small></li>
@@ -337,30 +400,79 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="passeport-talent.html">
-            <span class="kicker">ویزا</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-passeport-talent.webp" width="600" height="400" alt="ویزای استعداد (Passeport Talent) — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />ویزا</span>
             <h3>ویزای استعداد (Passeport Talent)</h3>
             <p>دسته‌های قانونی، شرط درآمد، خانواده و تمدید.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="eqamat-tahsili-france.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-tahsili-france.webp" width="600" height="400" alt="اقامت تحصیلی فرانسه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>اقامت تحصیلی فرانسه</h3>
             <p>Campus France، تمکن مالی، کار دانشجویی و APS.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="titre-de-sejour-ofii.html">
-            <span class="kicker">امور اداری</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-titre-de-sejour-ofii.webp" width="600" height="400" alt="Titre de séjour و OFII — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />امور اداری</span>
             <h3>Titre de séjour و OFII</h3>
             <p>اعتبارسنجی ویزا، تمدید و مدارک اثبات سکونت.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="maliat-france.html">
-            <span class="kicker">مالیات</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-maliat-france.webp" width="600" height="400" alt="مالیات در فرانسه — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مالیات</span>
             <h3>مالیات در فرانسه</h3>
             <p>اظهارنامه، نرخ پله‌ای و مالیات خوداشتغالی.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
-        </div>
+          <a class="art-card" href="saisonnier-detache.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-saisonnier-detache.webp" width="600" height="400" alt="کار فصلی و کارگر اعزامی — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار فصلی و کارگر اعزامی</h3>
+            <p>قرارداد saisonnier، شرایط و تفاوت با detaché.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="carte-bleue-europeenne-carte-talent-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-carte-bleue-europeenne-carte-talent-2026.webp" width="600" height="400" alt="کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید — عکس: Holomanga (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید</h3>
+            <p>آستانه‌های حقوق، دسته‌ها، خانواده و مسیر اقامت بلندمدت.</p>
+            <span class="foot"><span>⏱️ ۱۱ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+
+                  <a class="art-card" href="france-immigration-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-immigration-2026.webp" width="600" height="400" alt="قوانین مهاجرتی فرانسه در ۲۰۲۶؛ چه چیزی برای متقاضیان تغییر کرده است" loading="lazy" decoding="async" />راهنما</span>
+            <h3>قوانین مهاجرتی فرانسه در ۲۰۲۶؛ چه چیزی برای متقاضیان تغییر کرده است</h3>
+            <p>مهاجرت فرانسه در ۲۰۲۶: چارچوب CESEDA، دیجیتال‌شدن رویه‌ها، شرط زبان، مدارک مالی و پنج چیزی که پیش از هر…</p>
+            <span class="foot"><span>⏱️ ۱۶ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="france-refus-visa.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-refus-visa.webp" width="600" height="400" alt="رد شدن ویزا و اقامت فرانسه؛ دلایل واقعی و راه اصلاح پرونده" loading="lazy" decoding="async" />راهنما</span>
+            <h3>رد شدن ویزا و اقامت فرانسه؛ دلایل واقعی و راه اصلاح پرونده</h3>
+            <p>چرا ویزا و اقامت فرانسه رد می‌شود؟ هفت دلیل واقعی، نحوهٔ خواندن نامهٔ رد، ساختار نامهٔ توضیحی و مسیرهای…</p>
+            <span class="foot"><span>⏱️ ۱۷ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="moqayese-7-masir-mohajerat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-moqayese-7-masir-mohajerat.webp" width="600" height="400" alt="کدام روش مهاجرت به فرانسه برای شما واقعاً جواب می‌دهد؟ مقایسه ۷ مسیر اصلی" loading="lazy" decoding="async" />راهنما</span>
+            <h3>کدام روش مهاجرت به فرانسه برای شما واقعاً جواب می‌دهد؟ مقایسه ۷ مسیر اصلی</h3>
+            <p>هفت مسیر اصلی مهاجرت به فرانسه را با معیارهای واقعی مقایسه کنید: پیش‌نیاز، زمان تقریبی، ریسک، هزینهٔ…</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span></span>
+          </a>
+</div>
       </section>
 
     </article>

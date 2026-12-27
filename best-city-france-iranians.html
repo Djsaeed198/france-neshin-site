@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>کدام شهر فرانسه برای زندگی ایرانی‌ها بهتر است؟ | فرانسه‌نشین</title>
 <meta name="description" content="مقایسهٔ پاریس، لیون، تولوز، نیس، نانت و استراسبورگ برای زندگی ایرانی‌ها: هزینه، کار، دانشگاه، جامعه و آب‌وهوا با جدول و معیار تصمیم." />
@@ -43,7 +43,13 @@
       "publisher": {
         "@type": "Organization",
         "name": "فرانسه‌نشین (France-Neshin)",
-        "url": "https://france-iran.ir"
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -119,6 +125,9 @@
   ]
 }
 </script>
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
 <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
@@ -206,7 +215,7 @@
       <h1>از پاریس تا لیون: کدام شهر فرانسه برای زندگی ایرانی‌ها بهتر است؟</h1>
 
       <figure class="hero-fig">
-        <img src="assets/img/a-best-city-france-iranians.jpg" width="1200" height="675" alt="نگاه به پشت‌بام‌های پاریس از بالکن، با دفتر یادداشت و فنجان قهوه" loading="eager" decoding="async" />
+        <img src="assets/img/a-best-city-france-iranians.webp" width="1200" height="675" alt="نگاه به پشت‌بام‌های پاریس از بالکن، با دفتر یادداشت و فنجان قهوه" loading="eager" decoding="async" />
         <figcaption>نگاه به پشت‌بام‌های پاریس از بالکن، با دفتر یادداشت و فنجان قهوه. — تصویر تزئینی (بازسازی با هوش مصنوعی) با واترمارک فرانسه‌نشین.</figcaption>
       </figure>
 
@@ -322,7 +331,7 @@
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
         <li><a class="inline ltr" href="https://www.insee.fr" rel="noopener" target="_blank">insee.fr</a><small>آمار رسمی جمعیت، اشتغال و شرایط زندگی</small></li>
-        <li><a class="inline ltr" href="https://www.service-public.fr" rel="noopener" target="_blank">service-public.fr</a><small>خدمات و رویه‌های محلی و ملی</small></li>
+        <li><a class="inline ltr" href="https://www.service-public.gouv.fr" rel="noopener" target="_blank">service-public.fr</a><small>خدمات و رویه‌های محلی و ملی</small></li>
         <li><a class="inline ltr" href="https://www.caf.fr" rel="noopener" target="_blank">caf.fr</a><small>کمک‌هزینهٔ مسکن و خانواده</small></li>
         <li><a class="inline ltr" href="https://www.anil.org" rel="noopener" target="_blank">anil.org</a><small>اطلاعات تخصصی مسکن و اجاره</small></li>
         <li><a class="inline ltr" href="https://www.francetravail.fr" rel="noopener" target="_blank">francetravail.fr</a><small>بازار کار و آگهی‌های شغلی</small></li>
@@ -340,28 +349,46 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="shahrha.html">
-            <span class="kicker">شهرها</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahrha.webp" width="600" height="400" alt="شهرهای فرانسه — عکس: Rmrfstar (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />شهرها</span>
             <h3>شهرهای فرانسه</h3>
             <p>راهنمای زندگی در ۱۳ شهر با ساختار یکسان.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="shahr-lyon.html">
-            <span class="kicker">شهرها</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-lyon.webp" width="600" height="400" alt="زندگی در لیون — عکس: Aldg692VX (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />شهرها</span>
             <h3>زندگی در لیون</h3>
             <p>هزینه، اجاره، کار و دانشگاه در لیون.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="mohajerat.html">
-            <span class="kicker">مهاجرت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-mohajerat.webp" width="600" height="400" alt="۱۲ مسیر مهاجرت به فرانسه — عکس: Mohamed SY (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مهاجرت</span>
             <h3>۱۲ مسیر مهاجرت به فرانسه</h3>
             <p>انتخاب مسیر قانونی متناسب با وضعیت شما.</p>
             <span class="foot"><span>⏱️ ۸ دقیقه</span></span>
           </a>
           <a class="art-card" href="abzarha.html">
-            <span class="kicker">ابزار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-abzarha.webp" width="600" height="400" alt="شبیه‌ساز هزینهٔ زندگی — عکس: Photographie : Florent Pécassou. Architecture : Julien Guadet (1886), Dominique Perrault (2021). (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />ابزار</span>
             <h3>شبیه‌ساز هزینهٔ زندگی</h3>
             <p>بودجهٔ ماهانه در شهرهای مختلف.</p>
             <span class="foot"><span>⏱️ None دقیقه</span></span>
+          </a>
+          <a class="art-card" href="elhaq-khanevade-france-sharayet.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-elhaq-khanevade-france-sharayet.webp" width="600" height="400" alt="الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب — عکس: Kirua (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب</h3>
+            <p>اقامت ۱۸ ماه، درآمد کافی، متراژ مسکن و مراحل OFII.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

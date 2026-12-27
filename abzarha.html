@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<meta name="theme-color" content="#0a2146" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>ابزارهای فرانسه‌نشین | شبیه‌ساز هزینهٔ زندگی</title>
 <meta name="description" content="شبیه‌ساز هزینهٔ زندگی در ۷ شهر فرانسه، ماشین‌حساب هزینهٔ استقرار اولیه و مقایسهٔ سریع ۱۰ شهر — همه بر پایهٔ ورودی خود شما، برای برنامه‌ریزی بودجه." />
@@ -23,19 +23,21 @@
 <meta property="og:description" content="شبیه‌ساز هزینهٔ زندگی در ۷ شهر فرانسه، ماشین‌حساب هزینهٔ استقرار اولیه و مقایسهٔ سریع ۱۰ شهر — همه بر پایهٔ ورودی خود شما، برای برنامه‌ریزی بودجه." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="website" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <style>
   /* ورودی‌های عددی ماشین‌حساب استقرار — هم‌ظاهر با select سایت */
   .tool input[type=number]{
     width:100%;font-family:var(--font);font-size:13.5px;
-    background:#0a2430;color:var(--ink);border:1px solid var(--line);
+    background:#0a1f45;color:var(--ink);border:1px solid var(--line);
     border-radius:11px;padding:10px 12px;outline:none;
   }
   .tool input[type=number]:focus{border-color:var(--gold)}
   .calcnote{color:var(--ink-mute);font-size:12px;margin:10px 0 0}
+
+/* French flag tricolor bar */
+body::before{content:"";display:block;height:4px;background:linear-gradient(to right,#0055A4 0 33.334%,#fff 33.334% 66.667%,#EF4135 66.667% 100%)}
 </style>
 <script type="application/ld+json">
 {
@@ -47,22 +49,65 @@
       "description": "شبیه‌ساز هزینهٔ زندگی، ماشین‌حساب هزینهٔ استقرار اولیه و مقایسهٔ شهرهای فرانسه.",
       "inLanguage": "fa-IR",
       "dateModified": "2026-12-08",
-      "isPartOf": { "@type": "WebSite", "name": "فرانسه‌نشین", "url": "https://france-iran.ir" }
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "فرانسه‌نشین",
+        "url": "https://france-iran.ir"
+      },
+      "url": "https://france-iran.ir/abzarha.html"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "ابزارها", "item": "https://france-iran.ir/abzarha.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ابزارها",
+          "item": "https://france-iran.ir/abzarha.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا این ماشین‌حساب‌ها رسمی هستند؟", "acceptedAnswer": { "@type": "Answer", "text": "خیر. این ابزارها متعلق به فرانسه‌نشین هستند و فقط برای برنامه‌ریزی بودجه ساخته شده‌اند. هیچ‌کدام شبیه‌ساز رسمی دولت فرانسه نیست و مبالغ رسمی مثل هزینهٔ پرونده یا حداقل منابع مالی باید در سایت مرجع همان موضوع بررسی شود." } },
-        { "@type": "Question", "name": "چرا برآورد شبیه‌ساز با هزینهٔ واقعی شهر من تفاوت دارد؟", "acceptedAnswer": { "@type": "Answer", "text": "شبیه‌ساز با میانگین‌های ساده کار می‌کند؛ اجاره در یک محلهٔ مرکزی، آپارتمان مبله، تعداد اتاق و نزدیکی به حمل‌ونقل می‌تواند نتیجه را به‌شدت تغییر دهد. اعداد خروجی نقطهٔ شروع برنامه‌ریزی هستند، نه قیمت قطعی." } },
-        { "@type": "Question", "name": "آیا کمک‌هزینهٔ مسکن (APL) در محاسبه لحاظ شده است؟", "acceptedAnswer": { "@type": "Answer", "text": "نه. مبلغ APL به درآمد، اجاره، ترکیب خانواده و شرایط CAF بستگی دارد و در شبیه‌ساز وارد نشده است. برای برآورد واقعی، مبلغ را از شبیه‌ساز رسمی caf.fr بگیرید." } },
-        { "@type": "Question", "name": "می‌توانم از این اعداد برای اثبات تمکن مالی استفاده کنم؟", "acceptedAnswer": { "@type": "Answer", "text": "خیر. اثبات تمکن مالی شرایط رسمی خودش را دارد و مبلغ لازم را باید در زمان درخواست از منبع رسمی همان مسیر اقامتی یا تحصیلی گرفت. اعداد این صفحه فقط برآورد شخصی شما هستند." } }
+        {
+          "@type": "Question",
+          "name": "آیا این ماشین‌حساب‌ها رسمی هستند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر. این ابزارها متعلق به فرانسه‌نشین هستند و فقط برای برنامه‌ریزی بودجه ساخته شده‌اند. هیچ‌کدام شبیه‌ساز رسمی دولت فرانسه نیست و مبالغ رسمی مثل هزینهٔ پرونده یا حداقل منابع مالی باید در سایت مرجع همان موضوع بررسی شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چرا برآورد شبیه‌ساز با هزینهٔ واقعی شهر من تفاوت دارد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "شبیه‌ساز با میانگین‌های ساده کار می‌کند؛ اجاره در یک محلهٔ مرکزی، آپارتمان مبله، تعداد اتاق و نزدیکی به حمل‌ونقل می‌تواند نتیجه را به‌شدت تغییر دهد. اعداد خروجی نقطهٔ شروع برنامه‌ریزی هستند، نه قیمت قطعی."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا کمک‌هزینهٔ مسکن (APL) در محاسبه لحاظ شده است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه. مبلغ APL به درآمد، اجاره، ترکیب خانواده و شرایط CAF بستگی دارد و در شبیه‌ساز وارد نشده است. برای برآورد واقعی، مبلغ را از شبیه‌ساز رسمی caf.fr بگیرید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "می‌توانم از این اعداد برای اثبات تمکن مالی استفاده کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر. اثبات تمکن مالی شرایط رسمی خودش را دارد و مبلغ لازم را باید در زمان درخواست از منبع رسمی همان مسیر اقامتی یا تحصیلی گرفت. اعداد این صفحه فقط برآورد شخصی شما هستند."
+          }
+        }
       ]
     }
   ]
@@ -301,7 +346,7 @@
         <li><strong>ارقام رسمی را از منبع بگیرید.</strong> هزینهٔ پرونده، حداقل منابع مالی، مبلغ کمک‌هزینه و نرخ مالیات هر سال تعیین می‌شوند و باید در زمان اقدام بررسی شوند.</li>
       </ul>
       <ul class="sources">
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، مدارک و شرایط رسمی</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، مدارک و شرایط رسمی</small></li>
         <li><a href="https://www.impots.gouv.fr" rel="nofollow noopener" target="_blank">impots.gouv.fr</a><small>شبیه‌ساز رسمی مالیات بر درآمد</small></li>
         <li><a href="https://www.caf.fr" rel="nofollow noopener" target="_blank">caf.fr</a><small>شبیه‌ساز رسمی کمک‌هزینهٔ مسکن و خانواده</small></li>
         <li><a href="https://www.ameli.fr" rel="nofollow noopener" target="_blank">ameli.fr</a><small>پوشش بیمهٔ درمانی و هزینه‌های سلامت</small></li>
@@ -337,28 +382,46 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="zendegi-dar-france.html">
-            <span class="kicker">زندگی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-zendegi-dar-france.webp" width="600" height="400" alt="زندگی در فرانسه؛ راهنمای استقرار — عکس: Rmrfstar (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />زندگی</span>
             <h3>زندگی در فرانسه؛ راهنمای استقرار</h3>
             <p>ترتیب اقدام‌های ماه اول و دسته‌های هزینه.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="ejare-maskan-france.html">
-            <span class="kicker">مسکن</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ejare-maskan-france.webp" width="600" height="400" alt="اجارهٔ مسکن و ودیعه در فرانسه — عکس: Thierry Bézecourt (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مسکن</span>
             <h3>اجارهٔ مسکن و ودیعه در فرانسه</h3>
             <p>قرارداد، ضامن، مدارک و کمک‌هزینهٔ CAF.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="maliat-france.html">
-            <span class="kicker">مالی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-maliat-france.webp" width="600" height="400" alt="مالیات در فرانسه — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مالی</span>
             <h3>مالیات در فرانسه</h3>
             <p>اقامت مالیاتی، اظهارنامه و کسر از منبع.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="eqamat-tahsili-france.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-tahsili-france.webp" width="600" height="400" alt="اقامت تحصیلی فرانسه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>اقامت تحصیلی فرانسه</h3>
             <p>از Campus France تا APS و کار دانشجویی.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="elhaq-khanevade-france-sharayet.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-elhaq-khanevade-france-sharayet.webp" width="600" height="400" alt="الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب — عکس: Kirua (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب</h3>
+            <p>اقامت ۱۸ ماه، درآمد کافی، متراژ مسکن و مراحل OFII.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tabeeat-france-2026-zaban-b2-azmoon-civique.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tabeeat-france-2026-zaban-b2-azmoon-civique.webp" width="600" height="400" alt="تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی — عکس: Super sapin (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی</h3>
+            <p>شرایط، مدارک، هزینهٔ ۲۵۵ یورو و زمان‌بندی تصمیم.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

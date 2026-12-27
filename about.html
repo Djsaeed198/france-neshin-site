@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>دربارهٔ فرانسه‌نشین | استانداردهای تحریریه و منابع</title>
 <meta name="description" content="فرانسه‌نشین کیست، چه منتشر می‌کند و محتوایش چطور نوشته و بازبینی می‌شود: منابع رسمی فرانسه، تاریخ بازبینی، محدودیت‌های اطلاعاتی و راه‌های تماس." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="فرانسه‌نشین کیست، چه منتشر می‌کند و محتوایش چطور نوشته و بازبینی می‌شود: منابع رسمی فرانسه، تاریخ بازبینی، محدودیت‌های اطلاعاتی و راه‌های تماس." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="website" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -37,7 +36,12 @@
       "description": "معرفی پورتال فرانسه‌نشین، استانداردهای تحریریه، منابع رسمی و محدودیت‌های اطلاعاتی.",
       "inLanguage": "fa-IR",
       "dateModified": "2026-12-08",
-      "isPartOf": { "@type": "WebSite", "name": "فرانسه‌نشین", "url": "https://france-iran.ir" }
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "فرانسه‌نشین",
+        "url": "https://france-iran.ir"
+      },
+      "url": "https://france-iran.ir/about.html"
     },
     {
       "@type": "Organization",
@@ -48,18 +52,48 @@
       "email": "info@france-iran.ir",
       "telephone": "+982191693955",
       "contactPoint": [
-        { "@type": "ContactPoint", "telephone": "+982191693955", "contactType": "customer support", "areaServed": "IR", "availableLanguage": ["fa"] },
-        { "@type": "ContactPoint", "telephone": "+436889763256", "contactType": "customer support", "areaServed": "EU", "availableLanguage": ["fa", "fr"] }
+        {
+          "@type": "ContactPoint",
+          "telephone": "+982191693955",
+          "contactType": "customer support",
+          "areaServed": "IR",
+          "availableLanguage": [
+            "fa"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+436889763256",
+          "contactType": "customer support",
+          "areaServed": "EU",
+          "availableLanguage": [
+            "fa",
+            "fr"
+          ]
+        }
       ],
       "description": "پورتال فارسی‌زبان اطلاعات مهاجرت، اقامت، امور اداری، مالیات و زندگی در فرانسه.",
       "areaServed": "FR",
-      "knowsLanguage": ["fa-IR", "fr-FR"]
+      "knowsLanguage": [
+        "fa-IR",
+        "fr-FR"
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "دربارهٔ ما", "item": "https://france-iran.ir/about.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "دربارهٔ ما",
+          "item": "https://france-iran.ir/about.html"
+        }
       ]
     }
   ]
@@ -214,7 +248,7 @@
 
       <h2 id="sources">منابعی که به آن‌ها تکیه می‌کنیم</h2>
       <ul class="sources">
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>پورتال رسمی خدمات عمومی و رویه‌های اداری</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>پورتال رسمی خدمات عمومی و رویه‌های اداری</small></li>
         <li><a href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">Légifrance</a><small>متن رسمی قوانین و مقررات</small></li>
         <li><a href="https://france-visas.gouv.fr" rel="nofollow noopener" target="_blank">france-visas.gouv.fr</a><small>پورتال رسمی ویزای فرانسه</small></li>
         <li><a href="https://www.impots.gouv.fr" rel="nofollow noopener" target="_blank">impots.gouv.fr</a><small>سازمان امور مالیاتی فرانسه</small></li>
@@ -276,32 +310,100 @@
         </div>
       </div>
 
+            <h2 id="credits">اعتبار تصاویر</h2>
+      <p>عکس‌های صفحهٔ اصلی، کارت مقاله‌ها و کارت شهرها، عکس‌های واقعی از ویکی‌مدیا کامانز هستند و با مجوز آزاد منتشر شده‌اند. نام عکاس و مجوز هر تصویر در ادامه آمده است.</p>
+      <ul class="sources">
+        <li><a href="https://commons.wikimedia.org/wiki/File:29_Rue_Fran%C3%A7ois_1er_Paris%2C_France_-_panoramio_%283%29.jpg" rel="nofollow noopener" target="_blank">بام‌های پاریس و برج ایفل (صفحهٔ اصلی)</a><small>عکس: Roman Ostash · <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow noopener" target="_blank">CC BY 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Paris_75004_Rue_de_Lut%C3%A8ce_20170204_Pr%C3%A9fecture_de_Police.jpg" rel="nofollow noopener" target="_blank">ساختمان پرفکتوری پلیس پاریس</a><small>عکس: besopha · <a href="https://creativecommons.org/licenses/by/2.0/" rel="nofollow noopener" target="_blank">CC BY 2.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pharmacie_symbole.JPG" rel="nofollow noopener" target="_blank">نشان داروخانه</a><small>عکس: NordhornerII · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Blv-haussmann-lafayette.jpg" rel="nofollow noopener" target="_blank">خیابان هوسمان پاریس</a><small>عکس: Thierry Bézecourt · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_Juin_2025.jpg" rel="nofollow noopener" target="_blank">محلهٔ لا دفانس</a><small>عکس: Vincevinss · <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow noopener" target="_blank">CC BY 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:P1300734_Paris_V_place_de_la_Sorbonne_rwk.jpg" rel="nofollow noopener" target="_blank">میدان سوربن</a><small>عکس: Mbzt · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:LuxembourgMontparnasse.JPG" rel="nofollow noopener" target="_blank">باغ لوکزامبورگ</a><small>عکس: Kirua · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">مالکیت عمومی</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pont_de_Bir-Hakeim%2C_may_2025.jpg" rel="nofollow noopener" target="_blank">پل بیر-آکیم و مترو پاریس</a><small>عکس: Finvd · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2023_MBMP_234_A_001_002.jpg" rel="nofollow noopener" target="_blank">خودروهای امدادی در بندر</a><small>عکس: Marine nationale · Licence Ouverte · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg" rel="nofollow noopener" target="_blank">پاریس</a><small>عکس: Yann Caradec · <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Lyon-part-dieu-2023.jpg" rel="nofollow noopener" target="_blank">لیون</a><small>عکس: Aldg692VX · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg" rel="nofollow noopener" target="_blank">مارسی</a><small>عکس: Benh LIEU SONG · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg" rel="nofollow noopener" target="_blank">تولوز</a><small>عکس: Frédéric Neupont · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow noopener" target="_blank">CC0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg" rel="nofollow noopener" target="_blank">نیس</a><small>عکس: Alexander Migl · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Bordeaux_place_de_la_bourse_with_tram.JPG" rel="nofollow noopener" target="_blank">بوردو</a><small>عکس: Phillip Maiwald (Nikopol) · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Panorama_depuis_Butte_Sainte-Anne.jpg" rel="nofollow noopener" target="_blank">نانت</a><small>عکس: Eric Brosselin · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_%282377437375%29.jpg" rel="nofollow noopener" target="_blank">مونپلیه</a><small>عکس: Wolfgang Staudt · <a href="https://creativecommons.org/licenses/by/2.0/" rel="nofollow noopener" target="_blank">CC BY 2.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Strasbourg_vue_a%C3%A9rienne_vers_la_cath%C3%A9drale_septembre_2015.jpg" rel="nofollow noopener" target="_blank">استراسبورگ</a><small>عکس: Claude Truong-Ngoc · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Lille_grand_place_pano.jpg" rel="nofollow noopener" target="_blank">لیل</a><small>عکس: Velvet · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Rennes-Place-du-Champ-Jacquet-Statue-Leperdit-Mars-2020.jpg" rel="nofollow noopener" target="_blank">رن</a><small>عکس: Erwan Corre · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Grenoble_et_les_tours_de_l%27%C3%8Ele_Verte_depuis_le_mus%C3%A9e_dauphinois.jpg" rel="nofollow noopener" target="_blank">گرونوبل</a><small>عکس: Jean-Paul Corlin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dijon_-_Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_01.jpg" rel="nofollow noopener" target="_blank">دیژون</a><small>عکس: Benjamin Smith · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+      </ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_fa%C3%A7ade_principale_Paris_11.jpg" rel="nofollow noopener" target="_blank">ساختمان شهرداری پاریس</a><small>عکس: Chabe01 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Paris_BdF.jpg" rel="nofollow noopener" target="_blank">ورودی بانک فرانسه در پاریس</a><small>عکس: Boubloub · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow noopener" target="_blank">CC0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Ambassade_d%27Iran_en_France%2C_4_avenue_d%27I%C3%A9na%2C_Paris_16e_4-2.jpg" rel="nofollow noopener" target="_blank">سفارت ایران در پاریس</a><small>عکس: Polymagou · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_Mitterrand_Mai_2022.jpg" rel="nofollow noopener" target="_blank">کتابخانهٔ ملی فرانسه</a><small>عکس: Arthur Weidmann · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:All%C3%A9e_des_sciences_Paris-Saclay-Jun25.jpg" rel="nofollow noopener" target="_blank">محوطهٔ دانشگاه پاریس-ساکلی</a><small>عکس: Jmex · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow noopener" target="_blank">CC0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Anniversaire_40_ans_TGV.jpg" rel="nofollow noopener" target="_blank">قطارهای TGV</a><small>عکس: Mohamed SY · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:BOULANGERIE_P%C3%82TISSERIE_AU_BON_PAIN_DU_PRE.jpg" rel="nofollow noopener" target="_blank">نانوایی و قنادی فرانسوی</a><small>عکس: Dehdeh1 · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg" rel="nofollow noopener" target="_blank">کافه دو فلور پاریس</a><small>عکس: Arnaud 25 · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">مالکیت عمومی</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg" rel="nofollow noopener" target="_blank">طاق پیروزی پاریس</a><small>عکس: ZeusUpsistos · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sacr%C3%A9_Coeur_Fa%C3%A7ade_1.jpg" rel="nofollow noopener" target="_blank">کلیسای سکره‌کور پاریس</a><small>عکس: Arthur Weidmann · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf%2C_14_July_2008.jpg" rel="nofollow noopener" target="_blank">پل نو و رود سن در پاریس</a><small>عکس: Rmrfstar · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jardin_des_Tuileries_-_panoramio_-_Javier_B.jpg" rel="nofollow noopener" target="_blank">باغ تویلری پاریس</a><small>عکس: Javier B · <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow noopener" target="_blank">CC BY 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Patio%2C_poste_centrale_du_Louvre.jpg" rel="nofollow noopener" target="_blank">دفتر پست مرکزی لوور</a><small>عکس: Florent Pécassou · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Lycee_maurice_janetti.jpg" rel="nofollow noopener" target="_blank">دبیرستان موریس ژانه‌تی</a><small>عکس: Marcvjnicolas · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg" rel="nofollow noopener" target="_blank">موزهٔ لوور پاریس</a><small>عکس: Benh LIEU SONG · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tour_Montparnasse_20250513.jpg" rel="nofollow noopener" target="_blank">برج مونپارناس پاریس</a><small>عکس: Holomanga · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow noopener" target="_blank">CC0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:CPAM_du_Val-de-Marne_%C3%A0_Cr%C3%A9teil.JPG" rel="nofollow noopener" target="_blank">ساختمان بیمهٔ درمانی CPAM</a><small>عکس: Erwmat · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Gare_De_Lyon_Paris.jpg" rel="nofollow noopener" target="_blank">ایستگاه گار دو لیون پاریس</a><small>عکس: Tom Corser · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Iranian_Biometric_Passport_Cover.jpg" rel="nofollow noopener" target="_blank">جلد گذرنامهٔ ایران</a><small>عکس: Behniar · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:MariannedeTheodoreDoriot.JPG" rel="nofollow noopener" target="_blank">تندیس ماریان، نماد جمهوری فرانسه</a><small>عکس: Super sapin · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Paris_-_2017-12-01_-_Place_de_la_R%C3%A9publique_-_5517.jpg" rel="nofollow noopener" target="_blank">میدان جمهوری پاریس</a><small>عکس: Pierre-Selim Huard · <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow noopener" target="_blank">CC BY 4.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG" rel="nofollow noopener" target="_blank">پانتئون پاریس</a><small>عکس: Moonik · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a> · ویکی‌مدیا کامانز</small></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Enseignes_Puces_Saint-Ouen.jpg" rel="nofollow noopener" target="_blank">بازار دست‌دوم سن-اون</a><small>عکس: Lektz · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a> · ویکی‌مدیا کامانز</small></li>
+
       <section class="related">
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="maghalat.html">
-            <span class="kicker">فهرست</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-maghalat.webp" width="600" height="400" alt="همهٔ راهنماهای فرانسه‌نشین — عکس: Arthur Weidmann (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />فهرست</span>
             <h3>همهٔ راهنماهای فرانسه‌نشین</h3>
             <p>۱۶ راهنمای تخصصی دسته‌بندی‌شده بر اساس موضوع.</p>
             <span class="foot"><span>📚 فهرست کامل</span></span>
           </a>
           <a class="art-card" href="rahnamaye-mohajerat-france.html">
-            <span class="kicker">مهاجرت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-rahnamaye-mohajerat-france.webp" width="600" height="400" alt="راهنمای جامع مهاجرت به فرانسه — عکس: Arthur Weidmann (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مهاجرت</span>
             <h3>راهنمای جامع مهاجرت به فرانسه</h3>
             <p>مسیرها، شرایط، مدارک و ۳۰ روز اول پس از ورود.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="anva-titre-de-sejour.html">
-            <span class="kicker">اقامت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-anva-titre-de-sejour.webp" width="600" height="400" alt="انواع کارت اقامت و تفاوت آن‌ها — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
             <h3>انواع کارت اقامت و تفاوت آن‌ها</h3>
             <p>از ویزای بلندمدت تا کارت ۱۰ ساله.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="bime-darmani-france.html">
-            <span class="kicker">سلامت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-bime-darmani-france.webp" width="600" height="400" alt="بیمهٔ درمانی و کارت ویتال — عکس: Erwmat (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />سلامت</span>
             <h3>بیمهٔ درمانی و کارت ویتال</h3>
             <p>شمارهٔ تأمین اجتماعی، CPAM و بیمهٔ تکمیلی.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="paziresh-estesnaei-eqamat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-paziresh-estesnaei-eqamat-france.webp" width="600" height="400" alt="پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟</h3>
+            <p>بخشنامهٔ ۲۰۲۵، معیار ۷ سال و اختیاری بودن تصمیم.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>
@@ -317,6 +419,7 @@
           <li><a href="#standards">استانداردهای تحریریه</a></li>
           <li><a href="#limits">محدودیت‌ها</a></li>
           <li><a href="#sources">منابع رسمی</a></li>
+          <li><a href="#credits">اعتبار تصاویر</a></li>
           <li><a href="#contact">تماس</a></li>
         </ul>
       </div>

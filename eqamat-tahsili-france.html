@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>اقامت تحصیلی فرانسه | از Campus France تا ویزای دانشجویی و APS</title>
 <meta name="description" content="اقامت تحصیلی فرانسه: رویهٔ Campus France، ویزای VLS-TS étudiant، تمکن مالی، کار دانشجویی، مسکن CROUS و تبدیل اقامت پس از تحصیل." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="اقامت تحصیلی فرانسه: رویهٔ Campus France، ویزای VLS-TS étudiant، تمکن مالی، کار دانشجویی، مسکن CROUS و تبدیل اقامت پس از تحصیل." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -34,31 +33,95 @@
     {
       "@type": "Article",
       "image": "https://france-iran.ir/assets/img/path-eqamat-tahsili.jpg",
-      "headline": "اقامت تحصیلی فرانسه؛ از Campus France تا ویزای دانشجویی و APS",
+      "headline": "اقامت تحصیلی فرانسه (VLS-TS étudiant)؛ از Campus France تا APS",
       "description": "رویه پذیرش از طریق Campus France، مدارک، ویزای VLS-TS étudiant، تمکن مالی، کار دانشجویی و مسیر تبدیل اقامت پس از تحصیل.",
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/eqamat-tahsili-france.html" },
-      "about": ["اقامت تحصیلی فرانسه", "ویزای دانشجویی فرانسه", "Campus France"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/eqamat-tahsili-france.html"
+      },
+      "about": [
+        "اقامت تحصیلی فرانسه",
+        "ویزای دانشجویی فرانسه",
+        "Campus France"
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "اقامت تحصیلی فرانسه", "item": "https://france-iran.ir/eqamat-tahsili-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "اقامت تحصیلی فرانسه",
+          "item": "https://france-iran.ir/eqamat-tahsili-france.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا با اقامت تحصیلی می‌توان در فرانسه کار کرد؟", "acceptedAnswer": { "@type": "Answer", "text": "بله، اما در سقف قانونی. دانشجوی دارای اقامت تحصیلی می‌تواند در طول سال تا اندازهٔ مشخصی کار کند که در قانون تعیین شده و به‌طور رایج معادل ۶۰ درصد زمان کار تمام‌وقت است. رقم جاری و شرایط آن را باید در قانون کار و منبع رسمی بررسی کرد." } },
-        { "@type": "Question", "name": "برای ویزای تحصیلی چه مقدار تمکن مالی لازم است؟", "acceptedAnswer": { "@type": "Answer", "text": "مبلغ مرجع هر سال توسط مقامات فرانسه تعیین و اعلام می‌شود و معمولاً به‌صورت هزینهٔ ماهانهٔ زندگی بیان می‌شود. عدد دقیق سال جاری را باید در پورتال Campus France و فرآیند ویزا بررسی کنید؛ ارقام سال‌های گذشته قابل استناد نیستند." } },
-        { "@type": "Question", "name": "تفاوت پذیرش از طریق Campus France و پذیرش مستقیم چیست؟", "acceptedAnswer": { "@type": "Answer", "text": "برای متقاضیان مقیم کشورهایی که رویهٔ Études en France اجرا می‌شود، درخواست تحصیل باید از طریق سامانهٔ Campus France ثبت شود و موسسه نیز در همان سامانه پاسخ می‌دهد. در برخی موارد و مقاطع، مسیر مستقیم با موسسه وجود دارد؛ اما ویزا همچنان از مسیر رسمی خود بررسی می‌شود." } },
-        { "@type": "Question", "name": "پس از فارغ‌التحصیلی اقامت من چه می‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "برای برخی مدارک و مقاطع، امکان دریافت اقامت موقت جست‌وجوی کار یا ایجاد کسب‌وکار (APS) وجود دارد. شرایط، مدت و مقطع تحصیلی واجد شرایط هر سال بررسی می‌شود و باید در منبع رسمی تأیید شود." } }
+        {
+          "@type": "Question",
+          "name": "آیا با اقامت تحصیلی می‌توان در فرانسه کار کرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله، اما در سقف قانونی. دانشجوی دارای اقامت تحصیلی می‌تواند در طول سال تا اندازهٔ مشخصی کار کند که در قانون تعیین شده و به‌طور رایج معادل ۶۰ درصد زمان کار تمام‌وقت است. رقم جاری و شرایط آن را باید در قانون کار و منبع رسمی بررسی کرد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "برای ویزای تحصیلی چه مقدار تمکن مالی لازم است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "مبلغ مرجع هر سال توسط مقامات فرانسه تعیین و اعلام می‌شود و معمولاً به‌صورت هزینهٔ ماهانهٔ زندگی بیان می‌شود. عدد دقیق سال جاری را باید در پورتال Campus France و فرآیند ویزا بررسی کنید؛ ارقام سال‌های گذشته قابل استناد نیستند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تفاوت پذیرش از طریق Campus France و پذیرش مستقیم چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برای متقاضیان مقیم کشورهایی که رویهٔ Études en France اجرا می‌شود، درخواست تحصیل باید از طریق سامانهٔ Campus France ثبت شود و موسسه نیز در همان سامانه پاسخ می‌دهد. در برخی موارد و مقاطع، مسیر مستقیم با موسسه وجود دارد؛ اما ویزا همچنان از مسیر رسمی خود بررسی می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "پس از فارغ‌التحصیلی اقامت من چه می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برای برخی مدارک و مقاطع، امکان دریافت اقامت موقت جست‌وجوی کار یا ایجاد کسب‌وکار (APS) وجود دارد. شرایط، مدت و مقطع تحصیلی واجد شرایط هر سال بررسی می‌شود و باید در منبع رسمی تأیید شود."
+          }
+        }
       ]
     }
   ]
@@ -151,7 +214,7 @@
       <h1>اقامت تحصیلی فرانسه (VLS-TS étudiant)؛ از Campus France تا APS</h1>
 
       <figure class="hero-fig">
-        <img src="assets/img/path-eqamat-tahsili.jpg" width="1200" height="675" alt="دانشجوی بین‌المللی در محوطهٔ دانشگاهی فرانسه" loading="eager" decoding="async" />
+        <img src="assets/img/path-eqamat-tahsili.webp" width="1200" height="675" alt="دانشجوی بین‌المللی در محوطهٔ دانشگاهی فرانسه" loading="eager" decoding="async" />
         <figcaption>برای اقامت تحصیلی، پذیرش مؤسسه و اثبات تمکن مالی دو ستون اصلی پرونده‌اند. — تصویر تزئینی با واترمارک فرانسه‌نشین.</figcaption>
       </figure>
 
@@ -253,7 +316,7 @@
       </div>
       <div class="callout law">
         <b>قاعدهٔ مهم</b>
-        <p>هیچ مبلغی را از مقاله‌ها یا تجربهٔ سال‌های گذشته به‌عنوان «مبلغ رسمی امروز» نپذیرید. ارقام تمکن مالی و شهریه‌ها تغییر می‌کنند و پرونده با عدد قدیمی رد می‌شود. مبنای رسمی: <a class="inline ltr" href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> و <a class="inline ltr" href="https://www.campusfrance.org" rel="nofollow noopener" target="_blank">campusfrance.org</a>.</p>
+        <p>هیچ مبلغی را از مقاله‌ها یا تجربهٔ سال‌های گذشته به‌عنوان «مبلغ رسمی امروز» نپذیرید. ارقام تمکن مالی و شهریه‌ها تغییر می‌کنند و پرونده با عدد قدیمی رد می‌شود. مبنای رسمی: <a class="inline ltr" href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> و <a class="inline ltr" href="https://www.campusfrance.org" rel="nofollow noopener" target="_blank">campusfrance.org</a>.</p>
       </div>
 
       <h2 id="visa">ویزای دانشجویی و اعتبارسنجی اقامت پس از ورود</h2>
@@ -323,7 +386,7 @@
         <li><a href="https://www.enseignementsup-recherche.gouv.fr" rel="nofollow noopener" target="_blank">enseignementsup-recherche.gouv.fr</a><small>وزارت آموزش عالی — مقررات و شهریه‌ها</small></li>
         <li><a href="https://www.etudiant.gouv.fr" rel="nofollow noopener" target="_blank">etudiant.gouv.fr</a><small>خدمات رسمی دانشجویان، ثبت‌نام بیمه و کمک‌هزینه‌ها</small></li>
         <li><a href="https://france-visas.gouv.fr" rel="nofollow noopener" target="_blank">france-visas.gouv.fr</a><small>فهرست مدارک و هزینهٔ ویزای دانشجویی</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای رسمی اقامت دانشجویی و کار دانشجویی</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای رسمی اقامت دانشجویی و کار دانشجویی</small></li>
         <li><a href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">legifrance.gouv.fr</a><small>متن قانونی سقف کار دانشجویی و مقررات اقامت</small></li>
         <li><a href="https://www.caf.fr" rel="nofollow noopener" target="_blank">caf.fr</a><small>کمک‌هزینهٔ مسکن و شرایط آن</small></li>
         <li><a href="https://www.ameli.fr" rel="nofollow noopener" target="_blank">ameli.fr</a><small>بیمهٔ درمانی و پروندهٔ کارت ویتال</small></li>
@@ -351,29 +414,53 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="anva-titre-de-sejour.html">
-            <span class="kicker">اقامت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-anva-titre-de-sejour.webp" width="600" height="400" alt="انواع کارت اقامت فرانسه و تفاوت آن‌ها — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
             <h3>انواع کارت اقامت فرانسه و تفاوت آن‌ها</h3>
             <p>VLS-TS، کارت چندساله و کارت ۱۰ ساله چه تفاوتی دارند؟</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="titre-de-sejour-ofii.html">
-            <span class="kicker">امور اداری</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-titre-de-sejour-ofii.webp" width="600" height="400" alt="Titre de séjour و OFII؛ از اعتبارسنجی تا تمدید — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />امور اداری</span>
             <h3>Titre de séjour و OFII؛ از اعتبارسنجی تا تمدید</h3>
             <p>ترتیب کارهای اداری و اسناد اثبات سکونت.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="visa-kari-france.html">
-            <span class="kicker">کار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-visa-kari-france.webp" width="600" height="400" alt="اقامت کاری فرانسه و مجوز کار — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
             <h3>اقامت کاری فرانسه و مجوز کار</h3>
             <p>از قرارداد کاری تا تغییر وضعیت پس از تحصیل.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="vizay-daneshjooi-2026.html">
-        <span class="kicker">ویزای دانشجویی</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-vizay-daneshjooi-2026.webp" width="600" height="400" alt="ویزای دانشجویی فرانسه ۲۰۲۶ — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />ویزای دانشجویی</span>
         <h3>ویزای دانشجویی فرانسه ۲۰۲۶</h3>
         <p>هزینه‌ها، مدارک مالی و عوامل مؤثر بر شانس پذیرش.</p>
         <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
       </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="vizay-daneshjooi-vls-ts-tamdid.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vizay-daneshjooi-vls-ts-tamdid.webp" width="600" height="400" alt="ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید — عکس: Jmex (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید</h3>
+            <p>VLS-TS، اعتبارسنجی سه‌ماهه و تمدید در ANEF.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="rahnamaye-azmoon-civique-40-soal.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-rahnamaye-azmoon-civique-40-soal.webp" width="600" height="400" alt="راهنمای عملی آزمون مدنی: ۴۰ سؤال و نیاز به ۳۲ پاسخ درست — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />آزمون</span>
+            <h3>راهنمای عملی آزمون مدنی: ۴۰ سؤال و نیاز به ۳۲ پاسخ درست</h3>
+            <p>ساختار، موضوع سؤال‌ها، ثبت‌نام و برنامهٔ آماده‌سازی.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
         </div>
       </section>
 
@@ -457,6 +544,5 @@
 </footer>
 
 <script src="assets/site.js"></script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"edd0c47c6a254954a191049eb4eb9b16","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

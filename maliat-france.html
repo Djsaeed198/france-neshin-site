@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>مالیات در فرانسه | اظهارنامه و اقامت مالیاتی ۲۰۲۶</title>
 <meta name="description" content="مالیات در فرانسه برای فارسی‌زبانان: اقامت مالیاتی، اظهارنامهٔ سالانه، فرم‌های ۲۰۴۲، کسر از منبع، CSG/CRDS و مالیات خوداشتغالی." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="مالیات در فرانسه برای فارسی‌زبانان: اقامت مالیاتی، اظهارنامهٔ سالانه، فرم‌های ۲۰۴۲، کسر از منبع، CSG/CRDS و مالیات خوداشتغالی." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,25 +37,83 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/maliat-france.html" },
-      "about": ["مالیات در فرانسه", "impôt sur le revenu", "اقامت مالیاتی"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/maliat-france.html"
+      },
+      "about": [
+        "مالیات در فرانسه",
+        "impôt sur le revenu",
+        "اقامت مالیاتی"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "مالیات در فرانسه", "item": "https://france-iran.ir/maliat-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "مالیات در فرانسه",
+          "item": "https://france-iran.ir/maliat-france.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا اقامت مهاجرتی با اقامت مالیاتی یکی است؟", "acceptedAnswer": { "@type": "Answer", "text": "خیر. اقامت مهاجرتی به حق قانونی ورود و ماندن مربوط است و اقامت مالیاتی به معیارهای مرکز منافع اقتصادی، محل سکونت اصلی، محل اقامت خانواده و مدت اقامت در سال مربوط می‌شود. ممکن است فرد اقامت مهاجرتی فرانسه داشته باشد اما از نظر مالیاتی مقیم کشور دیگری شناخته شود یا برعکس." } },
-        { "@type": "Question", "name": "مالیات بر درآمد در فرانسه چگونه محاسبه می‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "به‌صورت پلهای (progressive) روی درآمد خالص مشمول مالیات محاسبه می‌شود؛ یعنی هر بخش از درآمد با نرخ همان پله محاسبه می‌شود، نه کل درآمد با یک نرخ. نرخ‌ها هر سال در قانون بودجه تعیین می‌شوند و تعداد partهای خانوار (quotient familial) بر نتیجه اثر می‌گذارد." } },
-        { "@type": "Question", "name": "چه زمانی اظهارنامهٔ مالیاتی در فرانسه تنظیم می‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "اظهارنامهٔ سالانهٔ درآمد معمولاً در فصل بهار و اوایل تابستان، برای درآمد سال قبل، به‌صورت آنلاین در impots.gouv.fr تنظیم می‌شود. مهلت دقیق هر سال و به تفکیک استان اعلام می‌شود." } }
+        {
+          "@type": "Question",
+          "name": "آیا اقامت مهاجرتی با اقامت مالیاتی یکی است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر. اقامت مهاجرتی به حق قانونی ورود و ماندن مربوط است و اقامت مالیاتی به معیارهای مرکز منافع اقتصادی، محل سکونت اصلی، محل اقامت خانواده و مدت اقامت در سال مربوط می‌شود. ممکن است فرد اقامت مهاجرتی فرانسه داشته باشد اما از نظر مالیاتی مقیم کشور دیگری شناخته شود یا برعکس."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "مالیات بر درآمد در فرانسه چگونه محاسبه می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "به‌صورت پلهای (progressive) روی درآمد خالص مشمول مالیات محاسبه می‌شود؛ یعنی هر بخش از درآمد با نرخ همان پله محاسبه می‌شود، نه کل درآمد با یک نرخ. نرخ‌ها هر سال در قانون بودجه تعیین می‌شوند و تعداد partهای خانوار (quotient familial) بر نتیجه اثر می‌گذارد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چه زمانی اظهارنامهٔ مالیاتی در فرانسه تنظیم می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اظهارنامهٔ سالانهٔ درآمد معمولاً در فصل بهار و اوایل تابستان، برای درآمد سال قبل، به‌صورت آنلاین در impots.gouv.fr تنظیم می‌شود. مهلت دقیق هر سال و به تفکیک استان اعلام می‌شود."
+          }
+        }
       ]
     }
   ]
@@ -299,7 +356,7 @@
       <ul class="sources">
         <li><a href="https://www.impots.gouv.fr" rel="nofollow noopener" target="_blank">impots.gouv.fr</a><small>ادارهٔ مالیات فرانسه: اظهارنامه، شبیه‌ساز و راهنمای رسمی</small></li>
         <li><a href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">legifrance.gouv.fr</a><small>متن قانون عمومی مالیات و مقررات مربوط</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای عمومی رویه‌های مالیاتی و مدارک</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای عمومی رویه‌های مالیاتی و مدارک</small></li>
         <li><a href="https://www.urssaf.fr" rel="nofollow noopener" target="_blank">urssaf.fr</a><small>مشارکت‌های اجتماعی، خوداشتغالی و نظام خرد</small></li>
         <li><a href="https://www.insee.fr" rel="nofollow noopener" target="_blank">insee.fr</a><small>آمار رسمی و شاخص‌های اقتصادی</small></li>
       </ul>
@@ -326,29 +383,54 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="visa-kari-france.html">
-            <span class="kicker">کار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-visa-kari-france.webp" width="600" height="400" alt="اقامت کاری فرانسه و مجوز کار — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
             <h3>اقامت کاری فرانسه و مجوز کار</h3>
             <p>از قرارداد کاری تا تغییر وضعیت اقامتی.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="hesab-banki-france.html">
-            <span class="kicker">بانک</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-hesab-banki-france.webp" width="600" height="400" alt="افتتاح حساب بانکی در فرانسه — عکس: Florent Pécassou (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />بانک</span>
             <h3>افتتاح حساب بانکی در فرانسه</h3>
             <p>مدارک، RIB و مشکلات رایج تازه‌واردان.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
           <a class="art-card" href="carte-resident-tabeeat.html">
-            <span class="kicker">اقامت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-carte-resident-tabeeat.webp" width="600" height="400" alt="اقامت ۱۰ ساله و تابعیت فرانسه — عکس: Super sapin (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
             <h3>اقامت ۱۰ ساله و تابعیت فرانسه</h3>
             <p>شرایط، مدارک و مسیر قانونی.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="zendegi-dar-france.html">
-            <span class="kicker">زندگی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-zendegi-dar-france.webp" width="600" height="400" alt="زندگی در فرانسه؛ راهنمای استقرار — عکس: Rmrfstar (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />زندگی</span>
             <h3>زندگی در فرانسه؛ راهنمای استقرار</h3>
             <p>هزینه‌ها، مسکن، بیمه و امور شهرداری.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
+          <a class="art-card" href="maliat-iranian-az-tars-ta-jarime.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-maliat-iranian-az-tars-ta-jarime.webp" width="600" height="400" alt="مالیات برای ایرانیان؛ از ترس تا جریمه — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مالیات</span>
+            <h3>مالیات برای ایرانیان؛ از ترس تا جریمه</h3>
+            <p>تقویم سالانه، اولین اظهارنامه و جریمه‌ها.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="daramed-lazem-elhaq-khanevade.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daramed-lazem-elhaq-khanevade.webp" width="600" height="400" alt="درآمد لازم برای الحاق خانواده چگونه محاسبه می‌شود؟ — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>درآمد لازم برای الحاق خانواده چگونه محاسبه می‌شود؟</h3>
+            <p>۱۰۰٪ تا ۱۲۰٪ حداقل دستمزد با ارقام ۲۰۲۶ و مثال‌ها.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tamdid-eqamat-chandsale-azmoon-civique.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamdid-eqamat-chandsale-azmoon-civique.webp" width="600" height="400" alt="تمدید کارت اقامت چندساله: آیا آزمون مدنی دوباره لازم است؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تمدید</span>
+            <h3>تمدید کارت اقامت چندساله: آیا آزمون مدنی دوباره لازم است؟</h3>
+            <p>تمدید با همان دلیل بدون آزمون؛ تغییر دلیل شرایط دیگری دارد.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+
         </div>
       </section>
 

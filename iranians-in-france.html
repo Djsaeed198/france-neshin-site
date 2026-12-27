@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>ایرانیان در فرانسه | تاریخچه، جامعه و شبکه‌های امروز</title>
 <meta name="description" content="ایرانیان در فرانسه از کجا آمدند و امروز چگونه زندگی می‌کنند؟ تاریخچهٔ حضور، شکل‌گیری انجمن‌ها، حضور حرفه‌ای، چالش‌ها و راه یافتن به جامعه." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="ایرانیان در فرانسه از کجا آمدند و امروز چگونه زندگی می‌کنند؟ تاریخچهٔ حضور، شکل‌گیری انجمن‌ها، حضور حرفه‌ای، چالش‌ها و راه یافتن به جامعه." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,25 +37,83 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/iranians-in-france.html" },
-      "about": ["ایرانیان در فرانسه", "جامعهٔ فارسی‌زبان", "انجمن‌های فرهنگی"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/iranians-in-france.html"
+      },
+      "about": [
+        "ایرانیان در فرانسه",
+        "جامعهٔ فارسی‌زبان",
+        "انجمن‌های فرهنگی"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/blog.html" },
-        { "@type": "ListItem", "position": 3, "name": "ایرانیان در فرانسه", "item": "https://france-iran.ir/iranians-in-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ایرانیان در فرانسه",
+          "item": "https://france-iran.ir/iranians-in-france.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا در فرانسه محلهٔ ایرانی مشخصی وجود دارد؟", "acceptedAnswer": { "@type": "Answer", "text": "برخلاف تصور رایج، فرانسه محلهٔ ایرانیِ تعریف‌شده‌ای مانند بعضی شهرهای دیگر ندارد. تمرکز کسب‌وکارها و مراکز فرهنگی در برخی خیابان‌ها و محله‌های پاریس و چند شهر بزرگ دیده می‌شود، اما انتخاب محل زندگی ایرانیان بیشتر تابع دانشگاه، محل کار و قیمت اجاره است تا یک محدودهٔ قومی مشخص." } },
-        { "@type": "Question", "name": "چگونه یک انجمن ایرانی واقعی را پیدا و بررسی کنم؟", "acceptedAnswer": { "@type": "Answer", "text": "انجمن‌های قانونی فرانسه بر پایهٔ قانون ۱۹۰۱ ثبت می‌شوند و اطلاعاتشان در فهرست رسمی انجمن‌ها و در بولتن رسمی انجمن‌ها (JO associatif) قابل جست‌وجوست؛ اعلامیهٔ ثبت نیز معمولاً در پرفکتور نگهداری می‌شود. پیش از اعتماد به هر گروه، شمارهٔ ثبت و نشانی رسمی را بررسی کنید و از پرداخت پول به حساب شخصی خودداری کنید." } },
-        { "@type": "Question", "name": "مدرک تحصیلی ایرانی در فرانسه به رسمیت شناخته می‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "به‌رسمیت‌شناسی به هدف شما بستگی دارد: برای ادامهٔ تحصیل، ارزیابی از طریق مراکز مربوط انجام می‌شود؛ برای مشاغل و حرفه‌های تنظیم‌شده، مرجع صلاحیت‌دار همان حرفه تصمیم می‌گیرد. هیچ مسیر واحدی وجود ندارد و باید شرایط همان حرفه یا همان دانشگاه را از منبع رسمی گرفت." } }
+        {
+          "@type": "Question",
+          "name": "آیا در فرانسه محلهٔ ایرانی مشخصی وجود دارد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برخلاف تصور رایج، فرانسه محلهٔ ایرانیِ تعریف‌شده‌ای مانند بعضی شهرهای دیگر ندارد. تمرکز کسب‌وکارها و مراکز فرهنگی در برخی خیابان‌ها و محله‌های پاریس و چند شهر بزرگ دیده می‌شود، اما انتخاب محل زندگی ایرانیان بیشتر تابع دانشگاه، محل کار و قیمت اجاره است تا یک محدودهٔ قومی مشخص."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چگونه یک انجمن ایرانی واقعی را پیدا و بررسی کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "انجمن‌های قانونی فرانسه بر پایهٔ قانون ۱۹۰۱ ثبت می‌شوند و اطلاعاتشان در فهرست رسمی انجمن‌ها و در بولتن رسمی انجمن‌ها (JO associatif) قابل جست‌وجوست؛ اعلامیهٔ ثبت نیز معمولاً در پرفکتور نگهداری می‌شود. پیش از اعتماد به هر گروه، شمارهٔ ثبت و نشانی رسمی را بررسی کنید و از پرداخت پول به حساب شخصی خودداری کنید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "مدرک تحصیلی ایرانی در فرانسه به رسمیت شناخته می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "به‌رسمیت‌شناسی به هدف شما بستگی دارد: برای ادامهٔ تحصیل، ارزیابی از طریق مراکز مربوط انجام می‌شود؛ برای مشاغل و حرفه‌های تنظیم‌شده، مرجع صلاحیت‌دار همان حرفه تصمیم می‌گیرد. هیچ مسیر واحدی وجود ندارد و باید شرایط همان حرفه یا همان دانشگاه را از منبع رسمی گرفت."
+          }
+        }
       ]
     }
   ]
@@ -258,7 +315,7 @@
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
         <li><a href="https://www.insee.fr" rel="nofollow noopener" target="_blank">insee.fr</a><small>آمار رسمی جمعیت و مهاجرت؛ تنها مرجع قابل استناد برای داده‌های عددی</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، انجمن‌ها و مدارک</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویه‌های اداری، انجمن‌ها و مدارک</small></li>
         <li><a href="https://www.journal-officiel.gouv.fr" rel="nofollow noopener" target="_blank">journal-officiel.gouv.fr</a><small>بولتن رسمی، از جمله اعلامیهٔ انجمن‌ها</small></li>
         <li><a href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">legifrance.gouv.fr</a><small>قانون قرارداد انجمن (قانون ۱۹۰۱) و متون مرتبط</small></li>
         <li><a href="https://www.ofii.fr" rel="nofollow noopener" target="_blank">ofii.fr</a><small>ادغام، آموزش زبان و رویه‌های مربوط به اتباع خارجی</small></li>
@@ -286,28 +343,46 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="iranian-business-france.html">
-            <span class="kicker">کسب‌وکار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-iranian-business-france.webp" width="600" height="400" alt="کسب‌وکار ایرانی در فرانسه — عکس: Lektz (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کسب‌وکار</span>
             <h3>کسب‌وکار ایرانی در فرانسه</h3>
             <p>از رستوران و واردات تا استارتاپ؛ قالب حقوقی و مسیر ثبت.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-integration-cir.html">
-            <span class="kicker">ادغام</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-integration-cir.webp" width="600" height="400" alt="ادغام در فرانسه و قرارداد CIR — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />ادغام</span>
             <h3>ادغام در فرانسه و قرارداد CIR</h3>
             <p>آموزش زبان، آزمون‌ها و آنچه از تازه‌واردها انتظار می‌رود.</p>
             <span class="foot"><span>⏱️ ۸ دقیقه</span></span>
           </a>
           <a class="art-card" href="khadamat-konsoli-iran-dar-france.html">
-        <span class="kicker">خدمات کنسولی</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-khadamat-konsoli-iran-dar-france.webp" width="600" height="400" alt="خدمات کنسولی ایران در فرانسه — عکس: Polymagou (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خدمات کنسولی</span>
         <h3>خدمات کنسولی ایران در فرانسه</h3>
         <p>گذرنامه، وکالت‌نامه و تصدیق اسناد بدون سفر بی‌نتیجه.</p>
         <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
       </a>
           <a class="art-card" href="shahr-paris.html">
-            <span class="kicker">شهرها</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-shahr-paris.webp" width="600" height="400" alt="زندگی در پاریس — عکس: Yann Caradec from Paris, France (CC BY-SA 2.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />شهرها</span>
             <h3>زندگی در پاریس</h3>
             <p>هزینه، اجاره، کار و دانشگاه در بزرگ‌ترین شهر فرانسه.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="elhaq-khanevade-france-sharayet.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-elhaq-khanevade-france-sharayet.webp" width="600" height="400" alt="الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب — عکس: Kirua (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>الحاق خانواده به فرانسه: شرط درآمد و مسکن مناسب</h3>
+            <p>اقامت ۱۸ ماه، درآمد کافی، متراژ مسکن و مراحل OFII.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tabeeat-france-2026-zaban-b2-azmoon-civique.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tabeeat-france-2026-zaban-b2-azmoon-civique.webp" width="600" height="400" alt="تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی — عکس: Super sapin (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تابعیت</span>
+            <h3>تابعیت فرانسه در ۲۰۲۶: الزام سطح B2 و آزمون مدنی</h3>
+            <p>شرایط، مدارک، هزینهٔ ۲۵۵ یورو و زمان‌بندی تصمیم.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>
@@ -391,6 +466,5 @@
 </footer>
 
 <script src="assets/site.js"></script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"edd0c47c6a254954a191049eb4eb9b16","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

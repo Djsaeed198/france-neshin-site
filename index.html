@@ -3,34 +3,36 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<meta name="theme-color" content="#0a2146" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>فرانسه‌نشین | همیار فارسی‌زبانان مقیم فرانسه</title>
 <meta name="description" content="فرانسه‌نشین؛ پورتال فارسی اطلاعات و ابزارهای زندگی در فرانسه — از اقامت (titre de séjour) و بیمه تا مالیات، مسکن و هزینهٔ زندگی." />
 <meta property="og:title" content="فرانسه‌نشین | همیار فارسی‌زبانان مقیم فرانسه" />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="website" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <style>
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:100 900;font-display:optional;src:url('assets/fonts/vazirmatn-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:100 900;font-display:optional;src:url('assets/fonts/vazirmatn-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:100 900;font-display:optional;src:url('assets/fonts/vazirmatn-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
   :root{
-    --bg:#071a22;
-    --bg-2:#0b2933;
-    --bg-3:#081e26;
-    --panel:#0e3542;
-    --panel-2:#102f3b;
-    --line:#17505f;
-    --line-soft:rgba(23,80,95,.55);
-    --ink:#eaf6f9;
-    --ink-dim:#a9c6cf;
-    --ink-mute:#7f9fa9;
-    --gold:#f5a623;
-    --gold-2:#ffc45c;
+    --bg:#05162f;
+    --bg-2:#0a2146;
+    --bg-3:#071b3a;
+    --panel:#10305f;
+    --panel-2:#0e2a55;
+    --line:#1f4f99;
+    --line-soft:rgba(31,79,153,.55);
+    --ink:#f1f5fb;
+    --ink-dim:#b9c9e2;
+    --ink-mute:#8ea4c2;
+    --gold:#ffffff;
+    --gold-2:#a9c8ff;
     --blue:#2f81d8;
     --blue-deep:#123a63;
-    --red:#e2503f;
+    --red:#ef4135;
     --green:#34c38f;
     --radius:18px;
     --shadow:0 18px 45px -22px rgba(0,0,0,.85);
@@ -43,7 +45,7 @@
     font-family:var(--font);
     background:
       radial-gradient(1100px 620px at 85% -10%, rgba(47,129,216,.20), transparent 60%),
-      radial-gradient(900px 520px at 10% 0%, rgba(245,166,35,.10), transparent 62%),
+      radial-gradient(900px 520px at 10% 0%, rgba(96,150,230,.10), transparent 62%),
       var(--bg);
     color:var(--ink);
     line-height:1.9;
@@ -55,12 +57,12 @@
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* ---------- accessibility: skip link, focus ring, reduced motion ---------- */
-.skip-link{position:absolute;inset-inline-start:14px;top:-64px;z-index:300;background:var(--gold);color:#08131a;
+.skip-link{position:absolute;inset-inline-start:14px;top:-64px;z-index:300;background:var(--gold);color:#05122b;
   padding:10px 18px;border-radius:0 0 12px 12px;font-weight:800;font-size:13px;
   box-shadow:0 10px 24px -12px #000;transition:top .18s ease}
-.skip-link:focus{top:0;color:#08131a}
+.skip-link:focus{top:0;color:#05122b}
 :where(a,button,summary,input,select,textarea,[tabindex]):focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
-::selection{background:rgba(245,166,35,.32);color:#fff}
+::selection{background:rgba(96,150,230,.32);color:#fff}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
@@ -68,7 +70,7 @@
 
   /* ---------- top news strip ---------- */
   .newsbar{
-    background:linear-gradient(90deg,#0a2530,#0f3a48 45%,#0a2530);
+    background:linear-gradient(90deg,#081d40,#0f3a48 45%,#081d40);
     border-bottom:1px solid var(--line-soft);
     font-size:12.5px;
     color:var(--ink-dim);
@@ -76,8 +78,8 @@
   }
   .newsbar .inner{display:flex;align-items:center;gap:14px;padding:9px 0}
   .newsbar .tag{
-    flex:0 0 auto;background:rgba(245,166,35,.14);color:var(--gold-2);
-    border:1px solid rgba(245,166,35,.35);border-radius:999px;
+    flex:0 0 auto;position:relative;z-index:2;background:#10305f;color:var(--gold-2);
+    border:1px solid rgba(96,150,230,.35);border-radius:999px;
     padding:2px 10px;font-weight:700;font-size:11.5px;white-space:nowrap;
   }
   .ticker{display:flex;gap:34px;white-space:nowrap;animation:slide 38s linear infinite}
@@ -89,7 +91,7 @@
   header.site{
     position:sticky;top:0;z-index:60;
     backdrop-filter:blur(14px);
-    background:rgba(8,30,38,.88);
+    background:rgba(7,27,58,.88);
     border-bottom:1px solid var(--line-soft);
   }
   .bar{display:flex;align-items:center;gap:18px;padding:12px 0}
@@ -106,7 +108,7 @@
     opacity:.85;
   }
   .logo span{position:relative;z-index:2;font-size:22px}
-  .brand h1{font-size:19px;margin:0;font-weight:800;letter-spacing:-.2px}
+  .brand .bname{font-size:19px;margin:0;font-weight:800;letter-spacing:-.2px}
   .brand small{display:block;color:var(--ink-mute);font-size:11.5px;font-weight:500;margin-top:-3px}
   nav.main{display:flex;gap:4px;overflow:auto;scrollbar-width:none;flex:1}
   nav.main::-webkit-scrollbar{display:none}
@@ -121,7 +123,7 @@
     padding:10px 16px;font-family:var(--font);font-size:13.5px;font-weight:700;
     border:1px solid transparent;cursor:pointer;transition:.18s;
   }
-  .btn-gold{background:linear-gradient(160deg,var(--gold-2),var(--gold));color:#22160a;box-shadow:0 10px 24px -14px #f5a623}
+  .btn-gold{background:linear-gradient(160deg,var(--gold-2),var(--gold));color:#22160a;box-shadow:0 10px 24px -14px #ffffff}
   .btn-gold:hover{filter:brightness(1.06)}
   .btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--ink)}
   .btn-ghost:hover{background:rgba(255,255,255,.09)}
@@ -136,8 +138,8 @@
     color:#bcd9f7;padding:5px 13px;border-radius:999px;margin-bottom:16px;
   }
   .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(52,195,143,.16)}
-  .hero h2{font-size:clamp(26px,3.6vw,42px);line-height:1.45;margin:0 0 14px;font-weight:800;letter-spacing:-.6px}
-  .hero h2 em{font-style:normal;color:var(--gold-2)}
+  .hero h1{font-size:clamp(26px,3.6vw,42px);line-height:1.45;margin:0 0 14px;font-weight:800;letter-spacing:-.6px}
+  .hero h1 em{font-style:normal;color:var(--gold-2)}
   .hero p.lead{color:var(--ink-dim);font-size:15.5px;max-width:60ch;margin:0 0 24px}
   .hero-cta{display:flex;flex-wrap:wrap;gap:10px}
   .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
@@ -145,10 +147,10 @@
     font-size:12.5px;color:var(--ink-dim);background:rgba(255,255,255,.035);
     border:1px solid var(--line-soft);border-radius:999px;padding:6px 13px;transition:.18s;
   }
-  .chip:hover{color:#fff;border-color:var(--gold);background:rgba(245,166,35,.10)}
+  .chip:hover{color:#fff;border-color:var(--gold);background:rgba(96,150,230,.10)}
 
   .hero-card{
-    background:linear-gradient(165deg,rgba(18,58,99,.72),rgba(11,41,51,.94));
+    background:linear-gradient(165deg,rgba(16,52,104,.72),rgba(10,33,70,.94));
     border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow);
   }
   .hero-card h3{margin:0 0 4px;font-size:16px}
@@ -157,7 +159,7 @@
   .step:first-of-type{border-top:0}
   .step .n{
     flex:0 0 26px;height:26px;border-radius:9px;display:grid;place-items:center;
-    background:rgba(245,166,35,.16);color:var(--gold-2);font-weight:800;font-size:12.5px;
+    background:rgba(96,150,230,.16);color:var(--gold-2);font-weight:800;font-size:12.5px;
   }
   .step b{display:block;font-size:13.5px;font-weight:700}
   .step span{color:var(--ink-mute);font-size:12px}
@@ -181,10 +183,10 @@
   }
   .card::before{
     content:"";position:absolute;inset:0 0 auto;height:2px;
-    background:linear-gradient(90deg,transparent,rgba(245,166,35,.55),transparent);
+    background:linear-gradient(90deg,transparent,rgba(96,150,230,.55),transparent);
     opacity:0;transition:.25s;
   }
-  .card:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.45);box-shadow:var(--shadow)}
+  .card:hover{transform:translateY(-3px);border-color:rgba(96,150,230,.45);box-shadow:var(--shadow)}
   .card:hover::before{opacity:1}
   .card .ico{font-size:22px;display:block;margin-bottom:9px}
   .card h3{margin:0 0 6px;font-size:15px;font-weight:700}
@@ -192,7 +194,7 @@
 
   .statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
   .stat{
-    background:rgba(14,53,66,.7);border:1px solid var(--line-soft);border-radius:16px;
+    background:rgba(16,48,95,.7);border:1px solid var(--line-soft);border-radius:16px;
     padding:16px;text-align:center;
   }
   .stat b{display:block;font-size:23px;color:var(--gold-2);font-weight:800;letter-spacing:-.5px}
@@ -200,7 +202,7 @@
 
   /* ---------- tools / calculator ---------- */
   .tool{
-    background:linear-gradient(170deg,rgba(18,58,99,.55),rgba(11,41,51,.9));
+    background:linear-gradient(170deg,rgba(16,52,104,.55),rgba(10,33,70,.9));
     border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow);
   }
   .tool h3{margin:0 0 4px;font-size:18px}
@@ -209,7 +211,7 @@
   .field label{display:block;font-size:12.5px;color:var(--ink-dim);margin-bottom:6px;font-weight:600}
   select,input[type=range]{
     width:100%;font-family:var(--font);font-size:13.5px;
-    background:#0a2430;color:var(--ink);border:1px solid var(--line);
+    background:#0a1f45;color:var(--ink);border:1px solid var(--line);
     border-radius:11px;padding:10px 12px;outline:none;
   }
   select:focus{border-color:var(--gold)}
@@ -262,7 +264,7 @@
 
   /* ---------- footer ---------- */
   footer.site{
-    margin-top:30px;background:linear-gradient(180deg,rgba(11,41,51,.9),#061820);
+    margin-top:30px;background:linear-gradient(180deg,rgba(10,33,70,.9),#061820);
     border-top:1px solid var(--line-soft);padding:42px 0 24px;
   }
   .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
@@ -313,17 +315,17 @@
   .navitem>summary::-webkit-details-marker{display:none}
   .navitem>summary::after{content:"▾";font-size:12px;opacity:.55;line-height:1;margin-inline-start:1px}
   .navitem>summary:hover,.navitem[open]>summary{background:rgba(47,129,216,.16);color:#fff}
-  .navitem .sub{position:absolute;top:calc(100% + 10px);inset-inline-end:0;min-width:255px;background:#0a2430;
+  .navitem .sub{position:absolute;top:calc(100% + 10px);inset-inline-end:0;min-width:255px;background:#0a1f45;
     border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:var(--shadow);z-index:90;display:grid;gap:2px}
   .navitem .sub a{display:block;padding:8px 11px;border-radius:9px;font-size:12.7px;color:var(--ink-dim)}
-  .navitem .sub a:hover{background:rgba(245,166,35,.12);color:#fff}
+  .navitem .sub a:hover{background:rgba(96,150,230,.12);color:#fff}
 
   /* ---------- image cards + hero band ---------- */
   .card-thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:12px;
     margin:0 0 12px;border:1px solid var(--line-soft)}
   .hero-band{display:block;position:relative;margin:10px 0 0;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
   .hero-band img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
-  .hero-band span{position:absolute;inset-inline-start:18px;bottom:16px;background:rgba(6,24,32,.84);
+  .hero-band span{position:absolute;inset-inline-start:18px;bottom:16px;background:rgba(6,23,48,.84);
     border:1px solid var(--line);color:#fff;padding:9px 14px;border-radius:12px;font-size:13px;font-weight:700}
   img{max-width:100%;height:auto}
 
@@ -343,11 +345,14 @@
   }
   @media (max-width:480px){
     .brand small{display:none}
-    .brand h1{font-size:17px}
+    .brand .bname{font-size:17px}
   }
+
+/* French flag tricolor bar */
+body::before{content:"";display:block;height:4px;background:linear-gradient(to right,#0055A4 0 33.334%,#fff 33.334% 66.667%,#EF4135 66.667% 100%)}
 </style>
-<link rel="canonical" href="https://france-iran.ir/index.html" />
-<meta property="og:url" content="https://france-iran.ir/index.html" />
+<link rel="canonical" href="https://france-iran.ir/" />
+<meta property="og:url" content="https://france-iran.ir/" />
 <meta property="og:site_name" content="فرانسه‌نشین" />
 <meta property="og:image" content="https://france-iran.ir/assets/img/img-eqamat.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -367,7 +372,7 @@
       "name": "فرانسه‌نشین (France-Neshin)",
       "alternateName": "France-Neshin",
       "url": "https://france-iran.ir",
-      "logo": { "@type": "ImageObject", "url": "https://france-iran.ir/assets/logo-512.png", "width": 512, "height": 512 },
+      "logo": { "@type": "ImageObject", "url": "https://france-iran.ir/assets/logo-512.webp", "width": 512, "height": 512 },
       "email": "info@france-iran.ir",
       "telephone": "+982191693955",
       "contactPoint": [
@@ -421,7 +426,7 @@
     <a class="brand" href="#main">
       <div class="logo logo-img"><img src="assets/logo.webp" width="46" height="46" alt="فرانسه‌نشین — France-Neshin"  loading="eager" decoding="async"/></div>
       <div>
-        <h1>فرانسه‌نشین</h1>
+        <span class="bname">فرانسه‌نشین</span>
         <small>همیار فارسی‌زبانان مقیم فرانسه</small>
       </div>
     </a>
@@ -482,7 +487,7 @@
     <div class="wrap hero-grid">
       <div>
         <span class="pill"><span class="dot"></span> مجموعاً مستقل و رایگان — برای ایرانیان مقیم فرانسه</span>
-        <h2>فرانسه‌نشین: راهنمای جامع <em>زندگی، اقامت و امور اداری</em> در فرانسه</h2>
+        <h1>فرانسه‌نشین: راهنمای جامع <em>زندگی، اقامت و امور اداری</em> در فرانسه</h1>
         <p class="lead">
           از نخستین قدم پس از ورود — ثبت‌نام در OFII و دریافت کارت ویتال — تا تمدید اقامت در پرفکتور،
           کمک‌هزینهٔ مسکن CAF، اظهارنامهٔ مالیاتی و زندگی روزمره در پاریس، لیون، مارسی و تولوز.
@@ -517,7 +522,7 @@
 
   <div class="wrap">
     <a class="hero-band" href="avvalin-30-rooz-france.html" aria-label="راهنمای کامل ۳۰ روز اول در فرانسه">
-      <img src="assets/img/hero-france.jpg" width="1200" height="675" alt="بام‌های پاریس در نور عصر — فرانسه‌نشین" loading="lazy"  decoding="async"/>
+      <img src="assets/img/hero-france.webp" width="1200" height="675" alt="بام‌های پاریس و برج ایفل — فرانسه‌نشین — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="eager" fetchpriority="high" decoding="async"/>
       <span>🧭 راهنمای کامل ۳۰ روز اول در فرانسه ←</span>
     </a>
   </div>
@@ -616,14 +621,14 @@
         <a class="more" href="#official">همهٔ درگاه‌ها ←</a>
       </div>
       <div class="grid g4">
-        <a class="card" href="eqamat.html"><img class="card-thumb" src="assets/img/img-eqamat.jpg" width="1200" height="675" alt="اقامت و پرفکتور در فرانسه — پرونده و مدارک" loading="lazy"  decoding="async"/><h3>🪪 اقامت و پرفکتور</h3><p>titre de séjour، تمدید، ANEF و تغییر وضعیت</p></a>
-        <a class="card" href="bime-darmani-france.html"><img class="card-thumb" src="assets/img/img-salamat.jpg" width="1200" height="675" alt="سلامت و بیمه در فرانسه — داروخانه و کارت ویتال" loading="lazy"  decoding="async"/><h3>🩺 سلامت و بیمه</h3><p>کارت ویتال، CPAM، پزشک خانواده و داروخانه</p></a>
-        <a class="card" href="ejare-maskan-france.html"><img class="card-thumb" src="assets/img/img-maskan.jpg" width="1200" height="675" alt="مسکن و اجاره در فرانسه — ساختمان پاریسی" loading="lazy"  decoding="async"/><h3>🏠 مسکن و اجاره</h3><p>bail، ضمانت، CAF و کمک‌هزینهٔ APL</p></a>
-        <a class="card" href="kar.html"><img class="card-thumb" src="assets/img/img-kar.jpg" width="1200" height="675" alt="کار و قرارداد در فرانسه" loading="lazy"  decoding="async"/><h3>💼 کار و مالیات</h3><p>CDI/CDD، France Travail، اظهارنامه و حقوق خالص</p></a>
-        <a class="card" href="tahsil.html"><img class="card-thumb" src="assets/img/img-tahsil.jpg" width="1200" height="675" alt="تحصیل و زبان در فرانسه — کلاس دانشگاه" loading="lazy"  decoding="async"/><h3>🎓 تحصیل و زبان</h3><p>Campus France، DELF/DALF و دوره‌های زبان</p></a>
-        <a class="card" href="khanevade-va-koodakan.html"><img class="card-thumb" src="assets/img/img-khanevade.jpg" width="1200" height="675" alt="خانواده و کودکان در فرانسه" loading="lazy"  decoding="async"/><h3>👨‍👩‍👧 خانواده و کودکان</h3><p>مدرسه، مهدکودک، allocations familiales</p></a>
-        <a class="card" href="zendegi-roozmare-france.html"><img class="card-thumb" src="assets/img/img-roozmare.jpg" width="1200" height="675" alt="حمل‌ونقل و زندگی روزمره در فرانسه" loading="lazy"  decoding="async"/><h3>🚇 حمل‌ونقل و روزمره</h3><p>Navigo، RATP/SNCF، La Poste و خرید</p></a>
-        <a class="card" href="ezterari-france.html"><img class="card-thumb" src="assets/img/img-ezterari.jpg" width="1200" height="675" alt="شماره‌های اضطراری و ایمنی در فرانسه" loading="lazy"  decoding="async"/><h3>🚨 اضطراری</h3><p>۱۵، ۱۷، ۱۸، ۱۱۲ و شماره‌های مفید</p></a>
+        <a class="card" href="eqamat.html"><img class="card-thumb" src="assets/img/img-eqamat.webp" width="1200" height="675" alt="ساختمان پرفکتوری پلیس پاریس — پروندهٔ اقامت و مدارک — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>🪪 اقامت و پرفکتور</h3><p>titre de séjour، تمدید، ANEF و تغییر وضعیت</p></a>
+        <a class="card" href="bime-darmani-france.html"><img class="card-thumb" src="assets/img/img-salamat.webp" width="1200" height="675" alt="سلامت و بیمه در فرانسه — داروخانه و کارت ویتال — عکس: NordhornerII (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>🩺 سلامت و بیمه</h3><p>کارت ویتال، CPAM، پزشک خانواده و داروخانه</p></a>
+        <a class="card" href="ejare-maskan-france.html"><img class="card-thumb" src="assets/img/img-maskan.webp" width="1200" height="675" alt="مسکن و اجاره در فرانسه — ساختمان پاریسی — عکس: Thierry Bézecourt (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>🏠 مسکن و اجاره</h3><p>bail، ضمانت، CAF و کمک‌هزینهٔ APL</p></a>
+        <a class="card" href="kar.html"><img class="card-thumb" src="assets/img/img-kar.webp" width="1200" height="675" alt="کار و قرارداد در فرانسه — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>💼 کار و مالیات</h3><p>CDI/CDD، France Travail، اظهارنامه و حقوق خالص</p></a>
+        <a class="card" href="tahsil.html"><img class="card-thumb" src="assets/img/img-tahsil.webp" width="1200" height="675" alt="میدان سوربن در پاریس — تحصیل و زبان در فرانسه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>🎓 تحصیل و زبان</h3><p>Campus France، DELF/DALF و دوره‌های زبان</p></a>
+        <a class="card" href="khanevade-va-koodakan.html"><img class="card-thumb" src="assets/img/img-khanevade.webp" width="1200" height="675" alt="خانواده و کودکان در فرانسه — عکس: Kirua (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>👨‍👩‍👧 خانواده و کودکان</h3><p>مدرسه، مهدکودک، allocations familiales</p></a>
+        <a class="card" href="zendegi-roozmare-france.html"><img class="card-thumb" src="assets/img/img-roozmare.webp" width="1200" height="675" alt="حمل‌ونقل و زندگی روزمره در فرانسه — عکس: Finvd (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>🚇 حمل‌ونقل و روزمره</h3><p>Navigo، RATP/SNCF، La Poste و خرید</p></a>
+        <a class="card" href="ezterari-france.html"><img class="card-thumb" src="assets/img/img-ezterari.webp" width="1200" height="675" alt="شماره‌های اضطراری و ایمنی در فرانسه — عکس: Marine nationale (Licence Ouverte)، ویکی‌مدیا کامانز" loading="lazy"  decoding="async"/><h3>🚨 اضطراری</h3><p>۱۵، ۱۷، ۱۸، ۱۱۲ و شماره‌های مفید</p></a>
       </div>
     </div>
   </section>
@@ -901,7 +906,7 @@
       <div class="sec-head">
         <div>
           <h2>🔥 خواندنی‌های پرارزش</h2>
-          <p>هشت راهنمای کلیدی برای ویزا، اقامت، زبان و کار — از میان راهنماهای تازه</p>
+          <p>راهنماهای کلیدی برای ویزا، اقامت، زبان، مسکن و مالیات — از میان راهنماهای تازه</p>
         </div>
         <a class="more" href="maghalat.html">همهٔ راهنماها ←</a>
       </div>
@@ -954,6 +959,61 @@
           <p>گذرنامه، وکالت‌نامه و تصدیق اسناد بدون سفر بی‌نتیجه.</p>
           <span class="meta">امور کنسولی · ۹ دقیقه</span>
         </a>
+        <a class="card" href="15-chiz-ghabl-az-amadan.html">
+          <span class="ico">🧳</span>
+          <h3>۱۵ چیز که قبل از آمدن به فرانسه باید بدانید</h3>
+          <p>چک‌لیست خرید، فروش و تصمیم‌های مهم پیش از سفر.</p>
+          <span class="meta">استقرار · ۱۰ دقیقه</span>
+        </a>
+        <a class="card" href="bime-darmani-chera-zarar.html">
+          <span class="ico">🩺</span>
+          <h3>بیمه درمانی؛ چرا بعضی‌ها ضرر می‌کنند؟</h3>
+          <p>شکاف‌های پوشش، تأخیر پرونده و اشتباه‌های پرهزینه.</p>
+          <span class="meta">سلامت · ۹ دقیقه</span>
+        </a>
+        <a class="card" href="maliat-iranian-az-tars-ta-jarime.html">
+          <span class="ico">🧾</span>
+          <h3>مالیات برای ایرانیان؛ از ترس تا جریمه</h3>
+          <p>تقویم سالانه، اولین اظهارنامه و جریمه‌ها.</p>
+          <span class="meta">مالیات · ۱۰ دقیقه</span>
+        </a>
+        <a class="card" href="ejare-bedoon-zamen.html">
+          <span class="ico">🔐</span>
+          <h3>اجارهٔ خانه بدون ضامن فرانسوی</h3>
+          <p>گزینه‌های واقعی مثل Visale و ضمانت بانکی.</p>
+          <span class="meta">مسکن · ۱۰ دقیقه</span>
+        </a>
+        <a class="card" href="vizay-bazdidkonande-baraye-ki.html">
+          <span class="ico">🛂</span>
+          <h3>ویزای بازدیدکننده برای چه کسی است؟</h3>
+          <p>تمکن مالی، بیمه و ممنوعیت کار.</p>
+          <span class="meta">ویزا · ۹ دقیقه</span>
+        </a>
+        <a class="card" href="zendegi-bedoon-zaban-faransavi.html">
+          <span class="ico">🗣️</span>
+          <h3>زندگی در فرانسه بدون زبان</h3>
+          <p>سطح لازم در اداره، پزشک، کار و جامعه.</p>
+          <span class="meta">زبان · ۱۰ دقیقه</span>
+        </a>
+        <a class="card" href="azmoon-civique-2026-karte-eqamat.html">
+          <span class="ico">📜</span>
+          <h3>آزمون مدنی ۲۰۲۶ اقامت فرانسه</h3>
+          <p>شرط تازه برای اولین کارت اقامت چندساله و کارت اقامت دائم؛ ۴۰ سؤال و ۳۲ پاسخ درست.</p>
+          <span class="meta">اقامت · ۱۰ دقیقه</span>
+        </a>
+        <a class="card" href="tabeeat-france-2026-zaban-b2-azmoon-civique.html">
+          <span class="ico">🇫🇷</span>
+          <h3>تابعیت فرانسه در ۲۰۲۶: B2 و آزمون مدنی</h3>
+          <p>شرایط جدید تابعیت، هزینهٔ ۲۵۵ یورو و زمان‌بندی تصمیم‌گیری.</p>
+          <span class="meta">تابعیت · ۱۰ دقیقه</span>
+        </a>
+        <a class="card" href="elhaq-khanevade-france-sharayet.html">
+          <span class="ico">👨‍👩‍👧</span>
+          <h3>الحاق خانواده به فرانسه</h3>
+          <p>شرط درآمد، متراژ مسکن و مراحل OFII تا ویزا.</p>
+          <span class="meta">خانواده · ۱۰ دقیقه</span>
+        </a>
+
       </div>
     </div>
   </section>
@@ -1080,6 +1140,5 @@
   ['city','style','people'].forEach(id => $(id).addEventListener('input', calc));
   calc();
 </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"edd0c47c6a254954a191049eb4eb9b16","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

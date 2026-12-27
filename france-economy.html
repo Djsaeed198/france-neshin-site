@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>اقتصاد فرانسه | ساختار، بخش‌های اصلی و چشم‌انداز</title>
 <meta name="description" content="اقتصاد فرانسه چگونه کار می‌کند؟ بخش‌های اصلی، نقش دولت، صنعت و گردشگری، شاخص‌های کلان و معنای این اقتصاد برای تازه‌واردان." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="اقتصاد فرانسه چگونه کار می‌کند؟ بخش‌های اصلی، نقش دولت، صنعت و گردشگری، شاخص‌های کلان و معنای این اقتصاد برای تازه‌واردان." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,25 +37,83 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/france-economy.html" },
-      "about": ["اقتصاد فرانسه", "بازار کار فرانسه", "INSEE"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/france-economy.html"
+      },
+      "about": [
+        "اقتصاد فرانسه",
+        "بازار کار فرانسه",
+        "INSEE"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/blog.html" },
-        { "@type": "ListItem", "position": 3, "name": "اقتصاد فرانسه", "item": "https://france-iran.ir/france-economy.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "اقتصاد فرانسه",
+          "item": "https://france-iran.ir/france-economy.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "بزرگ‌ترین بخش اقتصاد فرانسه کدام است؟", "acceptedAnswer": { "@type": "Answer", "text": "بخش خدمات بزرگ‌ترین سهم را دارد: تجارت، حمل‌ونقل، خدمات مالی و بیمه، سلامت، آموزش، گردشگری و خدمات به کسب‌وکارها. صنعت و کشاورزی سهم کوچک‌تری از اشتغال دارند اما در صادرات و زنجیرهٔ تأمین جایگاه مهمی دارند." } },
-        { "@type": "Question", "name": "چرا هیچ عدد ثابتی برای رشد یا بیکاری در این مقاله نیست؟", "acceptedAnswer": { "@type": "Answer", "text": "چون این شاخص‌ها هر سه ماه بازنگری می‌شوند و نقل عدد یک فصل به‌عنوان واقعیت جاری گمراه‌کننده است. مرجع رسمی این آمارها INSEE است و نرخ بیکاری نیز در پورتال وزارت کار منتشر می‌شود؛ عدد روز را باید همان‌جا دید." } },
-        { "@type": "Question", "name": "اقتصاد فرانسه بیشتر دولتی است یا خصوصی؟", "acceptedAnswer": { "@type": "Answer", "text": "اقتصادی مختلط است: بخش خصوصی ستون اشتغال است، اما دولت از طریق مالیات و مشارکت‌های اجتماعی، خدمات عمومی، بیمهٔ درمانی، آموزش و بازنشستگی نقش بزرگی در توزیع درآمد دارد و در برخی بخش‌های راهبردی هم حضور یا تنظیم‌گری دارد." } }
+        {
+          "@type": "Question",
+          "name": "بزرگ‌ترین بخش اقتصاد فرانسه کدام است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بخش خدمات بزرگ‌ترین سهم را دارد: تجارت، حمل‌ونقل، خدمات مالی و بیمه، سلامت، آموزش، گردشگری و خدمات به کسب‌وکارها. صنعت و کشاورزی سهم کوچک‌تری از اشتغال دارند اما در صادرات و زنجیرهٔ تأمین جایگاه مهمی دارند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چرا هیچ عدد ثابتی برای رشد یا بیکاری در این مقاله نیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "چون این شاخص‌ها هر سه ماه بازنگری می‌شوند و نقل عدد یک فصل به‌عنوان واقعیت جاری گمراه‌کننده است. مرجع رسمی این آمارها INSEE است و نرخ بیکاری نیز در پورتال وزارت کار منتشر می‌شود؛ عدد روز را باید همان‌جا دید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اقتصاد فرانسه بیشتر دولتی است یا خصوصی؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اقتصادی مختلط است: بخش خصوصی ستون اشتغال است، اما دولت از طریق مالیات و مشارکت‌های اجتماعی، خدمات عمومی، بیمهٔ درمانی، آموزش و بازنشستگی نقش بزرگی در توزیع درآمد دارد و در برخی بخش‌های راهبردی هم حضور یا تنظیم‌گری دارد."
+          }
+        }
       ]
     }
   ]
@@ -215,7 +272,7 @@
       </ul>
       <div class="callout law">
         <b>دو نکتهٔ حقوقی که به اقتصاد گره خورده‌اند</b>
-        <p>چهارچوب ۳۵ ساعت کار هفتگی و سازوکار حداقل دستمزد (SMIC) بخشی از قانون کار است، نه توصیهٔ بازار. شرایط دقیق و مبالغ جاری را در <a class="inline ltr" href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> و <a class="inline ltr" href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">Légifrance</a> ببینید.</p>
+        <p>چهارچوب ۳۵ ساعت کار هفتگی و سازوکار حداقل دستمزد (SMIC) بخشی از قانون کار است، نه توصیهٔ بازار. شرایط دقیق و مبالغ جاری را در <a class="inline ltr" href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> و <a class="inline ltr" href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">Légifrance</a> ببینید.</p>
       </div>
 
       <h2 id="indicators">شاخص‌های کلان و روش درست خواندنشان</h2>
@@ -284,7 +341,7 @@
         <li><a href="https://www.banque-france.fr" rel="nofollow noopener" target="_blank">banque-france.fr</a><small>بانک مرکزی فرانسه: تحلیل اقتصادی و مالی</small></li>
         <li><a href="https://www.economie.gouv.fr" rel="nofollow noopener" target="_blank">economie.gouv.fr</a><small>وزارت اقتصاد و دارایی</small></li>
         <li><a href="https://www.travail-emploi.gouv.fr" rel="nofollow noopener" target="_blank">travail-emploi.gouv.fr</a><small>وزارت کار: بازار کار و سیاست اشتغال</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>حداقل دستمزد، قرارداد کار و حقوق پایه</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>حداقل دستمزد، قرارداد کار و حقوق پایه</small></li>
       </ul>
 
       <div class="ctabox">
@@ -309,28 +366,52 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="france-job-market.html">
-            <span class="kicker">اقتصاد</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-job-market.webp" width="600" height="400" alt="بازار کار فرانسه؛ مشاغل پرتقاضا و حقوق — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقتصاد</span>
             <h3>بازار کار فرانسه؛ مشاغل پرتقاضا و حقوق</h3>
             <p>کدام بخش‌ها نیرو می‌گیرند و مسیر ورود چیست.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-after-graduation.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-after-graduation.webp" width="600" height="400" alt="پس از فارغ‌التحصیلی؛ APS و تغییر وضعیت — عکس: TBD (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>پس از فارغ‌التحصیلی؛ APS و تغییر وضعیت</h3>
             <p>از پایان دانشگاه تا اولین قرارداد کاری قانونی.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="iranians-in-france.html">
-            <span class="kicker">جامعه</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-iranians-in-france.webp" width="600" height="400" alt="ایرانیان در فرانسه — عکس: Pierre-Selim Huard (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />جامعه</span>
             <h3>ایرانیان در فرانسه</h3>
             <p>جامعه، شبکه‌ها و واقعیت‌های زندگی مهاجر ایرانی.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-in-a-glance.html">
-            <span class="kicker">کشور</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-in-a-glance.webp" width="600" height="400" alt="فرانسه در یک نگاه — عکس: Benh LIEU SONG (Flickr) (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کشور</span>
             <h3>فرانسه در یک نگاه</h3>
             <p>جغرافیا، جمعیت، نهادها و چیزهایی که باید بدانید.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="carte-bleue-europeenne-carte-talent-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-carte-bleue-europeenne-carte-talent-2026.webp" width="600" height="400" alt="کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید — عکس: Holomanga (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید</h3>
+            <p>آستانه‌های حقوق، دسته‌ها، خانواده و مسیر اقامت بلندمدت.</p>
+            <span class="foot"><span>⏱️ ۱۱ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

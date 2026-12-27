@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>ویزای دانشجویی فرانسه ۲۰۲۶: هزینه‌ها و شانس | فرانسه‌نشین</title>
 <meta name="description" content="ویزای دانشجویی فرانسه در ۲۰۲۶: مسیر پذیرش، مدارک مالی، هزینه‌هایی که باید از منبع رسمی گرفت و عواملی که شانس پذیرش را واقعاً بالا می‌برد." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="ویزای دانشجویی فرانسه در ۲۰۲۶: مسیر پذیرش، مدارک مالی، هزینه‌هایی که باید از منبع رسمی گرفت و عواملی که شانس پذیرش را واقعاً بالا می‌برد." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -34,31 +33,127 @@
     {
       "@type": "Article",
       "image": "https://france-iran.ir/assets/img/a-vizay-daneshjooi-2026.jpg",
-      "headline": "ویزای دانشجویی فرانسه در ۲۰۲۶؛ هزینه‌ها، پذیرش و شانس واقعی",
+      "headline": "ویزای دانشجویی فرانسه در ۲۰۲۶: هزینه‌ها، پذیرش و شانس واقعی",
       "description": "راهنمای مسیر دانشجویی فرانسه در ۲۰۲۶: مراحل پذیرش، مدارک مالی، ساختار هزینه‌ها و عواملی که تصمیم سفارت را شکل می‌دهد.",
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/vizay-daneshjooi-2026.html" },
-      "about": ["ویزای دانشجویی", "تحصیل در فرانسه", "Campus France"]
+      "dateModified": "2026-12-27",
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/vizay-daneshjooi-2026.html"
+      },
+      "about": [
+        "ویزای دانشجویی",
+        "تحصیل در فرانسه",
+        "Campus France"
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "ویزای دانشجویی ۲۰۲۶", "item": "https://france-iran.ir/vizay-daneshjooi-2026.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ویزای دانشجویی ۲۰۲۶",
+          "item": "https://france-iran.ir/vizay-daneshjooi-2026.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "برای ویزای دانشجویی فرانسه چقدر پول لازم است؟", "acceptedAnswer": { "@type": "Answer", "text": "مبلغ دقیق به مؤسسه، شهر و مدت تحصیل بستگی دارد و سالانه تغییر می‌کند. شهریه را از وب‌سایت رسمی مؤسسه و هزینهٔ زندگی را از راهنمای رسمی بگیرید؛ عددهای سایت‌های غیررسمی ممکن است کهنه باشند." } },
-        { "@type": "Question", "name": "آیا بدون مدرک زبان می‌توانم پذیرش بگیرم؟", "acceptedAnswer": { "@type": "Answer", "text": "برخی مؤسسه‌ها پذیرش مشروط می‌دهند، اما برای ویزا معمولاً مدرک زبان معتبر لازم است. شرایط دقیق را از مؤسسه و فهرست مدارک رسمی بگیرید." } },
-        { "@type": "Question", "name": "شانس پذیرش من چقدر است؟", "acceptedAnswer": { "@type": "Answer", "text": "پاسخ عددی قابل اتکا وجود ندارد. انسجام رشته با سابقه، سطح زبان، کیفیت انگیزه‌نامه و زمان‌بندی، عوامل اصلی‌اند و همه قابل بهبود هستند." } },
-        { "@type": "Question", "name": "اگر ویزای دانشجویی رد شود، دیگر نمی‌توانم اقدام کنم؟", "acceptedAnswer": { "@type": "Answer", "text": "می‌توانید، اما باید دلیل رد را دقیق بخوانید و ضعف پرونده را برطرف کنید. اقدام دوباره با همان پرونده، نتیجهٔ مشابه می‌دهد." } }
+        {
+          "@type": "Question",
+          "name": "برای ویزای دانشجویی فرانسه چقدر پول لازم است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "مبلغ دقیق به مؤسسه، شهر و مدت تحصیل بستگی دارد و سالانه تغییر می‌کند. شهریه را از وب‌سایت رسمی مؤسسه و هزینهٔ زندگی را از راهنمای رسمی بگیرید؛ عددهای سایت‌های غیررسمی ممکن است کهنه باشند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا بدون مدرک زبان می‌توانم پذیرش بگیرم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برخی مؤسسه‌ها پذیرش مشروط می‌دهند، اما برای ویزا معمولاً مدرک زبان معتبر لازم است. شرایط دقیق را از مؤسسه و فهرست مدارک رسمی بگیرید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "شانس پذیرش من چقدر است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "پاسخ عددی قابل اتکا وجود ندارد. انسجام رشته با سابقه، سطح زبان، کیفیت انگیزه‌نامه و زمان‌بندی، عوامل اصلی‌اند و همه قابل بهبود هستند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اگر ویزای دانشجویی رد شود، دیگر نمی‌توانم اقدام کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "می‌توانید، اما باید دلیل رد را دقیق بخوانید و ضعف پرونده را برطرف کنید. اقدام دوباره با همان پرونده، نتیجهٔ مشابه می‌دهد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "مصاحبهٔ Campus France چه چیزی می‌پرسد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "مصاحبه دربارهٔ انگیزهٔ تحصیل، ارتباط رشته با سابقه و آیندهٔ شغلی، وضعیت مالی و گاهی سطح زبان است. پاسخ‌ها باید ساده، صادقانه و هم‌خوان با پروندهٔ نوشته‌شده باشند؛ متن حفظ‌شده معمولاً به ضرر شما تمام می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هزینهٔ پروندهٔ Campus France و ویزا چقدر است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هزینهٔ پروندهٔ Campus France و هزینهٔ ویزا دو مبلغ جداگانه‌اند و هر سال اعلام می‌شوند. مبلغ روز را از campusfrance.org و france-visas.gouv.fr بگیرید؛ پرداخت‌های خارج از این دو مسیر را جدی نگیرید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "بعد از ورود به فرانسه چه کاری باید انجام دهم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "مهم‌ترین کار، اعتبارسنجی ویزای VLS-TS در پورتال ANEF ظرف سه ماه پس از ورود است. بعد از آن ثبت‌نام نهایی در مؤسسه، بیمه و تأمین اجتماعی دانشجویی، مسکن و در صورت نیاز درخواست CAF انجام می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا با ویزای دانشجویی می‌توانم کار کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله، در چارچوب وضعیت دانشجویی تا سقف ۹۶۴ ساعت در سال که ۶۰٪ زمان کار قانونی سالانه است. خوداشتغالی در این وضعیت مجاز نیست و کار باید با تحصیل هم‌زمان باشد؛ جزئیات در راهنمای کار دانشجویی آمده است."
+          }
+        }
       ]
     }
   ]
@@ -151,14 +246,14 @@
       <h1>ویزای دانشجویی فرانسه در ۲۰۲۶: هزینه‌ها، پذیرش و شانس واقعی</h1>
 
       <figure class="hero-fig">
-        <img src="assets/img/a-vizay-daneshjooi-2026.jpg" width="1200" height="675" alt="مشاورهٔ تحصیلی با نامهٔ پذیرش روی میز" loading="eager" decoding="async" />
+        <img src="assets/img/a-vizay-daneshjooi-2026.webp" width="1200" height="675" alt="مشاورهٔ تحصیلی با نامهٔ پذیرش روی میز" loading="eager" decoding="async" />
         <figcaption>مشاورهٔ تحصیلی با نامهٔ پذیرش روی میز. — تصویر تزئینی (بازسازی با هوش مصنوعی) با واترمارک فرانسه‌نشین.</figcaption>
       </figure>
 
       <div class="artmeta">
         <span>📅 انتشار: دسامبر ۲۰۲۶</span>
         <span>🔄 آخرین بازبینی: دسامبر ۲۰۲۶</span>
-        <span>⏱️ زمان مطالعه: حدود ۹ دقیقه</span>
+        <span>⏱️ زمان مطالعه: حدود ۱۷ دقیقه</span>
         <span class="ok">✅ اعتبارسنجی با منابع رسمی</span>
       </div>
       <div class="quick" aria-label="برچسب‌های موضوعی" style="margin:16px 0 4px">
@@ -178,9 +273,11 @@
         <ol>
           <li><a href="#picture">تصویر کلی ۲۰۲۶</a></li>
           <li><a href="#route">مسیر درخواست</a></li>
+          <li><a href="#schedule">تقویم درخواست: از یک سال قبل تا پرواز</a></li>
           <li><a href="#money">هزینه‌ها؛ از کجا بگیریم</a></li>
           <li><a href="#chance">چه چیزی شانس را بالا می‌برد</a></li>
           <li><a href="#docs">چک‌لیست مدارک</a></li>
+          <li><a href="#arrival">بعد از ورود به فرانسه</a></li>
           <li><a href="#planb">برنامهٔ B</a></li>
           <li><a href="#mistakes">اشتباه‌های رایج</a></li>
           <li><a href="#faq">پرسش‌های متداول</a></li>
@@ -193,6 +290,9 @@
       <p>در سال‌های اخیر، بررسی انسجام پرونده سخت‌گیرانه‌تر شده است: رشته‌های بی‌ربط، انگیزه‌نامه‌های کلی و مدارک مالی مبهم، بیشتر از قبل زیر سؤال می‌روند. بنابراین «فرمول» جواب نمی‌دهد؛ پروندهٔ منسجم جواب می‌دهد. جزئیات رویه را در <a class="inline" href="eqamat-tahsili-france.html">راهنمای اقامت تحصیلی</a> ببینید.</p>
       <p>یک تغییر عملی هم برای متقاضی مهم است: انتخاب رشته دیگر فقط به رتبهٔ دانشگاه محدود نیست. رشته‌هایی که کارآموزی، پروژهٔ صنعتی یا ارتباط با شرکت‌ها دارند، پروندهٔ قوی‌تری می‌سازند؛ چون نشان می‌دهند تحصیل به مهارت قابل استفاده منتهی می‌شود. اگر هدف نهایی کار در فرانسه است، از همان ابتدا رشته را با بازار کار تطبیق دهید، نه فقط با علاقهٔ شخصی.</p>
 
+      <p>دو عدد را در ذهن داشته باشید و بقیه را از منبع رسمی بگیرید: سقف کار دانشجویی ۹۶۴ ساعت در سال، و تمکن مالی ماهانه ۸۹۱٫۸۰ یورو که برای سال ۲۰۲۶ اعلام شده است. این دو عدد در کنار شهریه و اجاره، ساختار اصلی بودجهٔ دانشجویی را می‌سازند. اما عددی که تصمیم سفارت را می‌سازد «شانس» نیست؛ انسجام است: رشته‌ای که با سابقهٔ شما ارتباط روشن دارد، مدرک زبانی که سطح شما را نشان می‌دهد و منابع مالی که مسیر روشنی دارند.</p>
+      <p>بگذارید صریح باشیم: مشاورهٔ غیررسمی و «بسته‌های تضمینی» نه پذیرش را تضمین می‌کنند و نه ویزا را. تنها چیزی که در دست شماست، کیفیت پرونده و زمان‌بندی است. این مقاله به همین دو نکته می‌پردازد.</p>
+
       <h2 id="route">مسیر درخواست: از پذیرش تا ویزا</h2>
       <p>در بسیاری از کشورها، درخواست پذیرش از طریق سامانهٔ رسمی مطالعات در فرانسه انجام می‌شود؛ برای بعضی مقاطع یا مؤسسه‌ها مسیر مستقیم هم وجود دارد. ترتیب کارها مهم است، چون هر مرحله سند مرحلهٔ بعد را می‌سازد.</p>
       <ol>
@@ -204,6 +304,34 @@
         <li><strong>پس از ورود:</strong> ثبت‌نام نهایی، بیمه، مسکن و اعتبارسنجی ویزا.</li>
       </ol>
       <p>سامانه و مدارک را از <a class="inline ltr" href="https://www.campusfrance.org" rel="noopener" target="_blank">Campus France</a> و <a class="inline ltr" href="https://france-visas.gouv.fr" rel="noopener" target="_blank">france-visas.gouv.fr</a> بگیرید؛ این دو، مرجع اصلی مسیر تحصیلی‌اند.</p>
+
+      <p>برای متقاضیان ایرانی، درخواست پذیرش در سامانهٔ <span class="ltr">Études en France</span> انجام می‌شود. این سامانه یک پروندهٔ واحد می‌سازد که مؤسسه‌های انتخاب‌شده در آن به نوبت پاسخ می‌دهند. مراحل معمول آن چنین است:</p>
+      <ol>
+        <li><strong>ایجاد حساب و تکمیل پرونده:</strong> اطلاعات شخصی، سابقهٔ تحصیلی و انتخاب مؤسسه‌ها.</li>
+        <li><strong>بارگذاری مدارک:</strong> ریزنمرات، مدرک تحصیلی، انگیزه‌نامه، رزومه و مدرک زبان؛ همه با ترجمهٔ رسمی در صورت نیاز.</li>
+        <li><strong>پرداخت هزینهٔ پرونده و ثبت نهایی:</strong> هزینه از سایت رسمی Campus France اعلام می‌شود.</li>
+        <li><strong>مصاحبه:</strong> در بعضی کشورها و مقاطع، مصاحبهٔ کوتاه با Campus France یا سفارت انجام می‌شود.</li>
+        <li><strong>پاسخ مؤسسه‌ها:</strong> ممکن است پذیرش، رد یا پذیرش مشروط بگیرید؛ پذیرش را به‌صورت رسمی روی سربرگ مؤسسه درخواست کنید.</li>
+        <li><strong>پروندهٔ ویزا:</strong> پس از پذیرش، در france-visas.gouv.fr درخواست ویزا را ثبت و وقت سفارت را رزرو کنید.</li>
+      </ol>
+      <p>هر مرحله سند مرحلهٔ بعد را می‌سازد؛ به همین دلیل تکمیل ناقص یک مرحله، کل زنجیره را عقب می‌اندازد. وقت‌های Campus France و سفارت در فصل اوج محدودند، پس ثبت زودهنگام مهم‌تر از آن است که فکر می‌کنید.</p>
+
+      <h2 id="schedule">تقویم درخواست: از یک سال قبل تا پرواز</h2>
+      <p>بیشتر پرونده‌های دانشجویی به‌دلیل دیر شروع کردن شکست می‌خورند، نه به‌دلیل ضعف تحصیلی. این جدول ترتیب کارها را بر اساس بازه‌های معمول سال نشان می‌دهد؛ تاریخ‌های دقیق را از سایت رسمی Campus France و سفارت بگیرید.</p>
+      <div class="tablewrap">
+        <table class="art">
+          <caption>تقویم تقریبی درخواست ویزای دانشجویی — یک سال تا ورود.</caption>
+          <thead><tr><th scope="col">بازه</th><th scope="col">کار</th><th scope="col">نکته</th></tr></thead>
+          <tbody>
+            <tr><td>یک سال قبل</td><td>انتخاب رشته و مؤسسه، بررسی مدارک زبان</td><td>مدرک زبان را زودتر شروع کنید؛ اعتبار آن محدود است</td></tr>
+            <tr><td>۹ تا ۶ ماه قبل</td><td>ثبت‌نام Campus France و تکمیل پروندهٔ Études en France</td><td>مهلت هر مؤسسه را جداگانه چک کنید</td></tr>
+            <tr><td>۶ تا ۳ ماه قبل</td><td>مصاحبه، پاسخ مؤسسه‌ها، دریافت پذیرش رسمی</td><td>نامهٔ پذیرش رسمی روی سربرگ مؤسسه را بگیرید</td></tr>
+            <tr><td>۳ تا ۱ ماه قبل</td><td>پروندهٔ ویزا، مدارک مالی، بیمه، رزرو وقت سفارت</td><td>در فصل اوج وقت سفارت محدود است</td></tr>
+            <tr><td>تابستان</td><td>دریافت ویزا، بلیط، مسکن، ثبت‌نام نهایی</td><td>اقامتگاه CROUS تقویم جداگانه دارد</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>اگر مهلتی را از دست دادید، ناامید نشوید: بعضی مؤسسه‌ها و مقاطع مسیر مستقیم یا بازهٔ بعدی دارند. مهم این است که با پروندهٔ ناقص و عجولانه اقدام نکنید.</p>
 
       <h2 id="money">هزینه‌ها: چه چیزی را از کجا بگیریم؟</h2>
       <p>در سایت‌های غیررسمی معمولاً عددهای قدیمی یا خوش‌بینانه می‌بینید. سه دستهٔ هزینه را باید جدا کرد و هر کدام را از منبع خودش گرفت.</p>
@@ -224,6 +352,9 @@
       <p>برای برآورد هزینهٔ زندگی در شهر هدف، <a class="inline" href="abzarha.html">شبیه‌ساز هزینه</a> و مقالهٔ <a class="inline" href="france-study-cost.html">هزینهٔ تحصیل در فرانسه</a> را ببینید. اگر رشتهٔ انگلیسی‌زبان می‌خواهید، <a class="inline" href="france-study-in-english.html">راهنمای تحصیل انگلیسی‌زبان</a> محدودیت‌ها را روشن می‌کند.</p>
       <p>هزینه‌هایی که در جدول‌ها دیده نمی‌شوند، معمولاً همان‌هایی هستند که ماه اول را سنگین می‌کنند: ودیعهٔ مسکن، بیمهٔ خانه، لوازم اولیه، کارت حمل‌ونقل و هزینهٔ ثبت‌نام. این‌ها را جداگانه برآورد کنید و کنار بودجهٔ ماهانه بگذارید، نه داخل آن. یک صندوق کوچک برای «هفتهٔ اول» جلوی بسیاری از تصمیم‌های عجولانه را می‌گیرد.</p>
 
+      <p>برای پروندهٔ ویزا، یکی از مهم‌ترین اقلام مالی، اثبات تمکن مالی ماهانه است که برای سال ۲۰۲۶ مبلغ ۸۹۱٫۸۰ یورو اعلام شده و باید برای کل مدت تحصیل قابل ارائه باشد. این مبلغ جدای از شهریه است؛ یعنی باید هم توان پرداخت شهریه و هم توان پوشش هزینهٔ زندگی را نشان دهید. جزئیات مدارک مورد قبول، از جمله گردش حساب و ضامن، در مقالهٔ <a class="inline" href="tamkon-mali-daneshjoo-france-2026.html">تمکن مالی دانشجوی ایرانی</a> آمده است.</p>
+      <p>اگر شهریهٔ مؤسسهٔ خصوصی بالاست، یک صندوق ذخیره برای ماه‌های اول در نظر بگیرید: ودیعهٔ مسکن، بیمهٔ خانه، لوازم اولیه و اشتراک حمل‌ونقل در همان چند هفتهٔ اول جمع می‌شوند. این صندوق را از بودجهٔ ماهانه جدا حساب کنید تا در ماه دوم با کمبود روبه‌رو نشوید.</p>
+
       <h2 id="chance">شانس واقعی پذیرش: چه چیزی تعیین‌کننده است؟</h2>
       <p>«شانس» در این پرونده، حاصل چند عامل قابل کنترل است. تجربهٔ پذیرش دیگران، وقتی سابقه و رشتهٔ شما متفاوت است، معیار خوبی نیست. اگر پروندهٔ قوی ندارید، به‌جای تغییر جمله‌ها در انگیزه‌نامه، روی چیزهایی کار کنید که واقعاً قابل تغییرند: یک دورهٔ زبان، یک پروژهٔ کوچک مرتبط با رشته، یا یک توصیه‌نامهٔ واقعی از استاد.</p>
       <ul class="check">
@@ -240,6 +371,8 @@
       </div>
       <p>اگر پرونده‌تان از نظر نمره یا سابقه ضعیف است، ضعف را پنهان نکنید؛ توضیح بدهید. یک وقفهٔ تحصیلی، تغییر رشته یا معدل متوسط، اگر دلیل روشن و برنامهٔ جبران داشته باشد، کمتر از ابهام آسیب می‌زند. بررسی‌کننده به دنبال کشف نقص نیست؛ به دنبال این است که ببیند آیا شما دربارهٔ مسیر خود فکر کرده‌اید یا نه.</p>
 
+      <p>یک راهکار عملی این است که پرونده را مثل یک داستان کوتاه ببینید: از کجا آمده‌اید، چه چیزی یاد گرفته‌اید، چرا این رشته و این مؤسسه، و بعد از فارغ‌التحصیلی چه هدفی دارید. هر بخش از این داستان باید با مدرک پشتیبانی شود. اگر نمی‌توانید برای یک بخش مدرک بیاورید، بهترین کار توضیح صادقانهٔ دلیل آن است، نه پنهان کردن آن.</p>
+
       <h2 id="docs">چک‌لیست مدارک پیش از ثبت درخواست</h2>
       <p>پروندهٔ ناقص، شایع‌ترین دلیل تأخیر است. این فهرست را یک‌بار از اول تا آخر بخوانید و هر مورد را قبل از ثبت درخواست آماده کنید؛ موارد را از فهرست رسمی همان سال تطبیق دهید، چون ممکن است بر اساس مقطع و مؤسسه تفاوت کند.</p>
       <ul class="check">
@@ -254,9 +387,26 @@
       </ul>
       <p>اگر مدرکی ترجمهٔ رسمی ندارد، آن را به روز آخر نسپارید؛ ترجمه و تأیید مدارک زمان می‌برد و همین یک مورد می‌تواند کل برنامهٔ شما را عقب بیندازد. راهنمای <a class="inline" href="tarjome-rasmi-madarek-france.html">ترجمهٔ رسمی مدارک</a> ترتیب کارها را توضیح می‌دهد.</p>
 
+      <p>یک نکتهٔ ظریف: سفارت معمولاً پرونده را به‌صورت یک مجموعه می‌بیند، نه به‌صورت اقلام جداگانه. اگر ریزنمرات عالی است اما انگیزه‌نامه بی‌ربط به آن است، یا اگر حساب بانکی پر است اما گردش آن یک‌شبه پر شده، خودِ تضاد سؤال‌برانگیز است. پروندهٔ خوب، پرونده‌ای است که بخش‌های آن یکدیگر را تأیید کنند.</p>
+
+      <h2 id="arrival">بعد از ورود به فرانسه: هفت کار اول</h2>
+      <p>پذیرش و ویزا پایان کار نیست؛ شروع یک زنجیرهٔ اداری است که دیر انجام دادنش هزینه دارد. این کارها را در هفته‌های اول انجام دهید:</p>
+      <ol>
+        <li><strong>اعتبارسنجی ویزا (VLS-TS) در پورتال ANEF:</strong> باید در مهلت اعلام‌شده، معمولاً ظرف سه ماه پس از ورود، انجام شود. این کار مبنای اقامت قانونی شماست.</li>
+        <li><strong>ثبت‌نام نهایی در مؤسسه:</strong> با مدارک پذیرش، رسید CVEC و بیمه؛ کارت دانشجویی را بگیرید.</li>
+        <li><strong>بیمه و تأمین اجتماعی:</strong> ثبت‌نام در بیمهٔ درمانی دانشجویی یا پوشش معادل، و دریافت شمارهٔ تأمین اجتماعی.</li>
+        <li><strong>حساب بانکی فرانسوی:</strong> برای واریز کمک‌هزینه‌ها، پرداخت اجاره و تمدید اقامت لازم است.</li>
+        <li><strong>مسکن:</strong> در صورت سکونت در اقامتگاه CROUS یا اجاره‌ای، قرارداد و بیمهٔ خانه را کامل کنید و در صورت واجد شرایط بودن درخواست CAF بدهید.</li>
+        <li><strong>شمارهٔ تلفن و اینترنت:</strong> خط فرانسوی برای کارهای اداری و بانکی لازم است.</li>
+        <li><strong>پروندهٔ تمدید اقامت:</strong> تاریخ انقضای کارت را یادداشت کنید و از دو ماه قبل، آمادهٔ ثبت درخواست تمدید در ANEF شوید.</li>
+      </ol>
+      <p>برای اقامت تحصیلی و مسیر تمدید، راهنمای <a class="inline" href="eqamat-tahsili-france.html">اقامت تحصیلی فرانسه</a> و <a class="inline" href="vizay-daneshjooi-vls-ts-tamdid.html">ویزای بلندمدت و تمدید</a> را بخوانید. کارهای اداری هفته‌های اول را هم در <a class="inline" href="avvalin-30-rooz-france.html">راهنمای ۳۰ روز اول</a> دنبال کنید.</p>
+
       <h2 id="planb">برنامهٔ B: اگر پذیرش یا ویزا نگرفتید</h2>
       <p>هر پرونده‌ای ممکن است به نتیجهٔ دلخواه نرسد. برنامهٔ B داشتن، به معنی ناامیدی نیست؛ بخشی از تصمیم عاقلانه است. سه گزینهٔ منطقی وجود دارد: درخواست برای دوره یا مؤسسهٔ دیگر در بازهٔ بعدی، تقویت زبان و مدارک برای سال بعد، یا بررسی مسیرهای دیگر مثل کار ماهر و خوداشتغالی که پیش‌نیازشان متفاوت است.</p>
       <p>اگر ویزا رد شد، پیش از هر اقدام جدید، دلیل رد را دقیق بخوانید. <a class="inline" href="france-refus-visa.html">راهنمای دلایل رد و اصلاح پرونده</a> کمک می‌کند اشتباه قبلی تکرار نشود.</p>
+
+      <p>در برنامهٔ B، گزینهٔ «دورهٔ زبان در فرانسه» را با دقت بررسی کنید. این گزینه برای کسی که سطح زبانش پایین است می‌تواند مفید باشد، اما باید دید که پیش‌ثبت‌نام دوره واقعاً به ویزای دانشجویی منتهی می‌شود، هزینهٔ دوره چقدر است و بعد از پایان آن چه برنامه‌ای برای پذیرش دانشگاهی دارید. دورهٔ زبان بدون مقصد تحصیلی مشخص، پروندهٔ ضعیفی می‌سازد.</p>
 
       <h2 id="mistakes">اشتباه‌های رایج در پروندهٔ دانشجویی</h2>
       <ul>
@@ -267,12 +417,18 @@
         <li><strong>اطلاعات از منابع غیررسمی:</strong> مبالغ و مدارک را فقط از منبع رسمی بگیرید.</li>
       </ul>
 
+      <p>اشتباه دیگری که شایع است: انتخاب مؤسسه فقط بر اساس رتبه یا نام. مؤسسه‌ای که رشتهٔ مناسب ندارد یا شهریه‌اش با بودجهٔ شما نمی‌خواند، پذیرشش هم به درد نمی‌خورد. سه معیار را کنار هم بگذارید: تناسب رشته، توان مالی و امکان اشتغال یا کارآموزی در همان شهر.</p>
+
       <h2 id="faq">پرسش‌های متداول</h2>
       <div class="faq">
         <details class="q"><summary>برای ویزای دانشجویی فرانسه چقدر پول لازم است؟</summary><p>مبلغ دقیق به مؤسسه، شهر و مدت تحصیل بستگی دارد و سالانه تغییر می‌کند. شهریه را از وب‌سایت رسمی مؤسسه و هزینهٔ زندگی را از راهنمای رسمی بگیرید؛ عددهای سایت‌های غیررسمی ممکن است کهنه باشند.</p></details>
         <details class="q"><summary>آیا بدون مدرک زبان می‌توانم پذیرش بگیرم؟</summary><p>برخی مؤسسه‌ها پذیرش مشروط می‌دهند، اما برای ویزا معمولاً مدرک زبان معتبر لازم است. شرایط دقیق را از مؤسسه و فهرست مدارک رسمی بگیرید.</p></details>
         <details class="q"><summary>شانس پذیرش من چقدر است؟</summary><p>پاسخ عددی قابل اتکا وجود ندارد. انسجام رشته با سابقه، سطح زبان، کیفیت انگیزه‌نامه و زمان‌بندی، عوامل اصلی‌اند و همه قابل بهبود هستند.</p></details>
         <details class="q"><summary>اگر ویزای دانشجویی رد شود، دیگر نمی‌توانم اقدام کنم؟</summary><p>می‌توانید، اما باید دلیل رد را دقیق بخوانید و ضعف پرونده را برطرف کنید. اقدام دوباره با همان پرونده، نتیجهٔ مشابه می‌دهد.</p></details>
+        <details class="q"><summary>مصاحبهٔ Campus France چه چیزی می‌پرسد؟</summary><p>مصاحبه دربارهٔ انگیزهٔ تحصیل، ارتباط رشته با سابقه و آیندهٔ شغلی، وضعیت مالی و گاهی سطح زبان است. پاسخ‌ها باید ساده، صادقانه و هم‌خوان با پروندهٔ نوشته‌شده باشند؛ متن حفظ‌شده معمولاً به ضرر شما تمام می‌شود.</p></details>
+        <details class="q"><summary>هزینهٔ پروندهٔ Campus France و ویزا چقدر است؟</summary><p>هزینهٔ پروندهٔ Campus France و هزینهٔ ویزا دو مبلغ جداگانه‌اند و هر سال اعلام می‌شوند. مبلغ روز را از campusfrance.org و france-visas.gouv.fr بگیرید؛ پرداخت‌های خارج از این دو مسیر را جدی نگیرید.</p></details>
+        <details class="q"><summary>بعد از ورود به فرانسه چه کاری باید انجام دهم؟</summary><p>مهم‌ترین کار، اعتبارسنجی ویزای VLS-TS در پورتال ANEF ظرف سه ماه پس از ورود است. بعد از آن ثبت‌نام نهایی در مؤسسه، بیمه و تأمین اجتماعی دانشجویی، مسکن و در صورت نیاز درخواست CAF انجام می‌شود.</p></details>
+        <details class="q"><summary>آیا با ویزای دانشجویی می‌توانم کار کنم؟</summary><p>بله، در چارچوب وضعیت دانشجویی تا سقف ۹۶۴ ساعت در سال که ۶۰٪ زمان کار قانونی سالانه است. خوداشتغالی در این وضعیت مجاز نیست و کار باید با تحصیل هم‌زمان باشد؛ جزئیات در راهنمای کار دانشجویی آمده است.</p></details>
       </div>
 
       <h2 id="sources">منابع رسمی</h2>
@@ -280,7 +436,7 @@
         <li><a class="inline ltr" href="https://www.campusfrance.org" rel="noopener" target="_blank">campusfrance.org</a><small>مسیر رسمی پذیرش و اطلاعات تحصیل</small></li>
         <li><a class="inline ltr" href="https://etudiant.gouv.fr" rel="noopener" target="_blank">etudiant.gouv.fr</a><small>اطلاعات رسمی دانشجویان و کمک‌هزینه‌ها</small></li>
         <li><a class="inline ltr" href="https://france-visas.gouv.fr" rel="noopener" target="_blank">france-visas.gouv.fr</a><small>مدارک و رویهٔ ویزای دانشجویی</small></li>
-        <li><a class="inline ltr" href="https://www.service-public.fr" rel="noopener" target="_blank">service-public.fr</a><small>اقامت دانشجویی و رویه‌های مرتبط</small></li>
+        <li><a class="inline ltr" href="https://www.service-public.gouv.fr" rel="noopener" target="_blank">service-public.fr</a><small>اقامت دانشجویی و رویه‌های مرتبط</small></li>
       </ul>
 
 
@@ -306,34 +462,101 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="az-daneshjoo-ta-eqamat-kari.html">
-            <span class="kicker">پس از تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-az-daneshjoo-ta-eqamat-kari.webp" width="600" height="400" alt="از دانشجو تا اقامت کاری — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />پس از تحصیل</span>
             <h3>از دانشجو تا اقامت کاری</h3>
             <p>APS، تغییر وضعیت و خطاهای سال آخر.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
 
           <a class="art-card" href="eqamat-tahsili-france.html">
-            <span class="kicker">راهنمای مرجع</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-tahsili-france.webp" width="600" height="400" alt="اقامت تحصیلی فرانسه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />راهنمای مرجع</span>
             <h3>اقامت تحصیلی فرانسه</h3>
             <p>Campus France، تمکن و کار دانشجویی.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
 
           <a class="art-card" href="france-study-cost.html">
-            <span class="kicker">هزینه</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-study-cost.webp" width="600" height="400" alt="هزینهٔ تحصیل در فرانسه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />هزینه</span>
             <h3>هزینهٔ تحصیل در فرانسه</h3>
             <p>شهریه، زندگی و بورس‌ها.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
 
           <a class="art-card" href="france-study-in-english.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-study-in-english.webp" width="600" height="400" alt="تحصیل انگلیسی‌زبان — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>تحصیل انگلیسی‌زبان</h3>
             <p>رشته‌ها و محدودیت‌ها.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
+          <a class="art-card" href="vizay-daneshjooi-az-angizesname-ta-paziresh.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vizay-daneshjooi-az-angizesname-ta-paziresh.webp" width="600" height="400" alt="از انگیزه‌نامه تا پذیرش دانشگاه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />دانشجویی</span>
+            <h3>از انگیزه‌نامه تا پذیرش دانشگاه</h3>
+            <p>مسیر واقعی ویزای دانشجویی و مدارک.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="vizay-daneshjooi-vls-ts-tamdid.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vizay-daneshjooi-vls-ts-tamdid.webp" width="600" height="400" alt="ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید</h3>
+            <p>VLS-TS، اعتبارسنجی سه‌ماهه و تمدید در ANEF.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="azmoon-civique-2026-karte-eqamat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-azmoon-civique-2026-karte-eqamat.webp" width="600" height="400" alt="آزمون مدنی ۲۰۲۶: شرط تازه برای اقامت چندساله و کارت اقامت دائم — عکس: Pierre-Selim Huard (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />آزمون مدنی</span>
+            <h3>آزمون مدنی ۲۰۲۶: شرط تازه برای اقامت چندساله و کارت اقامت دائم</h3>
+            <p>از ژانویه ۲۰۲۶ اولین کارت چندساله و کارت اقامت دائم آزمون مدنی ۴۰ سؤالی می‌خواهد.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="paziresh-estesnaei-eqamat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-paziresh-estesnaei-eqamat-france.webp" width="600" height="400" alt="پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟</h3>
+            <p>بخشنامهٔ ۲۰۲۵، معیار ۷ سال و اختیاری بودن تصمیم.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="rahnamaye-azmoon-civique-40-soal.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-rahnamaye-azmoon-civique-40-soal.webp" width="600" height="400" alt="راهنمای عملی آزمون مدنی: ۴۰ سؤال و نیاز به ۳۲ پاسخ درست — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />آزمون</span>
+            <h3>راهنمای عملی آزمون مدنی: ۴۰ سؤال و نیاز به ۳۲ پاسخ درست</h3>
+            <p>ساختار، موضوع سؤال‌ها، ثبت‌نام و برنامهٔ آماده‌سازی.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
 
-        </div>
+
+                  <a class="art-card" href="france-education-system.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-education-system.webp" width="600" height="400" alt="سیستم آموزش فرانسه؛ از مهدکودک تا دانشگاه و grandes écoles" loading="lazy" decoding="async" />راهنما</span>
+            <h3>سیستم آموزش فرانسه؛ از مهدکودک تا دانشگاه و grandes écoles</h3>
+            <p>ساختار آموزش فرانسه از مهدکودک و دبستان تا baccalauréat و آموزش عالی: دانشگاه دولتی، grandes écoles، BTS…</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="vaght-sefarat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vaght-sefarat-france.webp" width="600" height="400" alt="وقت سفارت فرانسه: چرا بعضی‌ها ماه‌ها منتظر می‌مانند و بعضی‌ها نه؟" loading="lazy" decoding="async" />راهنما</span>
+            <h3>وقت سفارت فرانسه: چرا بعضی‌ها ماه‌ها منتظر می‌مانند و بعضی‌ها نه؟</h3>
+            <p>چرا وقت سفارت فرانسه برای بعضی‌ها ماه‌ها طول می‌کشد؟ نقش ظرفیت کنسولگری، فصل، نوع ویزا و کامل بودن…</p>
+            <span class="foot"><span>⏱️ ۱۵ دقیقه</span></span>
+          </a>
+</div>
       </section>
 
     </article>

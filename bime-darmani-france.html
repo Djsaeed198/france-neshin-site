@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>بیمه درمانی فرانسه ۲۰۲۶ | کارت ویتال، CPAM و بیمهٔ تکمیلی</title>
 <meta name="description" content="راهنمای بیمهٔ درمانی فرانسه: شمارهٔ تأمین اجتماعی، پروندهٔ CPAM، کارت ویتال، پزشک خانواده، بیمهٔ تکمیلی و آنچه پوشش عمومی نمی‌دهد." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="راهنمای بیمهٔ درمانی فرانسه: شمارهٔ تأمین اجتماعی، پروندهٔ CPAM، کارت ویتال، پزشک خانواده، بیمهٔ تکمیلی و آنچه پوشش عمومی نمی‌دهد." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,27 +37,100 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/bime-darmani-france.html" },
-      "about": ["بیمه درمانی فرانسه", "کارت ویتال", "CPAM", "تأمین اجتماعی فرانسه"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/bime-darmani-france.html"
+      },
+      "about": [
+        "بیمه درمانی فرانسه",
+        "کارت ویتال",
+        "CPAM",
+        "تأمین اجتماعی فرانسه"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "بیمه درمانی فرانسه", "item": "https://france-iran.ir/bime-darmani-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "بیمه درمانی فرانسه",
+          "item": "https://france-iran.ir/bime-darmani-france.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا کارت ویتال جایگزین بیمهٔ تکمیلی است؟", "acceptedAnswer": { "@type": "Answer", "text": "خیر. کارت ویتال سند بیمهٔ پایه (Assurance Maladie) است و بخشی از هزینهٔ درمان را بر اساس تعرفهٔ رسمی پوشش می‌دهد. باقی‌ماندهٔ هزینه معمولاً با بیمهٔ تکمیلی (mutuelle) یا پرداخت شخصی جبران می‌شود." } },
-        { "@type": "Question", "name": "بدون کارت ویتال می‌توان درمان دریافت کرد؟", "acceptedAnswer": { "@type": "Answer", "text": "بله. تا صدور کارت، گواهی حقوق (attestation de droits) که از حساب ameli دریافت می‌شود سند معتبر پوشش است. شمارهٔ تأمین اجتماعی و شمارهٔ عضویت، مبنای تشکیل پرونده و صورتحساب درمانی هستند." } },
-        { "@type": "Question", "name": "تفاوت شمارهٔ تأمین اجتماعی و شمارهٔ عضویت چیست؟", "acceptedAnswer": { "@type": "Answer", "text": "شمارهٔ تأمین اجتماعی (NIR) شناسهٔ دائمی فرد در نظام تأمین اجتماعی است، در حالی که شمارهٔ عضویت (numéro d'adhérent) شناسهٔ پروندهٔ فرد در صندوق بیمه (CPAM) است و ممکن است در تغییر صندوق تغییر کند." } },
-        { "@type": "Question", "name": "آیا دانشجوی ایرانی در فرانسه بیمهٔ درمانی دارد؟", "acceptedAnswer": { "@type": "Answer", "text": "دانشجویان ثبت‌نام‌شده در مؤسسهٔ آموزش عالی فرانسه معمولاً زیر پوشش بیمهٔ درمانی دانشجویی قرار می‌گیرند و پس از ثبت‌نام پروندهٔ خود را در صندوق مربوط تشکیل می‌دهند. جزئیات و مدارک را باید در ameli.fr و سایت مؤسسه بررسی کرد." } },
-        { "@type": "Question", "name": "هزینهٔ ویزیت پزشک عمومی چقدر است؟", "acceptedAnswer": { "@type": "Answer", "text": "تعرفهٔ ویزیت پزشک بر اساس نرخ‌های مصوب رسمی تعیین می‌شود و هر سال قابل تغییر است. بیمهٔ پایه درصدی از این تعرفه را می‌پردازد و باقی‌مانده بر عهدهٔ بیمار یا بیمهٔ تکمیلی است. نرخ جاری را در ameli.fr بررسی کنید." } }
+        {
+          "@type": "Question",
+          "name": "آیا کارت ویتال جایگزین بیمهٔ تکمیلی است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر. کارت ویتال سند بیمهٔ پایه (Assurance Maladie) است و بخشی از هزینهٔ درمان را بر اساس تعرفهٔ رسمی پوشش می‌دهد. باقی‌ماندهٔ هزینه معمولاً با بیمهٔ تکمیلی (mutuelle) یا پرداخت شخصی جبران می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "بدون کارت ویتال می‌توان درمان دریافت کرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. تا صدور کارت، گواهی حقوق (attestation de droits) که از حساب ameli دریافت می‌شود سند معتبر پوشش است. شمارهٔ تأمین اجتماعی و شمارهٔ عضویت، مبنای تشکیل پرونده و صورتحساب درمانی هستند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تفاوت شمارهٔ تأمین اجتماعی و شمارهٔ عضویت چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "شمارهٔ تأمین اجتماعی (NIR) شناسهٔ دائمی فرد در نظام تأمین اجتماعی است، در حالی که شمارهٔ عضویت (numéro d'adhérent) شناسهٔ پروندهٔ فرد در صندوق بیمه (CPAM) است و ممکن است در تغییر صندوق تغییر کند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا دانشجوی ایرانی در فرانسه بیمهٔ درمانی دارد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "دانشجویان ثبت‌نام‌شده در مؤسسهٔ آموزش عالی فرانسه معمولاً زیر پوشش بیمهٔ درمانی دانشجویی قرار می‌گیرند و پس از ثبت‌نام پروندهٔ خود را در صندوق مربوط تشکیل می‌دهند. جزئیات و مدارک را باید در ameli.fr و سایت مؤسسه بررسی کرد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هزینهٔ ویزیت پزشک عمومی چقدر است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تعرفهٔ ویزیت پزشک بر اساس نرخ‌های مصوب رسمی تعیین می‌شود و هر سال قابل تغییر است. بیمهٔ پایه درصدی از این تعرفه را می‌پردازد و باقی‌مانده بر عهدهٔ بیمار یا بیمهٔ تکمیلی است. نرخ جاری را در ameli.fr بررسی کنید."
+          }
+        }
       ]
     }
   ]
@@ -291,7 +363,7 @@
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
         <li><a href="https://www.ameli.fr" rel="nofollow noopener" target="_blank">ameli.fr</a><small>پورتال رسمی بیمهٔ سلامت فرانسه — پوشش‌ها، پرونده و کارت ویتال</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای رسمی رویه‌های اداری و شرایط پوشش</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>راهنمای رسمی رویه‌های اداری و شرایط پوشش</small></li>
         <li><a href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">Légifrance</a><small>متن قوانین تأمین اجتماعی و بیمهٔ درمانی</small></li>
         <li><a href="https://www.urssaf.fr" rel="nofollow noopener" target="_blank">urssaf.fr</a><small>سازمان تأمین اجتماعی و مشارکت‌های اجتماعی</small></li>
         <li><a href="https://www.securite-sociale.fr" rel="nofollow noopener" target="_blank">securite-sociale.fr</a><small>ساختار و اطلاعات کلی نظام تأمین اجتماعی</small></li>
@@ -319,29 +391,54 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="hesab-banki-france.html">
-            <span class="kicker">امور مالی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-hesab-banki-france.webp" width="600" height="400" alt="افتتاح حساب بانکی در فرانسه — عکس: Florent Pécassou (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />امور مالی</span>
             <h3>افتتاح حساب بانکی در فرانسه</h3>
             <p>مدارک، RIB و گره اثبات آدرس برای تازه‌واردها.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="zendegi-dar-france.html">
-            <span class="kicker">زندگی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-zendegi-dar-france.webp" width="600" height="400" alt="زندگی در فرانسه؛ راهنمای استقرار — عکس: Rmrfstar (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />زندگی</span>
             <h3>زندگی در فرانسه؛ راهنمای استقرار</h3>
             <p>مسکن، حمل‌ونقل، مدارس و هزینه‌های واقعی ماه اول.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="eqamat-tahsili-france.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-tahsili-france.webp" width="600" height="400" alt="اقامت تحصیلی فرانسه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>اقامت تحصیلی فرانسه</h3>
             <p>Campus France، تمکن مالی، کار دانشجویی و APS.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="titre-de-sejour-ofii.html">
-            <span class="kicker">امور اداری</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-titre-de-sejour-ofii.webp" width="600" height="400" alt="Titre de séjour و OFII — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />امور اداری</span>
             <h3>Titre de séjour و OFII</h3>
             <p>اعتبارسنجی ویزا، وقت پرفکتور و تمدید اقامت.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
+          <a class="art-card" href="bime-darmani-chera-zarar.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-bime-darmani-chera-zarar.webp" width="600" height="400" alt="بیمه درمانی؛ چرا بعضی‌ها ضرر می‌کنند؟ — عکس: NordhornerII (CC BY-SA 3.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />سلامت</span>
+            <h3>بیمه درمانی؛ چرا بعضی‌ها ضرر می‌کنند؟</h3>
+            <p>شکاف‌های پوشش، تأخیر پرونده و اشتباه‌های پرهزینه.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="daramed-lazem-elhaq-khanevade.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daramed-lazem-elhaq-khanevade.webp" width="600" height="400" alt="درآمد لازم برای الحاق خانواده چگونه محاسبه می‌شود؟ — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />خانواده</span>
+            <h3>درآمد لازم برای الحاق خانواده چگونه محاسبه می‌شود؟</h3>
+            <p>۱۰۰٪ تا ۱۲۰٪ حداقل دستمزد با ارقام ۲۰۲۶ و مثال‌ها.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="tamdid-eqamat-chandsale-azmoon-civique.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamdid-eqamat-chandsale-azmoon-civique.webp" width="600" height="400" alt="تمدید کارت اقامت چندساله: آیا آزمون مدنی دوباره لازم است؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تمدید</span>
+            <h3>تمدید کارت اقامت چندساله: آیا آزمون مدنی دوباره لازم است؟</h3>
+            <p>تمدید با همان دلیل بدون آزمون؛ تغییر دلیل شرایط دیگری دارد.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+
         </div>
       </section>
 

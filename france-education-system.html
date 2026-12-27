@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>سیستم آموزش فرانسه | از مهدکودک تا دانشگاه و grandes écoles</title>
 <meta name="description" content="ساختار آموزش فرانسه از مهدکودک و دبستان تا baccalauréat و آموزش عالی: دانشگاه دولتی، grandes écoles، BTS و کارآموزی، به‌همراه ثبت‌نام و مدارک." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="ساختار آموزش فرانسه از مهدکودک و دبستان تا baccalauréat و آموزش عالی: دانشگاه دولتی، grandes écoles، BTS و کارآموزی." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,26 +37,91 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/france-education-system.html" },
-      "about": ["آموزش در فرانسه", "baccalauréat", "آموزش عالی فرانسه"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/france-education-system.html"
+      },
+      "about": [
+        "آموزش در فرانسه",
+        "baccalauréat",
+        "آموزش عالی فرانسه"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/blog.html" },
-        { "@type": "ListItem", "position": 3, "name": "سیستم آموزش فرانسه", "item": "https://france-iran.ir/france-education-system.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "سیستم آموزش فرانسه",
+          "item": "https://france-iran.ir/france-education-system.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "تحصیل در فرانسه از چه سنی اجباری است؟", "acceptedAnswer": { "@type": "Answer", "text": "آموزش در فرانسه از سه سالگی و از دورهٔ maternelle اجباری است و تا پایان دورهٔ دبیرستان یا هجده‌سالگی ادامه دارد. ثبت‌نام در مدرسهٔ دولتی از طریق شهرداری (mairie) و بر اساس محدودهٔ مدرسه انجام می‌شود." } },
-        { "@type": "Question", "name": "تفاوت دانشگاه دولتی و grande école چیست؟", "acceptedAnswer": { "@type": "Answer", "text": "دانشگاه دولتی (université) پذیرش نسبتاً بازتری دارد و مدارک LMD یعنی licence، master و doctorat را ارائه می‌دهد. grandes écoles مؤسسه‌های گزینشی‌اند که معمولاً پس از دورهٔ آماده‌سازی و آزمون ورودی پذیرش می‌کنند و بیشتر در مهندسی، مدیریت و علوم سیاسی شناخته می‌شوند." } },
-        { "@type": "Question", "name": "آیا با دیپلم ایران می‌توان در فرانسه ثبت‌نام کرد؟", "acceptedAnswer": { "@type": "Answer", "text": "بله، اما پذیرش و سطح ورود به ارزیابی پرونده و معادل‌سازی مدرک بستگی دارد. برای مسیرهای رسمی، رویهٔ Campus France و در صورت نیاز ارزیابی مدارک از طریق ENIC-NARIC بررسی می‌شود." } },
-        { "@type": "Question", "name": "تحصیل در فرانسه رایگان است؟", "acceptedAnswer": { "@type": "Answer", "text": "تحصیل در دانشگاه دولتی هزینهٔ نسبتاً پایینی دارد اما رایگان نیست؛ شهریه، هزینهٔ خدمات دانشگاهی و هزینهٔ زندگی باید محاسبه شود. مبلغ شهریه برای دانشجویان غیراروپایی به‌صورت ملی تعیین می‌شود و باید از منبع رسمی همان سال بررسی گردد." } }
+        {
+          "@type": "Question",
+          "name": "تحصیل در فرانسه از چه سنی اجباری است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آموزش در فرانسه از سه سالگی و از دورهٔ maternelle اجباری است و تا پایان دورهٔ دبیرستان یا هجده‌سالگی ادامه دارد. ثبت‌نام در مدرسهٔ دولتی از طریق شهرداری (mairie) و بر اساس محدودهٔ مدرسه انجام می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تفاوت دانشگاه دولتی و grande école چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "دانشگاه دولتی (université) پذیرش نسبتاً بازتری دارد و مدارک LMD یعنی licence، master و doctorat را ارائه می‌دهد. grandes écoles مؤسسه‌های گزینشی‌اند که معمولاً پس از دورهٔ آماده‌سازی و آزمون ورودی پذیرش می‌کنند و بیشتر در مهندسی، مدیریت و علوم سیاسی شناخته می‌شوند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا با دیپلم ایران می‌توان در فرانسه ثبت‌نام کرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله، اما پذیرش و سطح ورود به ارزیابی پرونده و معادل‌سازی مدرک بستگی دارد. برای مسیرهای رسمی، رویهٔ Campus France و در صورت نیاز ارزیابی مدارک از طریق ENIC-NARIC بررسی می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تحصیل در فرانسه رایگان است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تحصیل در دانشگاه دولتی هزینهٔ نسبتاً پایینی دارد اما رایگان نیست؛ شهریه، هزینهٔ خدمات دانشگاهی و هزینهٔ زندگی باید محاسبه شود. مبلغ شهریه برای دانشجویان غیراروپایی به‌صورت ملی تعیین می‌شود و باید از منبع رسمی همان سال بررسی گردد."
+          }
+        }
       ]
     }
   ]
@@ -260,7 +324,7 @@
         <li><a href="https://www.education.gouv.fr" rel="nofollow noopener" target="_blank">education.gouv.fr</a><small>وزارت آموزش ملی — برنامه‌ها، تقویم و ساختار مدارس</small></li>
         <li><a href="https://www.enseignementsup-recherche.gouv.fr" rel="nofollow noopener" target="_blank">enseignementsup-recherche.gouv.fr</a><small>وزارت آموزش عالی و پژوهش</small></li>
         <li><a href="https://www.campusfrance.org" rel="nofollow noopener" target="_blank">campusfrance.org</a><small>رویهٔ پذیرش دانشجویان بین‌المللی و فهرست برنامه‌ها</small></li>
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>ثبت‌نام مدارس و رویه‌های خانواده</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>ثبت‌نام مدارس و رویه‌های خانواده</small></li>
         <li><a href="https://www.francecompetences.fr" rel="nofollow noopener" target="_blank">francecompetences.fr</a><small>ثبت رسمی عنوان‌ها و گواهی‌های حرفه‌ای (RNCP)</small></li>
         <li><a href="https://www.legifrance.gouv.fr" rel="nofollow noopener" target="_blank">Légifrance</a><small>متن رسمی قانون آموزش</small></li>
       </ul>
@@ -287,28 +351,52 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="eqamat-tahsili-france.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-tahsili-france.webp" width="600" height="400" alt="اقامت تحصیلی فرانسه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>اقامت تحصیلی فرانسه</h3>
             <p>از Campus France تا ویزای دانشجویی و APS.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-study-cost.html">
-            <span class="kicker">مالی</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-study-cost.webp" width="600" height="400" alt="هزینهٔ تحصیل در فرانسه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مالی</span>
             <h3>هزینهٔ تحصیل در فرانسه</h3>
             <p>شهریه، زندگی و بورس‌ها.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-study-in-english.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-study-in-english.webp" width="600" height="400" alt="تحصیل انگلیسی‌زبان در فرانسه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>تحصیل انگلیسی‌زبان در فرانسه</h3>
             <p>رشته‌ها، دانشگاه‌ها و محدودیت‌ها.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="blog.html">
-            <span class="kicker">مقالات</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-blog.webp" width="600" height="400" alt="همهٔ مقاله‌های فرانسه‌نشین — عکس: Arthur Weidmann (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />مقالات</span>
             <h3>همهٔ مقاله‌های فرانسه‌نشین</h3>
             <p>فرانسه، مهاجرت، تحصیل، اقتصاد و ایرانیان.</p>
             <span class="foot"><span>📝 فهرست</span></span>
+          </a>
+          <a class="art-card" href="tamkon-mali-daneshjoo-france-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-tamkon-mali-daneshjoo-france-2026.webp" width="600" height="400" alt="دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>دانشجوی ایرانی در فرانسه: اثبات تمکن مالی ماهانه</h3>
+            <p>مبلغ ۸۹۱٫۸۰ یورو از دسامبر ۲۰۲۶ و مدارک مورد قبول.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="vizay-daneshjooi-vls-ts-tamdid.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-vizay-daneshjooi-vls-ts-tamdid.webp" width="600" height="400" alt="ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید — عکس: Jmex (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
+            <h3>ویزای بلندمدت دانشجویی: مدت اعتبار و مسیر تمدید</h3>
+            <p>VLS-TS، اعتبارسنجی سه‌ماهه و تمدید در ANEF.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="rahnamaye-azmoon-civique-40-soal.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-rahnamaye-azmoon-civique-40-soal.webp" width="600" height="400" alt="راهنمای عملی آزمون مدنی: ۴۰ سؤال و نیاز به ۳۲ پاسخ درست — عکس: Chabe01 (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />آزمون</span>
+            <h3>راهنمای عملی آزمون مدنی: ۴۰ سؤال و نیاز به ۳۲ پاسخ درست</h3>
+            <p>ساختار، موضوع سؤال‌ها، ثبت‌نام و برنامهٔ آماده‌سازی.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
           </a>
         </div>
       </section>

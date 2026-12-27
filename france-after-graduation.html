@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>پس از فارغ‌التحصیلی در فرانسه | APS، کار و تغییر وضعیت</title>
 <meta name="description" content="بعد از پایان تحصیل در فرانسه چه می‌شود؟ APS، شرایط و زمان‌بندی، تغییر وضعیت به اقامت کاری و اشتباهاتی که پرونده را نابود می‌کند." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="بعد از پایان تحصیل در فرانسه چه می‌شود؟ APS، شرایط و زمان‌بندی، تغییر وضعیت به اقامت کاری و اشتباهاتی که پرونده را نابود می‌کند." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -37,26 +36,124 @@
       "description": "مسیر قانونی پس از پایان تحصیل در فرانسه: اقامت موقت APS، جست‌وجوی کار، تغییر وضعیت به اقامت کاری و اشتباهات رایج.",
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
-      "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/france-after-graduation.html" },
-      "about": ["APS France", "تغییر وضعیت اقامت", "اقامت تحصیلی فرانسه"]
+      "dateModified": "2026-12-27",
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/france-after-graduation.html"
+      },
+      "about": [
+        "APS France",
+        "تغییر وضعیت اقامت",
+        "اقامت تحصیلی فرانسه"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/blog.html" },
-        { "@type": "ListItem", "position": 3, "name": "پس از فارغ‌التحصیلی", "item": "https://france-iran.ir/france-after-graduation.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "پس از فارغ‌التحصیلی",
+          "item": "https://france-iran.ir/france-after-graduation.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "APS چیست و چه مدت اعتبار دارد؟", "acceptedAnswer": { "@type": "Answer", "text": "APS یا autorisation provisoire de séjour، اقامت موقت و کوتاه‌مدتی است که به برخی دانشجویان پس از فارغ‌التحصیلی اجازه می‌دهد در فرانسه بمانند و کار پیدا کنند. اینکه چه مدارکی واجد شرایط است، مدت دقیق اعتبار و امکان تمدید، در مقررات تعیین می‌شود و باید در زمان درخواست از پرفکتور و service-public.fr بررسی شود." } },
-        { "@type": "Question", "name": "با APS می‌توان بدون محدودیت کار کرد؟", "acceptedAnswer": { "@type": "Answer", "text": "APS وضعیت اقامت موقت با هدف جست‌وجوی کار یا راه‌اندازی فعالیت است و اجازهٔ کار آن مشروط و محدود است؛ کار تمام‌وقت با قرارداد دائمی معمولاً نیازمند تغییر وضعیت به کارت اقامت کاری است. شرایط دقیق را باید در زمان درخواست از منبع رسمی گرفت." } },
-        { "@type": "Question", "name": "اگر کار پیدا کردم، چه زمانی تغییر وضعیت را شروع کنم؟", "acceptedAnswer": { "@type": "Answer", "text": "به‌محض داشتن پیشنهاد کاری جدی و پیش از شروع به کار. تغییر وضعیت به اقامت کاری روند اداری جداگانه‌ای دارد که کارفرما هم در آن نقش دارد؛ شروع کار پیش از صدور مجوز، وضعیت شما را غیرقانونی می‌کند و پروندهٔ بعدی را به‌شدت تضعیف می‌کند." } }
+        {
+          "@type": "Question",
+          "name": "APS چیست و چه مدت اعتبار دارد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "APS یا autorisation provisoire de séjour اقامت موقت و کوتاه‌مدتی است که به برخی دانشجویان پس از فارغ‌التحصیلی اجازه می‌دهد در فرانسه بمانند و کار پیدا کنند. در رویهٔ امروز این اقامت بیشتر با نام RECE و برای یک سال شناخته می‌شود؛ اینکه کدام مدرک واجد شرایط است و مدت دقیق آن چقدر است باید در زمان درخواست از پرفکتور و service-public.fr بررسی شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "با APS یا RECE می‌توان بدون محدودیت کار کرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر. اجازهٔ کار آن مشروط است؛ اگر شغل با رشتهٔ تحصیلی مرتبط باشد و حقوق به آستانهٔ اعلام‌شده برسد، محدودیت سقف کار دانشجویی اعمال نمی‌شود، اما کار تمام‌وقت دائم معمولاً نیازمند تغییر وضعیت به کارت اقامت کاری است. مفاد سند اقامتی خود را دقیق بخوانید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چه زمانی درخواست تغییر وضعیت بدهم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "به‌محض داشتن پیشنهاد کاری رسمی و پیش از شروع کار. کارفرما هم در این روند نقش دارد و باید مدارک شرکت و درخواست مجوز کار را ارائه دهد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اگر کار پیدا نکردم چه می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "گزینه‌ها به وضعیت شما بستگی دارد: ادامهٔ تحصیل، مسیرهای پژوهشی، پروژهٔ اقتصادی یا بازگشت برنامه‌ریزی‌شده. مهم این است که پیش از پایان اعتبار اقامت، تصمیم و اقدام قانونی گرفته شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا مدرک ایرانی به‌کار می‌آید؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "برای ارزش‌گذاری سطح، گواهی ENIC-NARIC France را بگیرید؛ برای مشاغل تنظیم‌شده مانند پزشکی و وکالت مجوز حرفه‌ای جداگانه لازم است. جزئیات را در راهنمای بازار کار فرانسه بخوانید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "RECE با APS چه تفاوتی دارد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "APS نام قدیمی‌تر اقامت موقت پس از تحصیل است و RECE نام کارت یک‌سالهٔ جست‌وجوی کار یا ایجاد کسب‌وکار که امروز در رویهٔ اداری به‌کار می‌رود. شرایط اصلی آن مدرک فوق‌لیسانس یا معادل در ۱۲ ماه اخیر، عدم امکان تمدید و اجازهٔ کار مشروط است؛ جزئیات را از منبع رسمی بگیرید."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا با مدرک لیسانس معمولی می‌توان RECE گرفت؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "معمولاً خیر؛ RECE برای دارندگان مدرک فوق‌لیسانس، لیسانس حرفه‌ای یا معادل آن است که مدرک را در ۱۲ ماه اخیر گرفته باشند. دارندگان مدارک دیگر می‌توانند مسیر تغییر وضعیت با قرارداد کاری یا مشاغل کم‌متقاضی را بررسی کنند و شرط دقیق را از منبع رسمی بپرسند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا RECE قابل تمدید است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر، کارت RECE یک‌ساله است و تمدید نمی‌شود. هدف آن است که در همان یک سال شغل مرتبط پیدا کنید یا کسب‌وکار راه بیندازید و سپس وضعیت را به کارت اقامت مناسب تغییر دهید."
+          }
+        }
       ]
     }
   ]
@@ -151,7 +248,7 @@
       <div class="artmeta">
         <span>📅 انتشار: دسامبر ۲۰۲۶</span>
         <span>🔄 آخرین بازبینی: دسامبر ۲۰۲۶</span>
-        <span>⏱️ زمان مطالعه: حدود ۱۱ دقیقه</span>
+        <span>⏱️ زمان مطالعه: حدود ۱۶ دقیقه</span>
         <span class="ok">✅ اعتبارسنجی با منابع رسمی</span>
       </div>
 
@@ -165,11 +262,13 @@
         <ol>
           <li><a href="#window">پنجرهٔ زمانی پس از تحصیل</a></li>
           <li><a href="#aps">APS چیست و برای چه کسی است؟</a></li>
+          <li><a href="#rece">APS یا RECE؟ نام تازه و شرایط امروزی</a></li>
           <li><a href="#timing">زمان‌بندی درست درخواست</a></li>
           <li><a href="#change">تغییر وضعیت به اقامت کاری</a></li>
           <li><a href="#employer">نقش کارفرما در پرونده</a></li>
           <li><a href="#work">در دورهٔ APS چه کاری مجاز است؟</a></li>
           <li><a href="#alternatives">مسیرهای دیگر</a></li>
+          <li><a href="#files">پروندهٔ اداری و مدارک</a></li>
           <li><a href="#mistakes">اشتباهاتی که پرونده را نابود می‌کند</a></li>
           <li><a href="#faq">پرسش‌های متداول</a></li>
           <li><a href="#sources">منابع رسمی</a></li>
@@ -188,11 +287,14 @@
         <p>ماندن پس از انقضای کارت اقامت بدون درخواست به‌موقع، شما را در وضعیت غیرقانونی قرار می‌دهد. این وضعیت نه‌تنها مانع تغییر وضعیت می‌شود، بلکه پرونده‌های بعدی — از جمله درخواست‌های خانوادگی و بلندمدت — را سال‌ها تحت تأثیر قرار می‌دهد.</p>
       </div>
 
+      <p>تاریخ‌هایی که باید در تقویم علامت بزنید سه‌تاست: تاریخ دفاع یا اعلام نتیجهٔ پایان تحصیل، تاریخ انقضای کارت اقامت، و دو ماه پیش از انقضای کارت که بهترین زمان ثبت درخواست است. اگر این سه تاریخ را در یک کاغذ بنویسید و کنار آن بنویسید «برای هر مسیر چه مدرکی لازم است»، نیمی از استرس ماه‌های آخر از بین می‌رود.</p>
+      <p>یک نکتهٔ مهم را از ابتدا بدانید: وضعیت دانشجویی برای <strong>تحصیل</strong> صادر شده است و پایان تحصیل، پایان خودکار آن نیست؛ اما مبنای آن عوض می‌شود. بعضی دانشجویان گمان می‌کنند تا زمانی که در فرانسه «مشغول» هستند کارت آن‌ها معتبر است، در حالی که اعتبار کارت به تاریخ درج‌شده روی آن بستگی دارد، نه به برنامهٔ شخصی.</p>
+
       <h2 id="aps">APS چیست و برای چه کسی است؟</h2>
       <p><span class="ltr">APS</span> یا <span class="ltr">autorisation provisoire de séjour</span> یک اقامت موقت است که پس از فارغ‌التحصیلی به برخی دانشجویان اجازه می‌دهد در فرانسه بمانند تا کار پیدا کنند یا فعالیت اقتصادی راه بیندازند. دو نکته را باید دقیق فهمید:</p>
       <ul>
         <li><strong>APS جایگزین اقامت کاری نیست.</strong> یک وضعیت گذرا با هدف مشخص است؛ اگر کار پیدا کنید، باید وضعیت را به کارت اقامت متناسب تغییر دهید.</li>
-        <li><strong>شرایط، سطح مدرک و مدت آن در مقررات تعیین می‌شود</strong> و می‌تواند تغییر کند. مدت دقیق، مدارک لازم، امکان تمدید و اجازهٔ کار آن را در زمان درخواست از پرفکتور و <a class="inline ltr" href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> بگیرید.</li>
+        <li><strong>شرایط، سطح مدرک و مدت آن در مقررات تعیین می‌شود</strong> و می‌تواند تغییر کند. مدت دقیق، مدارک لازم، امکان تمدید و اجازهٔ کار آن را در زمان درخواست از پرفکتور و <a class="inline ltr" href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> بگیرید.</li>
       </ul>
       <div class="tablewrap">
         <table class="art">
@@ -210,6 +312,22 @@
         </table>
       </div>
 
+      <div class="callout tip">
+        <b>نام‌گذاری تازه</b>
+        <p>در متن‌های اداری و رویهٔ جدید، این اقامت موقت پس از تحصیل بیشتر با نام <span class="ltr">RECE</span> (جست‌وجوی کار یا ایجاد کسب‌وکار) شناخته می‌شود. در این راهنما «APS» را به همان معنا به‌کار می‌بریم؛ اما در فرم‌ها و پورتال ANEF نام دقیق و شرایط جاری را از منبع رسمی بررسی کنید.</p>
+      </div>
+
+      <h2 id="rece">APS یا RECE؟ نام تازه و شرایط امروزی آن</h2>
+      <p>مسیر اقامت موقت پس از تحصیل، امروز بیشتر با عنوان <span class="ltr">RECE</span> شناخته می‌شود: کارت یک‌ساله‌ای برای جست‌وجوی کار یا راه‌اندازی کسب‌وکار، برای فارغ‌التحصیلانی که مدرک فوق‌لیسانس، لیسانس حرفه‌ای یا معادل آن را در ۱۲ ماه اخیر گرفته باشند. این کارت تمدید نمی‌شود؛ فیلم آن یک فرصت یک‌ساله است، نه اقامت بلندمدت.</p>
+      <ul class="check">
+        <li><strong>مدت:</strong> یک سال، غیرقابل تمدید.</li>
+        <li><strong>زمان درخواست:</strong> از حدود دو ماه پیش از انقضای کارت دانشجویی در پورتال ANEF؛ برای متقاضیان خارج از فرانسه، پنجرهٔ زمانی اعلام‌شده در منبع رسمی را بررسی کنید.</li>
+        <li><strong>اجازهٔ کار:</strong> مشروط؛ اگر شغل با رشتهٔ تحصیلی مرتبط باشد و حقوق به آستانهٔ اعلام‌شده برسد، محدودیت سقف کار دانشجویی کنار می‌رود.</li>
+        <li><strong>کسب‌وکار:</strong> در این دوره می‌توانید فعالیت خود را ثبت کنید، به شرط رعایت قواعد ثبت شرکت و فعالیت.</li>
+        <li><strong>هزینه:</strong> بر اساس نوع کارت و دارا بودن کارت معتبر متفاوت است؛ مبلغ روز را از منبع رسمی بگیرید.</li>
+      </ul>
+      <p>شرح کامل مراحل، مبلغ‌ها و تفاوت‌های این مسیر با تغییر مستقیم به وضعیت کارمند را در راهنمای <a class="inline" href="daneshjoo-be-karmand-tabdil-vaziat.html">از دانشجو به کارمند</a> بخوانید.</p>
+
       <h2 id="timing">زمان‌بندی درست؛ گام به گام</h2>
       <div class="timeline">
         <div class="tl"><div class="n">۱</div><div><b>چند ماه پیش از پایان درس</b><div class="fr">Anticipation</div><p>شرایط مسیر خود را بررسی کنید: مدرک، تاریخ انقضا، مدارک زبان و وضعیت مالی.</p></div></div>
@@ -219,6 +337,9 @@
         <div class="tl"><div class="n">۵</div><div><b>تغییر وضعیت با قرارداد</b><div class="fr">Changement de statut</div><p>به‌محض دریافت پیشنهاد رسمی، درخواست تغییر وضعیت را شروع کنید و تا صدور، کار را آغاز نکنید.</p></div></div>
         <div class="tl"><div class="n">۶</div><div><b>دریافت کارت جدید</b><div class="fr">Titre de séjour</div><p>پس از صدور، شرایط کارت (شغل، کارفرما، مدت) را کنترل کنید و از تغییر بدون اطلاع پرهیز کنید.</p></div></div>
       </div>
+
+      <p>در عمل، بررسی پرونده‌ها چند هفته تا چند ماه طول می‌کشد و این زمان از شهری به شهر دیگر تفاوت دارد. تا زمانی که درخواست شما در جریان است، رسید درخواست (<span class="ltr">récépissé</span>) نقش مدرک اقامت موقت را دارد؛ اما این رسید شرایط خود را دارد و برای خروج و بازگشت به فرانسه نباید آن را معادل کارت اقامت فرض کنید. سفر خارج از کشور را پیش از پرسیدن از پرفکتور برنامه‌ریزی نکنید.</p>
+      <p>اگر مدرک شما هنوز صادر نشده و فقط گواهی پایان تحصیل یا ریزنمرات موقت دارید، باز هم می‌توانید پرونده را آغاز کنید؛ اما در بعضی شهرها مدرک نهایی یا گواهی رسمی مؤسسه خواسته می‌شود. این موضوع را از قبل از بخش بین‌الملل دانشگاه بپرسید تا مدرک را به‌موقع و با مهر رسمی بگیرید.</p>
 
       <h2 id="change">تغییر وضعیت به اقامت کاری؛ منطق پرونده</h2>
       <p>تغییر وضعیت (<span class="ltr">changement de statut</span>) یعنی همان شخص، همان اقامت را با هدف جدید ادامه می‌دهد. منطق بررسی معمولاً بر این پایه است:</p>
@@ -230,6 +351,8 @@
       </ul>
       <p>دو مسیر جایگزین را هم بشناسید: <a class="inline" href="passeport-talent.html">Passeport Talent</a> برای پروفایل‌های واجد شرایط (با شرایط درآمدی و دسته‌های مشخص) و <a class="inline" href="visa-kari-france.html">مسیر اقامت کاری</a> برای قرارداد با کارفرمای فرانسوی.</p>
 
+      <p>یک مسیر روشن‌تر برای دارندگان مدرک فوق‌لیسانس وجود دارد: تغییر مستقیم به وضعیت کارمند که در آن قرارداد باید با رشتهٔ تحصیلی مرتبط باشد و حقوق به آستانهٔ اعلام‌شده برسد — در سال ۲۰۲۶ این آستانه ۱٫۵ برابر حداقل دستمزد ناخالص ماهانه، یعنی حدود ۲٬۸۴۶ یورو ناخالص در ماه، اعلام شده است. اگر حقوق کمتر باشد، مسیر مشاغل کم‌متقاضی (<span class="ltr">métiers en tension</span>) ممکن است قابل بررسی باشد. مبنای قانونی و جزئیات روز را از وزارت کار و پورتال ANEF بگیرید.</p>
+
       <h2 id="employer">نقش کارفرما؛ چیزی که دانشجو معمولاً دست‌کم می‌گیرد</h2>
       <p>در فرانسه، استخدام یک تبعهٔ غیراروپایی یک فرایند اداری برای کارفرما هم هست. کارفرمای کوچک ممکن است از این روند بی‌خبر باشد و به همین دلیل پیشنهاد را پس بگیرد. سه کار انجام دهید:</p>
       <ul class="check">
@@ -238,12 +361,18 @@
         <li>زمان‌بندی واقع‌بینانه بدهید؛ وعدهٔ «چند روزه» دادن، اعتماد را از بین می‌برد.</li>
       </ul>
 
+      <p>در سمت کارفرما، معمولاً چند سند لازم است: قرارداد کار، مدارک ثبتی شرکت، اعلامیهٔ استخدام و در برخی موارد درخواست مجوز کار که به نهاد مربوط در وزارت کار (DREETS) فرستاده می‌شود. کارفرمای بزرگ معمولاً واحد منابع انسانی آشنا به این روند دارد؛ در شرکت کوچک، شما هستید که باید این فهرست را آماده کنید و توضیح بدهید. یک روش مفید این است که یک صفحهٔ کوتاه با عنوان «آنچه برای استخدام من لازم است» بنویسید و فهرست مدارک و مرجع رسمی هرکدام را در آن بیاورید.</p>
+      <p>اگر کارفرما نگران زمان باشد، بازهٔ واقع‌بینانه بدهید: از چند هفته تا چند ماه، بسته به شهر و کامل بودن پرونده. وعدهٔ زمان قطعی ندهید؛ اعتماد با صداقت ساخته می‌شود، نه با خوش‌بینی.</p>
+
       <h2 id="work">در دورهٔ APS چه کاری مجاز است و چه کاری نه؟</h2>
       <p>پاسخ کوتاه: <strong>به مقررات همان وضعیت و مفاد سند اقامتی شما بستگی دارد</strong>. قاعدهٔ طلایی این است که هر کار درآمدی باید بر پایهٔ مجوز مشخص باشد. کار پاره‌وقت، کار موقت و کار تمام‌وقت سه وضعیت متفاوت‌اند و اجازهٔ یکی، مجوز دیگری نیست.</p>
       <div class="callout law">
         <b>مبنای قانونی</b>
         <p>شرایط اقامت و کار اتباع خارجی در <span class="ltr">CESEDA</span> آمده است. متن به‌روز را در <a class="inline ltr" href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070158/" rel="nofollow noopener" target="_blank">Légifrance</a> و رویهٔ عملی را در پورتال پرفکتور و ANEF ببینید.</p>
       </div>
+
+      <p>برای روشن‌تر شدن، سه وضعیت را از هم جدا کنید. در <strong>وضعیت دانشجویی</strong>، سقف قانونی کار سالانه ۹۶۴ ساعت است و خوداشتغالی مجاز نیست. در <strong>دورهٔ RECE</strong>، اگر شغل با رشتهٔ تحصیلی مرتبط باشد و حقوق به آستانهٔ ۱٫۵ برابر حداقل دستمزد برسد، سقف ۹۶۴ ساعت اعمال نمی‌شود. در <strong>وضعیت کارمند</strong>، کار فقط برای شغل و کارفرمای اعلام‌شده مجاز است و تغییر کارفرما قواعد خودش را دارد. هر بار که وضعیت شما عوض می‌شود، سند اقامتی جدید را کامل بخوانید و در صورت ابهام از پرفکتور بپرسید.</p>
+      <p>یک اشتباه پرتکرار این است که دانشجو در دورهٔ دانشجویی خوداشتغالی (فریلنسری یا فروش آنلاین) راه می‌اندازد بدون اینکه بداند این کار در وضعیت دانشجویی مجاز نیست. راه درست، بررسی وضعیت مناسب مانند خوداشتغالی و دریافت مجوز پیش از شروع فعالیت است: <a class="inline" href="auto-entrepreneur-france.html">راهنمای خوداشتغالی در فرانسه</a>.</p>
 
       <h2 id="alternatives">مسیرهای دیگر پس از تحصیل</h2>
       <ul>
@@ -252,6 +381,21 @@
         <li><strong>راه‌اندازی کسب‌وکار:</strong> اگر پروژهٔ اقتصادی قابل دفاعی دارید، مسیر خوداشتغالی یا کارآفرینی را بررسی کنید. <a class="inline" href="iranian-business-france.html">مقالهٔ کسب‌وکارهای ایرانی</a></li>
         <li><strong>بازگشت برنامه‌ریزی‌شده:</strong> گاهی بازگشت با تجربهٔ کاری و مدرک فرانسوی، مسیر بهتری برای پروندهٔ بعدی است تا ماندن در وضعیت مبهم.</li>
       </ul>
+
+      <p>انتخاب میان این مسیرها به دو چیز بستگی دارد: مدرک شما و اینکه در ۱۲ ماه آینده واقعاً چه کاری می‌خواهید بکنید. اگر هنوز نمی‌دانید، گزینه‌هایی مانند RECE یا ادامهٔ تحصیل که «زمان می‌خرند» را با برنامهٔ مشخص انتخاب کنید؛ نه به‌عنوان به تعویق انداختن تصمیم. در هر صورت، پیش از پایان کارت فعلی باید درخواست شما ثبت شده باشد.</p>
+
+      <h2 id="files">پروندهٔ اداری و مدارک؛ چه چیزی را از کجا بگیریم</h2>
+      <p>کیفیت پرونده در این مرحله به‌اندازهٔ نوع مدرک اهمیت دارد. پروندهٔ مرتب، بررسی را سریع‌تر و شک را کمتر می‌کند. فهرست زیر را به‌عنوان چارچوب پایه در نظر بگیرید و آن را با فهرست دقیق همان شهر تطبیق دهید:</p>
+      <ul class="check">
+        <li><strong>گذرنامه و کارت اقامت فعلی:</strong> با تاریخ‌های معتبر و نسخهٔ تمام صفحات مهم.</li>
+        <li><strong>مدرک تحصیل یا گواهی پایان تحصیل:</strong> ترجمهٔ رسمی مدارک ایرانی و ریزنمرات در صورت نیاز.</li>
+        <li><strong>سند مالی:</strong> صورت‌حساب بانکی چندماهه، قرارداد کار یا اسناد بورس.</li>
+        <li><strong>قرارداد یا پیش‌نویس قرارداد کاری:</strong> با شرح وظیفه، دستمزد و مدت.</li>
+        <li><strong>رزومه و انگیزه‌نامه:</strong> کوتاه، دقیق و هم‌خوان با مسیر انتخابی.</li>
+        <li><strong>مدارک مسکن:</strong> قرارداد اجاره یا گواهی اقامت.</li>
+        <li><strong>عکس‌های استاندارد و رسیدهای پرداخت:</strong> مطابق راهنمای همان پورتال.</li>
+      </ul>
+      <p>همهٔ مدارک را از ابتدای تحصیل اسکن و در یک پوشهٔ ابری شخصی نگه دارید. وقتی پرونده‌ای برمی‌گردد و باید در چند روز تکمیل شود، تفاوت میان کسی که آرشیو دارد و کسی که ندارد، چند هفته زمان است. برای جزئیات ترجمه و تأیید مدارک، راهنمای <a class="inline" href="tarjome-rasmi-madarek-france.html">ترجمهٔ رسمی مدارک</a> را ببینید.</p>
 
       <h2 id="mistakes">اشتباهاتی که پرونده را نابود می‌کند</h2>
       <ul class="check">
@@ -263,18 +407,23 @@
         <li>نداشتن نسخهٔ اسکن‌شدهٔ همهٔ مدارک؛ بازسازی پرونده بدون آرشیو، زمان‌بر و پرخطاست.</li>
       </ul>
 
+      <p>یک اشتباه دیگر که کمتر دیده می‌شود: تغییر آدرس یا شمارهٔ تماس و اطلاع ندادن به پرفکتور. نامه‌های اداری به آدرس ثبت‌شده فرستاده می‌شوند و یک نامهٔ نیامده می‌تواند به معنی از دست رفتن یک مهلت باشد. آدرس خود را در پورتال به‌روز نگه دارید و ایمیل‌های پورتال ANEF را — از جمله پوشهٔ هرزنامه — مرتب کنترل کنید.</p>
+
       <h2 id="faq">پرسش‌های متداول</h2>
       <div class="faq">
-        <details class="q"><summary>APS چیست و چه مدت اعتبار دارد؟</summary><p>اقامت موقت برای ماندن پس از تحصیل با هدف جست‌وجوی کار یا راه‌اندازی فعالیت. مدت و شرایط آن در مقررات تعیین می‌شود و باید در زمان درخواست از پرفکتور و service-public.fr بررسی شود.</p></details>
-        <details class="q"><summary>با APS می‌توان بدون محدودیت کار کرد؟</summary><p>خیر. اجازهٔ کار آن مشروط است و کار تمام‌وقت با قرارداد دائمی معمولاً نیازمند تغییر وضعیت به اقامت کاری است. مفاد سند اقامتی خود را دقیق بخوانید.</p></details>
-        <details class="q"><summary>چه زمانی درخواست تغییر وضعیت بدهم؟</summary><p>به‌محض داشتن پیشنهاد کاری رسمی و پیش از شروع کار. کارفرما هم در این روند نقش دارد و باید مدارک شرکت را ارائه دهد.</p></details>
+        <details class="q"><summary>APS چیست و چه مدت اعتبار دارد؟</summary><p>APS یا autorisation provisoire de séjour اقامت موقت و کوتاه‌مدتی است که به برخی دانشجویان پس از فارغ‌التحصیلی اجازه می‌دهد در فرانسه بمانند و کار پیدا کنند. در رویهٔ امروز این اقامت بیشتر با نام RECE و برای یک سال شناخته می‌شود؛ اینکه کدام مدرک واجد شرایط است و مدت دقیق آن چقدر است باید در زمان درخواست از پرفکتور و service-public.fr بررسی شود.</p></details>
+        <details class="q"><summary>با APS یا RECE می‌توان بدون محدودیت کار کرد؟</summary><p>خیر. اجازهٔ کار آن مشروط است؛ اگر شغل با رشتهٔ تحصیلی مرتبط باشد و حقوق به آستانهٔ اعلام‌شده برسد، محدودیت سقف کار دانشجویی اعمال نمی‌شود، اما کار تمام‌وقت دائم معمولاً نیازمند تغییر وضعیت به کارت اقامت کاری است. مفاد سند اقامتی خود را دقیق بخوانید.</p></details>
+        <details class="q"><summary>چه زمانی درخواست تغییر وضعیت بدهم؟</summary><p>به‌محض داشتن پیشنهاد کاری رسمی و پیش از شروع کار. کارفرما هم در این روند نقش دارد و باید مدارک شرکت و درخواست مجوز کار را ارائه دهد.</p></details>
         <details class="q"><summary>اگر کار پیدا نکردم چه می‌شود؟</summary><p>گزینه‌ها به وضعیت شما بستگی دارد: ادامهٔ تحصیل، مسیرهای پژوهشی، پروژهٔ اقتصادی یا بازگشت برنامه‌ریزی‌شده. مهم این است که پیش از پایان اعتبار اقامت، تصمیم و اقدام قانونی گرفته شود.</p></details>
-        <details class="q"><summary>آیا مدرک ایرانی به‌کار می‌آید؟</summary><p>برای ارزش‌گذاری سطح، گواهی ENIC-NARIC France را بگیرید؛ برای مشاغل تنظیم‌شده (پزشکی، وکالت و…) مجوز حرفه‌ای جداگانه لازم است. جزئیات در <a class="inline" href="france-job-market.html">بازار کار فرانسه</a>.</p></details>
+        <details class="q"><summary>آیا مدرک ایرانی به‌کار می‌آید؟</summary><p>برای ارزش‌گذاری سطح، گواهی ENIC-NARIC France را بگیرید؛ برای مشاغل تنظیم‌شده مانند پزشکی و وکالت مجوز حرفه‌ای جداگانه لازم است. جزئیات را در راهنمای بازار کار فرانسه بخوانید.</p></details>
+        <details class="q"><summary>RECE با APS چه تفاوتی دارد؟</summary><p>APS نام قدیمی‌تر اقامت موقت پس از تحصیل است و RECE نام کارت یک‌سالهٔ جست‌وجوی کار یا ایجاد کسب‌وکار که امروز در رویهٔ اداری به‌کار می‌رود. شرایط اصلی آن مدرک فوق‌لیسانس یا معادل در ۱۲ ماه اخیر، عدم امکان تمدید و اجازهٔ کار مشروط است؛ جزئیات را از منبع رسمی بگیرید.</p></details>
+        <details class="q"><summary>آیا با مدرک لیسانس معمولی می‌توان RECE گرفت؟</summary><p>معمولاً خیر؛ RECE برای دارندگان مدرک فوق‌لیسانس، لیسانس حرفه‌ای یا معادل آن است که مدرک را در ۱۲ ماه اخیر گرفته باشند. دارندگان مدارک دیگر می‌توانند مسیر تغییر وضعیت با قرارداد کاری یا مشاغل کم‌متقاضی را بررسی کنند و شرط دقیق را از منبع رسمی بپرسند.</p></details>
+        <details class="q"><summary>آیا RECE قابل تمدید است؟</summary><p>خیر، کارت RECE یک‌ساله است و تمدید نمی‌شود. هدف آن است که در همان یک سال شغل مرتبط پیدا کنید یا کسب‌وکار راه بیندازید و سپس وضعیت را به کارت اقامت مناسب تغییر دهید.</p></details>
       </div>
 
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویهٔ APS، تغییر وضعیت و مدارک</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>رویهٔ APS، تغییر وضعیت و مدارک</small></li>
         <li><a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="nofollow noopener" target="_blank">ANEF</a><small>پورتال اداری اتباع خارجی برای درخواست و پیگیری</small></li>
         <li><a href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070158/" rel="nofollow noopener" target="_blank">Légifrance — CESEDA</a><small>متن رسمی قانون ورود و اقامت</small></li>
         <li><a href="https://www.campusfrance.org" rel="nofollow noopener" target="_blank">campusfrance.org</a><small>اطلاعات دانشجویان بین‌المللی و مسیرهای پس از تحصیل</small></li>
@@ -303,30 +452,84 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="eqamat-tahsili-france.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-eqamat-tahsili-france.webp" width="600" height="400" alt="اقامت تحصیلی فرانسه — عکس: Jmex (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>اقامت تحصیلی فرانسه</h3>
             <p>از Campus France تا کارت دانشجویی و APS.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-job-market.html">
-            <span class="kicker">اقتصاد</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-job-market.webp" width="600" height="400" alt="بازار کار فرانسه — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقتصاد</span>
             <h3>بازار کار فرانسه</h3>
             <p>مشاغل پرتقاضا، حقوق و مسیر ورود.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="anva-titre-de-sejour.html">
-            <span class="kicker">اقامت</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-anva-titre-de-sejour.webp" width="600" height="400" alt="انواع کارت اقامت فرانسه — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
             <h3>انواع کارت اقامت فرانسه</h3>
             <p>تفاوت VLS-TS، اقامت چندساله و کارت ۱۰ ساله.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-study-cost.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-study-cost.webp" width="600" height="400" alt="هزینهٔ تحصیل در فرانسه — عکس: Mbzt (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>هزینهٔ تحصیل در فرانسه</h3>
             <p>شهریه، زندگی و بورس.</p>
             <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
           </a>
-        </div>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="carte-bleue-europeenne-carte-talent-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-carte-bleue-europeenne-carte-talent-2026.webp" width="600" height="400" alt="کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید — عکس: Holomanga (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید</h3>
+            <p>آستانه‌های حقوق، دسته‌ها، خانواده و مسیر اقامت بلندمدت.</p>
+            <span class="foot"><span>⏱️ ۱۱ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="paziresh-estesnaei-eqamat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-paziresh-estesnaei-eqamat-france.webp" width="600" height="400" alt="پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟</h3>
+            <p>بخشنامهٔ ۲۰۲۵، معیار ۷ سال و اختیاری بودن تصمیم.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+                  <a class="art-card" href="france-education-system.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-education-system.webp" width="600" height="400" alt="سیستم آموزش فرانسه؛ از مهدکودک تا دانشگاه و grandes écoles" loading="lazy" decoding="async" />راهنما</span>
+            <h3>سیستم آموزش فرانسه؛ از مهدکودک تا دانشگاه و grandes écoles</h3>
+            <p>ساختار آموزش فرانسه از مهدکودک و دبستان تا baccalauréat و آموزش عالی: دانشگاه دولتی، grandes écoles، BTS…</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="france-study-in-english.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-study-in-english.webp" width="600" height="400" alt="تحصیل انگلیسی‌زبان در فرانسه؛ رشته‌ها، دانشگاه‌ها و محدودیت‌ها" loading="lazy" decoding="async" />راهنما</span>
+            <h3>تحصیل انگلیسی‌زبان در فرانسه؛ رشته‌ها، دانشگاه‌ها و محدودیت‌ها</h3>
+            <p>تحصیل انگلیسی‌زبان در فرانسه: کدام رشته‌ها و مقاطع، چطور برنامه و اعتبار مدرک را بررسی کنیم، و چرا زبان…</p>
+            <span class="foot"><span>⏱️ ۱۶ دقیقه</span></span>
+          </a>
+          <a class="art-card" href="az-daneshjoo-ta-eqamat-kari.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-az-daneshjoo-ta-eqamat-kari.webp" width="600" height="400" alt="از دانشجو تا اقامت کاری در فرانسه: مسیری که خیلی‌ها نصفه رها می‌کنند" loading="lazy" decoding="async" />راهنما</span>
+            <h3>از دانشجو تا اقامت کاری در فرانسه: مسیری که خیلی‌ها نصفه رها می‌کنند</h3>
+            <p>از اقامت تحصیلی تا کار در فرانسه: APS، تغییر وضعیت به کاری، زمان‌بندی سال آخر و خطاهای پرتکراری که مسیر…</p>
+            <span class="foot"><span>⏱️ ۱۷ دقیقه</span></span>
+          </a>
+</div>
       </section>
 
     </article>

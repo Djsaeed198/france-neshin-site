@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>بازار کار فرانسه | مشاغل پرتقاضا، حقوق و مسیر ورود</title>
 <meta name="description" content="بازار کار فرانسه برای تازه‌واردان: مشاغل دارای کمبود نیرو، تفاوت حقوق ناخالص و خالص، نقش زبان فرانسه و ارزش‌گذاری مدارک ایرانی." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="بازار کار فرانسه برای تازه‌واردان: مشاغل دارای کمبود نیرو، تفاوت حقوق ناخالص و خالص، نقش زبان فرانسه و ارزش‌گذاری مدارک ایرانی." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -38,25 +37,83 @@
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/france-job-market.html" },
-      "about": ["بازار کار فرانسه", "métiers en tension", "حقوق در فرانسه"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/france-job-market.html"
+      },
+      "about": [
+        "بازار کار فرانسه",
+        "métiers en tension",
+        "حقوق در فرانسه"
+      ],
+      "image": "https://france-iran.ir/assets/img/hero-france.jpg"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/blog.html" },
-        { "@type": "ListItem", "position": 3, "name": "بازار کار فرانسه", "item": "https://france-iran.ir/france-job-market.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "بازار کار فرانسه",
+          "item": "https://france-iran.ir/france-job-market.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "بدون زبان فرانسه می‌توان در فرانسه کار پیدا کرد؟", "acceptedAnswer": { "@type": "Answer", "text": "در برخی بخش‌های فنی، مهندسی و فناوری اطلاعات که تیم بین‌المللی دارند امکان‌پذیر است، اما برای اکثر مشاغل خدمات، سلامت و اداری سطح مشخصی از فرانسه لازم است و در پرونده‌های اقامتی هم سطح زبان درخواست می‌شود. کار بدون زبان در مشاغل کم‌مهارت معمولاً به کارهای فیزیکی و پاره‌وقت محدود می‌شود." } },
-        { "@type": "Question", "name": "تفاوت حقوق ناخالص (brut) و خالص (net) چقدر است؟", "acceptedAnswer": { "@type": "Answer", "text": "حقوق ناخالص مبلغ پیش از کسورات است؛ مشارکت‌های اجتماعی و مالیات باعث می‌شوند مبلغ واریزی کمتر شود. نسبت دقیق به سطح درآمد و وضعیت فرد بستگی دارد و باید در برگهٔ حقوق یا شبیه‌ساز رسمی بررسی شود، نه با یک درصد ثابت." } },
-        { "@type": "Question", "name": "مدرک دانشگاهی ایران در فرانسه پذیرفته می‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "ارزش‌گذاری مدارک خارجی در فرانسه روند مشخصی دارد و مرجع آن ENIC-NARIC France است که گواهی تطبیق سطح صادر می‌کند. این گواهی سطح مدرک را توضیح می‌دهد اما جایگزین مجوز حرفه‌ای در مشاغل تنظیم‌شده مانند پزشکی یا وکالت نیست." } }
+        {
+          "@type": "Question",
+          "name": "بدون زبان فرانسه می‌توان در فرانسه کار پیدا کرد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "در برخی بخش‌های فنی، مهندسی و فناوری اطلاعات که تیم بین‌المللی دارند امکان‌پذیر است، اما برای اکثر مشاغل خدمات، سلامت و اداری سطح مشخصی از فرانسه لازم است و در پرونده‌های اقامتی هم سطح زبان درخواست می‌شود. کار بدون زبان در مشاغل کم‌مهارت معمولاً به کارهای فیزیکی و پاره‌وقت محدود می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "تفاوت حقوق ناخالص (brut) و خالص (net) چقدر است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "حقوق ناخالص مبلغ پیش از کسورات است؛ مشارکت‌های اجتماعی و مالیات باعث می‌شوند مبلغ واریزی کمتر شود. نسبت دقیق به سطح درآمد و وضعیت فرد بستگی دارد و باید در برگهٔ حقوق یا شبیه‌ساز رسمی بررسی شود، نه با یک درصد ثابت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "مدرک دانشگاهی ایران در فرانسه پذیرفته می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ارزش‌گذاری مدارک خارجی در فرانسه روند مشخصی دارد و مرجع آن ENIC-NARIC France است که گواهی تطبیق سطح صادر می‌کند. این گواهی سطح مدرک را توضیح می‌دهد اما جایگزین مجوز حرفه‌ای در مشاغل تنظیم‌شده مانند پزشکی یا وکالت نیست."
+          }
+        }
       ]
     }
   ]
@@ -186,7 +243,7 @@
       </ol>
       <div class="callout law">
         <b>نکتهٔ حقوقی</b>
-        <p>حداقل دستمزد قانونی (<span class="ltr">SMIC</span>) سالانه و بر اساس قاعدهٔ رسمی بازنگری می‌شود. مبلغ جاری را در <a class="inline ltr" href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> ببینید؛ مبلغ پارسال را به‌عنوان دستمزد امروز نقل نکنید.</p>
+        <p>حداقل دستمزد قانونی (<span class="ltr">SMIC</span>) سالانه و بر اساس قاعدهٔ رسمی بازنگری می‌شود. مبلغ جاری را در <a class="inline ltr" href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a> ببینید؛ مبلغ پارسال را به‌عنوان دستمزد امروز نقل نکنید.</p>
       </div>
 
       <h2 id="tension">«مشاغل دارای کمبود نیرو» چیست و چرا مهم است؟</h2>
@@ -292,7 +349,7 @@
 
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
-        <li><a href="https://www.service-public.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>حداقل دستمزد، انواع قرارداد و حقوق کارگر</small></li>
+        <li><a href="https://www.service-public.gouv.fr" rel="nofollow noopener" target="_blank">service-public.fr</a><small>حداقل دستمزد، انواع قرارداد و حقوق کارگر</small></li>
         <li><a href="https://www.travail-emploi.gouv.fr" rel="nofollow noopener" target="_blank">travail-emploi.gouv.fr</a><small>سیاست اشتغال و فهرست مشاغل دارای کمبود نیرو</small></li>
         <li><a href="https://www.francetravail.fr" rel="nofollow noopener" target="_blank">francetravail.fr</a><small>کاریابی، آگهی‌ها و خدمات جویندگان کار</small></li>
         <li><a href="https://www.urssaf.fr" rel="nofollow noopener" target="_blank">urssaf.fr</a><small>مشارکت‌های اجتماعی روی دستمزد</small></li>
@@ -322,30 +379,60 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="france-after-graduation.html">
-            <span class="kicker">تحصیل</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-after-graduation.webp" width="600" height="400" alt="پس از فارغ‌التحصیلی؛ APS و تغییر وضعیت — عکس: TBD (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />تحصیل</span>
             <h3>پس از فارغ‌التحصیلی؛ APS و تغییر وضعیت</h3>
             <p>از پایان دانشگاه تا اولین قرارداد کاری قانونی.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="france-economy.html">
-            <span class="kicker">اقتصاد</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-economy.webp" width="600" height="400" alt="اقتصاد فرانسه در یک نگاه — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقتصاد</span>
             <h3>اقتصاد فرانسه در یک نگاه</h3>
             <p>بخش‌ها، نقش دولت و چشم‌انداز.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
           <a class="art-card" href="iranian-business-france.html">
-            <span class="kicker">کسب‌وکار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-iranian-business-france.webp" width="600" height="400" alt="کسب‌وکارهای ایرانی در فرانسه — عکس: Lektz (CC BY-SA 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کسب‌وکار</span>
             <h3>کسب‌وکارهای ایرانی در فرانسه</h3>
             <p>از خوداشتغالی تا ثبت شرکت و شبکه‌های تجاری.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
           <a class="art-card" href="10-jobs-farsi-speakers.html">
-        <span class="kicker">کار</span>
+        <span class="kicker"><img class="card-thumb" src="assets/img/card-10-jobs-farsi-speakers.webp" width="600" height="400" alt="۱۰ شغل پرتقاضا برای فارسی‌زبان‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
         <h3>۱۰ شغل پرتقاضا برای فارسی‌زبان‌ها</h3>
         <p>نیاز زبانی، مدرک و ریسک هر شغل.</p>
         <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
       </a>
-        </div>
+          <a class="art-card" href="daneshjoo-be-karmand-tabdil-vaziat.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-daneshjoo-be-karmand-tabdil-vaziat.webp" width="600" height="400" alt="از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی — عکس: Vincevinss (CC BY 4.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>از دانشجو به کارمند: مسیر تبدیل وضعیت پس از فارغ‌التحصیلی</h3>
+            <p>RECE یا تغییر مستقیم با حقوق ۲٬۸۴۶ یورو ناخالص.</p>
+            <span class="foot"><span>⏱️ ۱۰ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="kar-daneshjooi-964-saat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-kar-daneshjooi-964-saat-france.webp" width="600" height="400" alt="کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها — عکس: Arnaud 25 (مالکیت عمومی)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کار دانشجویی در فرانسه: سقف ۹۶۴ ساعت و محدودیت‌ها</h3>
+            <p>سقف سالانه، وظیفهٔ کارفرما و ممنوعیت خوداشتغالی.</p>
+            <span class="foot"><span>⏱️ ۸ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="carte-bleue-europeenne-carte-talent-2026.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-carte-bleue-europeenne-carte-talent-2026.webp" width="600" height="400" alt="کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید — عکس: Holomanga (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>کارت آبی اروپا و کارت استعداد در ۲۰۲۶: شرایط جدید</h3>
+            <p>آستانه‌های حقوق، دسته‌ها، خانواده و مسیر اقامت بلندمدت.</p>
+            <span class="foot"><span>⏱️ ۱۱ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+                  <a class="art-card" href="france-in-a-glance.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-france-in-a-glance.webp" width="600" height="400" alt="فرانسه در یک نگاه؛ جغرافیا، جمعیت، اقتصاد و ساختار حکومت" loading="lazy" decoding="async" />راهنما</span>
+            <h3>فرانسه در یک نگاه؛ جغرافیا، جمعیت، اقتصاد و ساختار حکومت</h3>
+            <p>فرانسه از نزدیک: جغرافیا و تفاوت قاره با ماوراء بحر، جمعیت و پیری سنی، ساختار اقتصاد، نهادهای جمهوری…</p>
+            <span class="foot"><span>⏱️ ۱۸ دقیقه</span></span>
+          </a>
+</div>
       </section>
 
     </article>
@@ -427,6 +514,5 @@
 </footer>
 
 <script src="assets/site.js"></script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"edd0c47c6a254954a191049eb4eb9b16","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

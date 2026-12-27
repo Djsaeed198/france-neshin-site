@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b2933" />
-<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="icon" href="assets/favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>ویزای خوداشتغالی فرانسه: از ایده تا کارت اقامت | فرانسه‌نشین</title>
 <meta name="description" content="مسیر خوداشتغالی و حرفهٔ آزاد در فرانسه: پایهٔ پرونده، طرح کسب‌وکار قابل دفاع، مدارک مالی، تعهدهای مالیاتی پس از ورود و تفاوت آن با کارمندی." />
@@ -23,9 +23,8 @@
 <meta property="og:description" content="مسیر خوداشتغالی و حرفهٔ آزاد در فرانسه: پایهٔ پرونده، طرح کسب‌وکار قابل دفاع، مدارک مالی، تعهدهای مالیاتی پس از ورود و تفاوت آن با کارمندی." />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:type" content="article" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
@@ -34,31 +33,95 @@
     {
       "@type": "Article",
       "image": "https://france-iran.ir/assets/img/a-vizay-khod-eshteghali-france.jpg",
-      "headline": "ویزای خوداشتغالی فرانسه؛ از ایدهٔ کسب‌وکار تا اولین کارت اقامت",
+      "headline": "ویزای خوداشتغالی فرانسه: از ایده کسب‌وکار تا اولین کارت اقامت",
       "description": "راهنمای مسیر خوداشتغالی و حرفهٔ آزاد در فرانسه: پایهٔ پرونده، مدارک مالی، ترتیب مراحل و تعهدهای پس از ورود.",
       "inLanguage": "fa-IR",
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
-      "author": { "@type": "Organization", "name": "تیم تحریریه فرانسه‌نشین", "url": "https://france-iran.ir/about.html" },
-      "publisher": { "@type": "Organization", "name": "فرانسه‌نشین (France-Neshin)", "url": "https://france-iran.ir" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://france-iran.ir/vizay-khod-eshteghali-france.html" },
-      "about": ["خوداشتغالی", "اقامت فرانسه", "micro-entreprise"]
+      "author": {
+        "@type": "Organization",
+        "name": "تیم تحریریه فرانسه‌نشین",
+        "url": "https://france-iran.ir/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "فرانسه‌نشین (France-Neshin)",
+        "url": "https://france-iran.ir",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://france-iran.ir/assets/logo-512.webp",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://france-iran.ir/vizay-khod-eshteghali-france.html"
+      },
+      "about": [
+        "خوداشتغالی",
+        "اقامت فرانسه",
+        "micro-entreprise"
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://france-iran.ir/" },
-        { "@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://france-iran.ir/maghalat.html" },
-        { "@type": "ListItem", "position": 3, "name": "ویزای خوداشتغالی", "item": "https://france-iran.ir/vizay-khod-eshteghali-france.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://france-iran.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "مقالات",
+          "item": "https://france-iran.ir/maghalat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ویزای خوداشتغالی",
+          "item": "https://france-iran.ir/vizay-khod-eshteghali-france.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "آیا برای خوداشتغالی در فرانسه باید اول شرکت ثبت کنم؟", "acceptedAnswer": { "@type": "Answer", "text": "نه لزوماً. شکل حقوقی به نوع فعالیت بستگی دارد و در برخی فعالیت‌ها ثبت سادهٔ فردی کافی است. مهم این است که چارچوب ثبت فعالیت با مسیر اقامتی و طرح مالی شما هم‌خوان باشد." } },
-        { "@type": "Question", "name": "حداقل درآمد برای این مسیر چقدر است؟", "acceptedAnswer": { "@type": "Answer", "text": "آستانهٔ مشخص و ثابتی که برای همه یکسان باشد وجود ندارد؛ پرونده بر پایهٔ کفایت درآمد و توان پوشش هزینه‌های زندگی بررسی می‌شود. عددها و معیارها را باید از منبع رسمی همان سال گرفت." } },
-        { "@type": "Question", "name": "آیا با خوداشتغالی می‌توانم برای خانواده هم اقامت بگیرم؟", "acceptedAnswer": { "@type": "Answer", "text": "در برخی شرایط امکان همراهی خانواده وجود دارد، اما به نوع کارت و مدارک بستگی دارد. جزئیات را باید در فهرست رسمی همان مسیر بررسی کرد." } },
-        { "@type": "Question", "name": "اگر درآمد من در سال دوم کم شود چه می‌شود؟", "acceptedAnswer": { "@type": "Answer", "text": "در تمدید، تداوم فعالیت و کفایت درآمد بررسی می‌شود. درآمد کم یا فعالیت متوقف، پرونده را ضعیف می‌کند؛ بنابراین برنامه‌ریزی درآمد و نگه‌داشتن اسناد از ابتدا اهمیت دارد." } }
+        {
+          "@type": "Question",
+          "name": "آیا برای خوداشتغالی در فرانسه باید اول شرکت ثبت کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه لزوماً. شکل حقوقی به نوع فعالیت بستگی دارد و در برخی فعالیت‌ها ثبت سادهٔ فردی کافی است. مهم این است که چارچوب ثبت فعالیت با مسیر اقامتی و طرح مالی شما هم‌خوان باشد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "حداقل درآمد برای این مسیر چقدر است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آستانهٔ مشخص و ثابتی که برای همه یکسان باشد وجود ندارد؛ پرونده بر پایهٔ کفایت درآمد و توان پوشش هزینه‌های زندگی بررسی می‌شود. عددها و معیارها را باید از منبع رسمی همان سال گرفت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا با خوداشتغالی می‌توانم برای خانواده هم اقامت بگیرم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "در برخی شرایط امکان همراهی خانواده وجود دارد، اما به نوع کارت و مدارک بستگی دارد. جزئیات را باید در فهرست رسمی همان مسیر بررسی کرد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اگر درآمد من در سال دوم کم شود چه می‌شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "در تمدید، تداوم فعالیت و کفایت درآمد بررسی می‌شود. درآمد کم یا فعالیت متوقف، پرونده را ضعیف می‌کند؛ بنابراین برنامه‌ریزی درآمد و نگه‌داشتن اسناد از ابتدا اهمیت دارد."
+          }
+        }
       ]
     }
   ]
@@ -151,7 +214,7 @@
       <h1>ویزای خوداشتغالی فرانسه: از ایده کسب‌وکار تا اولین کارت اقامت</h1>
 
       <figure class="hero-fig">
-        <img src="assets/img/a-vizay-khod-eshteghali-france.jpg" width="1200" height="675" alt="کار در فضای کار اشتراکی با طرح کسب‌وکار" loading="eager" decoding="async" />
+        <img src="assets/img/a-vizay-khod-eshteghali-france.webp" width="1200" height="675" alt="کار در فضای کار اشتراکی با طرح کسب‌وکار" loading="eager" decoding="async" />
         <figcaption>کار در فضای کار اشتراکی با طرح کسب‌وکار. — تصویر تزئینی (بازسازی با هوش مصنوعی) با واترمارک فرانسه‌نشین.</figcaption>
       </figure>
 
@@ -281,7 +344,7 @@
 
       <h2 id="sources">منابع رسمی</h2>
       <ul class="sources">
-        <li><a class="inline ltr" href="https://www.service-public.fr" rel="noopener" target="_blank">service-public.fr</a><small>رویهٔ رسمی اقامت برای فعالیت مستقل</small></li>
+        <li><a class="inline ltr" href="https://www.service-public.gouv.fr" rel="noopener" target="_blank">service-public.fr</a><small>رویهٔ رسمی اقامت برای فعالیت مستقل</small></li>
         <li><a class="inline ltr" href="https://entreprendre.service-public.fr" rel="noopener" target="_blank">entreprendre.service-public.fr</a><small>ثبت فعالیت، شکل حقوقی و تعهدها</small></li>
         <li><a class="inline ltr" href="https://france-visas.gouv.fr" rel="noopener" target="_blank">france-visas.gouv.fr</a><small>مدارک مسیر خوداشتغالی و حرفهٔ آزاد</small></li>
         <li><a class="inline ltr" href="https://www.urssaf.fr" rel="noopener" target="_blank">URSSAF</a><small>بیمه و حق‌بیمهٔ فعالیت مستقل</small></li>
@@ -311,34 +374,58 @@
         <h2>همچنین بخوانید</h2>
         <div class="grid">
           <a class="art-card" href="sabt-sherkat-baraye-eqamat.html">
-            <span class="kicker">کسب‌وکار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-sabt-sherkat-baraye-eqamat.webp" width="600" height="400" alt="ثبت شرکت برای اقامت؛ فرصت یا تله؟ — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کسب‌وکار</span>
             <h3>ثبت شرکت برای اقامت؛ فرصت یا تله؟</h3>
             <p>تفکیک شرکت از حق اقامت.</p>
             <span class="foot"><span>⏱️ ۹ دقیقه</span></span>
           </a>
 
           <a class="art-card" href="passeport-talent-sari-tarin-masir.html">
-            <span class="kicker">استعداد</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-passeport-talent-sari-tarin-masir.webp" width="600" height="400" alt="پاسپورت استعداد؛ سریع‌ترین مسیر؟ — عکس: Holomanga (CC0)، ویکی‌مدیا کامانز، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />استعداد</span>
             <h3>پاسپورت استعداد؛ سریع‌ترین مسیر؟</h3>
             <p>دستهٔ کارآفرینی و شرط پروژه.</p>
             <span class="foot"><span>⏱️ ۸ دقیقه</span></span>
           </a>
 
           <a class="art-card" href="auto-entrepreneur-france.html">
-            <span class="kicker">راهنمای مرجع</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-auto-entrepreneur-france.webp" width="600" height="400" alt="خوداشتغالی و micro-entreprise — عکس: Arnaud 25 (Public domain)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />راهنمای مرجع</span>
             <h3>خوداشتغالی و micro-entreprise</h3>
             <p>ثبت فعالیت، سقف درآمد و تعهدها.</p>
             <span class="foot"><span>⏱️ ۱۲ دقیقه</span></span>
           </a>
 
           <a class="art-card" href="creation-entreprise-france.html">
-            <span class="kicker">کسب‌وکار</span>
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-creation-entreprise-france.webp" width="600" height="400" alt="کارآفرینی و سرمایه‌گذاری — عکس: Boubloub (CC0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کسب‌وکار</span>
             <h3>کارآفرینی و سرمایه‌گذاری</h3>
             <p>اقامت با کسب‌وکار و مدارک.</p>
             <span class="foot"><span>⏱️ ۱۱ دقیقه</span></span>
           </a>
+          <a class="art-card" href="paziresh-estesnaei-eqamat-france.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-paziresh-estesnaei-eqamat-france.webp" width="600" height="400" alt="پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟ — عکس: besopha (CC BY 2.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>پذیرش استثنایی برای اقامت: چرا کارت اقامت خودکار نیست؟</h3>
+            <p>بخشنامهٔ ۲۰۲۵، معیار ۷ سال و اختیاری بودن تصمیم.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="dah-sal-eqamat-france-dalayel-ensani.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-dah-sal-eqamat-france-dalayel-ensani.webp" width="600" height="400" alt="ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟ — عکس: Roman Ostash (CC BY 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />اقامت</span>
+            <h3>ده سال اقامت در فرانسه: آیا برای دلایل انسانی کافی است؟</h3>
+            <p>حق خودکار نیست؛ کمیسیون تخصصی اقامت و مسیرهای جایگزین.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
+          <a class="art-card" href="ghanooni-sazi-kar-mashaghel-kam-taqazi.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-ghanooni-sazi-kar-mashaghel-kam-taqazi.webp" width="600" height="400" alt="قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها — عکس: Dehdeh1 (CC BY-SA 3.0)، ویکی‌مدیا کامانز" loading="lazy" decoding="async" />کار</span>
+            <h3>قانونی‌سازی با کار در مشاغل کم‌متقاضی: شرایط و واقعیت‌ها</h3>
+            <p>L. 435-4، شرایط چهارگانه، مهلت پایان ۲۰۲۶ و آمار.</p>
+            <span class="foot"><span>⏱️ ۹ دقیقه</span><span>🗓️ دسامبر ۲۰۲۶</span></span>
+          </a>
 
-        </div>
+                  <a class="art-card" href="mohajerat-ba-sarmaye-kam.html">
+            <span class="kicker"><img class="card-thumb" src="assets/img/card-mohajerat-ba-sarmaye-kam.webp" width="600" height="400" alt="مهاجرت به فرانسه با سرمایه کم: ۵ مسیر واقعی و ۵ وعده دروغ" loading="lazy" decoding="async" />راهنما</span>
+            <h3>مهاجرت به فرانسه با سرمایه کم: ۵ مسیر واقعی و ۵ وعده دروغ</h3>
+            <p>کدام مسیرهای مهاجرت به فرانسه با سرمایهٔ محدود واقعاً ممکن است؟ پنج مسیر قانونی، هزینه‌های پیش‌بینی‌پذیر…</p>
+            <span class="foot"><span>⏱️ ۱۵ دقیقه</span></span>
+          </a>
+</div>
       </section>
 
     </article>
